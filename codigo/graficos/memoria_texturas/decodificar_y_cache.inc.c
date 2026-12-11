@@ -101,7 +101,36 @@ typedef struct {
     u8 nativo;     /* hueco alineado a pagina con TEX0 propio y REPEAT del GS */
     u8 tw, th;     /* log2 del tamano (TEX0 propio) */
     u8 escala;     /* texels del GS por texel del N64 (texturas HD; 0 o 1: original) */
+    u8 hd_pendiente; /* original puesta en lugar de una HD aplazada: se cambia cuando haya presupuesto */
 } EntradaCache;
+
+/* Presupuesto de descompresion HD por frame. Al empezar una carrera aparecen de golpe decenas de
+   fotogramas de kart HD (descomprimir + ampliar a 2x los de la CPU) y el frame se alargaba mucho.
+   Durante la presentacion (hasta la salida) lo que no cabe en el presupuesto se ve con la textura
+   original y pasa a HD en los frames siguientes, de unas pocas en unas pocas. Fuera de la
+   presentacion todo se descomprime al momento (aplazar ahi hacia parpadear HD/original). */
+#define PRESUPUESTO_HD_CICLOS (2u * 294912u) /* 2 ms del EE (294.912 MHz) */
+static u32 ciclos_hd_frame;
+extern s32 estado_juego;
+extern u16 estado_carrera;
+
+static inline u32 ciclos_ee(void)
+{
+    u32 c;
+
+    __asm__ volatile("mfc0 %0, $9" : "=r"(c));
+    return c;
+}
+
+static inline int en_presentacion_carrera(void)
+{
+    return estado_juego == 4 /* CARRERA */ && estado_carrera < 3 /* CARRERA_EN_PROGRESO */;
+}
+
+static inline int sin_presupuesto_hd(void)
+{
+    return ciclos_hd_frame >= PRESUPUESTO_HD_CICLOS;
+}
 
 static EntradaCache s_cache[TAMANIO_CACHE];
 static u32 decodificacion[MAX_DECODIFICACION] __attribute__((aligned(16)));
@@ -198,6 +227,7 @@ static u32 edad_franja(u32 c0, u32 cols, u32 y, u32 h)
 
 void tmem_empezar_frame(void)
 {
+    ciclos_hd_frame = 0;
     if (renglones_atlas == 0) {
         u32 base = gs_vram_inicio_texturas();
         u32 renglones = (gs_vram_fin_texturas() - base) / (ATLAS_TBW * 8192) * 32; /* filas de paginas enteras */

@@ -512,61 +512,88 @@ u32 texturas_hd_escala(const EntradaHd *e)
 #define MAX_SUAVIZAR (128 * 128)
 static u32 base_suavizar[MAX_SUAVIZAR];
 
-/* Amplia a 2x una imagen CT32 con alfa todo o nada (0 transparente):
+/* Mezcla 9-3-3-1 de cuatro texels opacos, dos canales por multiplicacion (rojo|azul y verde|alfa:
+   255 * 16 cabe en 16 bits). Igual que dividir cada canal entre 16 redondeando. */
+static inline u32 mezcla_9331(u32 a, u32 b, u32 c, u32 d)
+{
+    u32 rb = (a & 0x00FF00FFu) * 9 + ((b & 0x00FF00FFu) + (c & 0x00FF00FFu)) * 3 + (d & 0x00FF00FFu) + 0x00080008u;
+    u32 ga = ((a >> 8) & 0x00FF00FFu) * 9 + (((b >> 8) & 0x00FF00FFu) + ((c >> 8) & 0x00FF00FFu)) * 3 +
+             ((d >> 8) & 0x00FF00FFu) + 0x00080008u;
+
+    return ((rb >> 4) & 0x00FF00FFu) | (((ga >> 4) & 0x00FF00FFu) << 8);
+}
+
+/* Cuarto de texel de borde: solo los vecinos opacos, con sus pesos */
+static u32 mezcla_parcial(const u32 v[4])
+{
+    static const u32 w4[4] = { 9, 3, 3, 1 };
+    u32 r = 0, g = 0, b = 0, a = 0, peso = 0, q;
+
+    for (q = 0; q < 4; q++) {
+        if (v[q] >> 24) {
+            r += (v[q] & 0xFF) * w4[q];
+            g += ((v[q] >> 8) & 0xFF) * w4[q];
+            b += ((v[q] >> 16) & 0xFF) * w4[q];
+            a += (v[q] >> 24) * w4[q];
+            peso += w4[q];
+        }
+    }
+    if (peso == 0) {
+        return 0;
+    }
+    return ((r + peso / 2) / peso) | (((g + peso / 2) / peso) << 8) | (((b + peso / 2) / peso) << 16) |
+           (((a + peso / 2) / peso) << 24);
+}
+
+/* Amplia a 2x una imagen CT32 (alfa 0 = transparente):
    - el borde (la mascara de alfa) con EPX/Scale2x, que redondea las escaleras;
-   - el color, bilineal (pesos 9-3-3-1) solo con los vecinos opacos, sin oscurecer los bordes. */
+   - el color, bilineal (pesos 9-3-3-1) solo con los vecinos opacos, sin oscurecer los bordes.
+   El interior (el texel y sus 8 vecinos opacos, casi todos) va por un camino corto. */
 static void suavizar_2x(const u32 *o, u32 w, u32 h, u32 *d, u32 paso)
 {
     u32 x, y;
 
     for (y = 0; y < h; y++) {
+        const u32 *fa = o + (y ? y - 1 : 0) * w, *fc = o + y * w, *fb = o + (y + 1 < h ? y + 1 : y) * w;
+        u32 *d0 = d + (y * 2) * paso, *d1 = d0 + paso;
+
         for (x = 0; x < w; x++) {
-            u32 ym = y ? y - 1 : 0, yp = y + 1 < h ? y + 1 : y, xm = x ? x - 1 : 0, xp = x + 1 < w ? x + 1 : x;
-            u32 p = o[y * w + x];
-            int P = (p >> 24) != 0;
-            int A = (o[ym * w + x] >> 24) != 0, B = (o[y * w + xp] >> 24) != 0;
-            int C = (o[y * w + xm] >> 24) != 0, D = (o[yp * w + x] >> 24) != 0;
-            int m[4];
-            int k;
+            u32 xm = x ? x - 1 : 0, xp = x + 1 < w ? x + 1 : x;
+            u32 p = fc[x], A = fa[x], B = fc[xp], C = fc[xm], D = fb[x];
+            u32 AC = fa[xm], AB = fa[xp], DC = fb[xm], DB = fb[xp];
 
-            m[0] = (C == A && C != D && A != B) ? A : P;
-            m[1] = (A == B && A != C && B != D) ? B : P;
-            m[2] = (D == C && D != B && C != A) ? C : P;
-            m[3] = (B == D && B != A && D != C) ? D : P;
-            for (k = 0; k < 4; k++) {
-                u32 dy = k >> 1, dx = k & 1;
-                u32 *t = &d[(y * 2 + dy) * paso + x * 2 + dx];
+            if ((p >> 24) && (A >> 24) && (B >> 24) && (C >> 24) && (D >> 24) && (AC >> 24) && (AB >> 24) && (DC >> 24) &&
+                (DB >> 24)) {
+                d0[x * 2] = mezcla_9331(p, C, A, AC);
+                d0[x * 2 + 1] = mezcla_9331(p, B, A, AB);
+                d1[x * 2] = mezcla_9331(p, C, D, DC);
+                d1[x * 2 + 1] = mezcla_9331(p, B, D, DB);
+                continue;
+            }
+            {
+                int P = (p >> 24) != 0, a = (A >> 24) != 0, b = (B >> 24) != 0, c = (C >> 24) != 0, dd = (D >> 24) != 0;
+                int m[4];
+                u32 v[4], k;
+                u32 cerca = P ? p : (a ? A : b ? B : c ? C : D);
 
-                if (!m[k]) {
-                    *t = 0;
-                    continue;
-                }
-                {
-                    /* Vecinos de la cuarta parte del texel: el propio, el de su lado en x, en y y la diagonal */
-                    u32 vy = dy ? yp : ym, vx = dx ? xp : xm;
-                    u32 v[4], w4[4] = { 9, 3, 3, 1 };
-                    u32 r = 0, g = 0, b = 0, a = 0, peso = 0, q;
+                m[0] = (c == a && c != dd && a != b) ? a : P;
+                m[1] = (a == b && a != c && b != dd) ? b : P;
+                m[2] = (dd == c && dd != b && c != a) ? c : P;
+                m[3] = (b == dd && b != a && dd != c) ? dd : P;
+                for (k = 0; k < 4; k++) {
+                    u32 *t = (k >> 1 ? d1 : d0) + x * 2 + (k & 1);
+                    u32 r;
 
+                    if (!m[k]) {
+                        *t = 0;
+                        continue;
+                    }
                     v[0] = p;
-                    v[1] = o[y * w + vx];
-                    v[2] = o[vy * w + x];
-                    v[3] = o[vy * w + vx];
-                    for (q = 0; q < 4; q++) {
-                        if (v[q] >> 24) {
-                            r += (v[q] & 0xFF) * w4[q];
-                            g += ((v[q] >> 8) & 0xFF) * w4[q];
-                            b += ((v[q] >> 16) & 0xFF) * w4[q];
-                            a += (v[q] >> 24) * w4[q];
-                            peso += w4[q];
-                        }
-                    }
-                    if (peso == 0) {
-                        /* Texel nuevo del borde sin vecinos opacos en su cuadrante: el opaco mas cercano */
-                        *t = P ? p : ((A ? o[ym * w + x] : B ? o[y * w + xp] : C ? o[y * w + xm] : o[yp * w + x]));
-                    } else {
-                        *t = ((r + peso / 2) / peso) | (((g + peso / 2) / peso) << 8) | (((b + peso / 2) / peso) << 16) |
-                             (((a + peso / 2) / peso) << 24);
-                    }
+                    v[1] = (k & 1) ? B : C;
+                    v[2] = (k >> 1) ? D : A;
+                    v[3] = (k >> 1) ? ((k & 1) ? DB : DC) : ((k & 1) ? AB : AC);
+                    r = mezcla_parcial(v);
+                    *t = r ? r : cerca;
                 }
             }
         }

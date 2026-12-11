@@ -9,6 +9,7 @@ static struct {
     u32 k0, k1, gen;
 } neg_hd[TAMANIO_NEG_HD];
 static u32 generacion_cache_hd;
+static int hd_aplazado; /* intentar_hd dejo esta textura para otro frame */
 
 /* Tamano y paso con los que GLideN64 calcula la clave (Textures.cpp: _loadHiresTexture) */
 static int dimensiones_glide(const TileRdp *tile, const NotaCarga *nota, u32 *w, u32 *h, u32 *bpl)
@@ -109,7 +110,13 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
         buscar_en_cache(k0, k1, &e);
     }
     if (e != NULL) {
-        goto encontrado;
+        /* Una original puesta por falta de presupuesto: pasa a HD cuando lo haya (siempre de
+           pocas en pocas, tambien ya en carrera, para no dar un tiron en la salida) */
+        if (!e->hd_pendiente || es_rect || sin_presupuesto_hd()) {
+            goto encontrado;
+        }
+        e->valido = 0;
+        e = NULL;
     }
     gen = texturas_hd_generacion();
     ranura = (k0 * 31 + k1) & (TAMANIO_NEG_HD - 1);
@@ -140,11 +147,20 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
         return 0;
     }
 
-    EMPEZAR_PROF(DECODIFICACION_PROF);
-    if (!texturas_hd_descomprimir(hd, decodificacion, aw, hh, (banderas & BLANCO_RGB_TMEM) ? 1 : 0) ||
-        !reservar_atlas(aw, hh, envolver_s ? aw : 4, nativo, &ax, &ay, &ah)) {
-        FIN_PROF(DECODIFICACION_PROF);
+    if (!es_rect && en_presentacion_carrera() && sin_presupuesto_hd()) {
+        hd_aplazado = 1; /* la ruta normal pone la original, marcada como pendiente */
         return 0;
+    }
+    EMPEZAR_PROF(DECODIFICACION_PROF);
+    {
+        u32 t0 = ciclos_ee();
+        int ok = texturas_hd_descomprimir(hd, decodificacion, aw, hh, (banderas & BLANCO_RGB_TMEM) ? 1 : 0);
+
+        ciclos_hd_frame += ciclos_ee() - t0;
+        if (!ok || !reservar_atlas(aw, hh, envolver_s ? aw : 4, nativo, &ax, &ay, &ah)) {
+            FIN_PROF(DECODIFICACION_PROF);
+            return 0;
+        }
     }
     ranura = (k0 * 31 + k1) & (TAMANIO_CACHE - 1);
     e = &s_cache[ranura];
@@ -169,6 +185,7 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
     e->tw = (u8) ilog2_ceil(hw);
     e->th = (u8) ilog2_ceil(hh);
     e->escala = (u8) texturas_hd_escala(hd);
+    e->hd_pendiente = 0;
     if (nativo) {
         e->clamp = GS_SETREG_CLAMP(envolver_s ? 0 : 2, envolver_t ? 0 : 2, 0, envolver_s ? 0 : hw - 1, 0, envolver_t ? 0 : hh - 1);
     } else {
@@ -238,7 +255,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
     for (x = 0; x < TAMANIO_MEMO; x++) {
         m = &memo[x];
         if (m->version == tmem_version && m->k0 == k0 && m->seed == semilla && m->e != NULL && m->e->valido &&
-            m->e->key[0] == m->ek0 && m->e->key[1] == m->ek1) {
+            m->e->key[0] == m->ek0 && m->e->key[1] == m->ek1 && (!m->e->hd_pendiente || sin_presupuesto_hd())) {
             estadisticas_tmem.golpes++;
             estadisticas_tmem.golpes_memo++;
             rellenar_salida(m->e, salida);
@@ -246,6 +263,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
         }
     }
 
+    hd_aplazado = 0;
     if (texturas_hd_activas() &&
         intentar_hd(tile, tlut_modo, banderas, k0, semilla, nativo, decrementar_w, decrementar_h, mir_s || mir_t, limitar_s,
                     limitar_t, es_rect, salida)) {
@@ -321,6 +339,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
             e->tw = (u8) ilog2_ceil(decrementar_w);
             e->th = (u8) ilog2_ceil(decrementar_h);
             e->escala = 1;
+            e->hd_pendiente = (u8) hd_aplazado;
             if (nativo) {
                 /* Coordenadas propias */
                 e->clamp = GS_SETREG_CLAMP(envolver_s ? 0 : 2, envolver_t ? 0 : 2, 0, envolver_s ? 0 : decrementar_w - 1, 0,
