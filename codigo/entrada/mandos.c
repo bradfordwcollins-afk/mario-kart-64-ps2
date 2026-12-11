@@ -57,7 +57,7 @@ static void convertir(const struct padButtonStatus *in, int analogico, OSContPad
 
     if (b & PAD_CROSS)    n |= A_BUTTON;
     if (b & PAD_SQUARE)   n |= B_BUTTON;
-    if (b & PAD_L1)       n |= Z_TRIG;
+    if (b & PAD_L1)       n |= L_TRIG; /* L1 = L del N64 (antes Z, que sigue en L2) */
     if (b & PAD_L2)       n |= Z_TRIG;
     if (b & PAD_R1)       n |= R_TRIG;
     if (b & PAD_R2)       n |= R_TRIG;
@@ -135,6 +135,55 @@ void inicializar_mandos_ps2(void)
     memset(s_rellenos, 0, sizeof(s_rellenos));
     rellenos_inicializado = 1;
     inicializar_guiones_prueba();
+}
+
+/* Hay un mando enchufado en el conector (abierto y no desconectado). */
+static int hay_mando(int puerto, int ranura)
+{
+    return estado_conector[puerto][ranura] != PUERTO_CERRADO && padGetState(puerto, ranura) != PAD_STATE_DISCONN;
+}
+
+/* Conector de cada jugador. Primero el fijo de conector_jugador_ps2 si tiene un mando; los que no,
+   el primer mando enchufado que no use otro jugador (1A..1D, 2A..2D). Hace falta en emuladores que
+   anuncian un multitap en el puerto 1 pero ponen el segundo mando en el puerto 2 (el emulador de
+   PS2 de PS4 con --mtap1): sin esto el jugador 2 leia la ranura 1B, vacia. Si no hay mando para un
+   jugador se queda con su conector fijo (osContInit lo da por presente si esta abierto, como antes). */
+static int resolver_conector(int jugador, int *puerto_salida, int *ranura_salida)
+{
+    u8 usado[PUERTOS_MANDO_PS2][RANURAS_MULTITAP];
+    s8 asig[MAXCONTROLLERS][2];
+    int j, p, r;
+
+    memset(usado, 0, sizeof(usado));
+    for (j = 0; j < MAXCONTROLLERS; j++) {
+        asig[j][0] = -1;
+        if (conector_jugador_ps2(j, &p, &r) && hay_mando(p, r)) {
+            asig[j][0] = (s8) p;
+            asig[j][1] = (s8) r;
+            usado[p][r] = 1;
+        }
+    }
+    for (j = 0; j <= jugador; j++) {
+        if (asig[j][0] >= 0) {
+            continue;
+        }
+        for (p = 0; p < PUERTOS_MANDO_PS2 && asig[j][0] < 0; p++) {
+            for (r = 0; r < RANURAS_MULTITAP; r++) {
+                if (!usado[p][r] && hay_mando(p, r)) {
+                    asig[j][0] = (s8) p;
+                    asig[j][1] = (s8) r;
+                    usado[p][r] = 1;
+                    break;
+                }
+            }
+        }
+    }
+    if (asig[jugador][0] >= 0) {
+        *puerto_salida = asig[jugador][0];
+        *ranura_salida = asig[jugador][1];
+        return 1;
+    }
+    return conector_jugador_ps2(jugador, puerto_salida, ranura_salida);
 }
 
 /* Lee un conector. Devuelve 1 y deja los botones crudos (activos a 1) si hay un mando listo. */
@@ -232,7 +281,7 @@ void leer_mandos_ps2(void)
         int puerto, ranura;
         u32 crudos = 0;
 
-        if (!conector_jugador_ps2(jugador, &puerto, &ranura) ||
+        if (!padman_ok || !resolver_conector(jugador, &puerto, &ranura) ||
             !sondear_conector(puerto, ranura, &s_rellenos[jugador], &crudos)) {
             memset(&s_rellenos[jugador], 0, sizeof(OSContPad));
             s_rellenos[jugador].errno = CONT_NO_RESPONSE_ERROR;
@@ -271,7 +320,7 @@ s32 osContInit(OSMesgQueue *mq, u8 *bitpattern, OSContStatus *situacion)
 
         memset(&situacion[puerto], 0, sizeof(OSContStatus));
         /* Con un guion de pruebas (DEV) los 4 mandos existen */
-        if ((padman_ok && conector_jugador_ps2(puerto, &p, &r) && estado_conector[p][r] != PUERTO_CERRADO) ||
+        if ((padman_ok && resolver_conector(puerto, &p, &r) && estado_conector[p][r] != PUERTO_CERRADO) ||
             guion_prueba_activo()) {
             bits |= (u8) (1 << puerto);
             situacion[puerto].type = CONT_TYPE_NORMAL;
