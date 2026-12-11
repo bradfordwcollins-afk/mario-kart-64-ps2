@@ -104,7 +104,7 @@ ifeq ($(TRUCOS),0)
   DEFINES += -DSMK64_SIN_TRUCOS=1
 endif
 ifeq ($(DIAG_MANDOS),1)
-  DEFINES += -DSMK64_DIAG_MANDOS=1
+  DEFINES += -DSMK64_DIAG_MANDOS=1 -DSMK64_MODULOS_MANDO_PROPIOS=1
   ifneq ($(MEDIDOR),1)
     EXTRA_SRC += codigo/depuracion/texto_pantalla.c
   endif
@@ -112,6 +112,9 @@ endif
 CFLAGS   := $(OPT) -G0 -fno-strict-aliasing -fno-common -fwrapv -ffast-math -fno-reciprocal-math $(WARNINGS) $(DEFINES) $(INCLUDES)
 DATAFLAGS := -O1 -G0 -fno-toplevel-reorder -fno-common -fno-zero-initialized-in-bss -w $(DEFINES) $(INCLUDES)
 ASFLAGS  := -G0 -msingle-float -march=r5900 -I incluir/juego -I . -I $(BUILD) --defsym VERSION_US=1
+ifeq ($(DIAG_MANDOS),1)
+  ASFLAGS += --defsym MODULOS_MANDO_PROPIOS=1
+endif
 
 LDFLAGS  := -T compilacion/ps2.ld -L$(BUILD) -L$(PS2SDK)/ee/lib -L$(PS2DEV)/gsKit/lib -L$(PS2SDK)/ports/lib \
             -Wl,-zmax-page-size=128 -Wl,--gc-sections -Wl,-Map,$(OBJDIR)/smk64.map

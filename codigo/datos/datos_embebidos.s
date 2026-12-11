@@ -37,3 +37,35 @@ guardar_fin_icono_ps2:
     .globl tamanio_icono_partida
 tamanio_icono_partida:
     .word guardar_fin_icono_ps2 - icono_partida
+
+    .ifdef MODULOS_MANDO_PROPIOS /* make DIAG_MANDOS=1 */
+    .balign 16
+    .globl irx_sio2man
+irx_sio2man:
+    .incbin "sio2man.irx"
+ps2_irx_sio2man_fin:
+    .balign 4
+    .globl tamanio_irx_sio2man
+tamanio_irx_sio2man:
+    .word ps2_irx_sio2man_fin - irx_sio2man
+
+    .balign 16
+    .globl irx_padman
+irx_padman:
+    .incbin "padman.irx"
+ps2_irx_padman_fin:
+    .balign 4
+    .globl tamanio_irx_padman
+tamanio_irx_padman:
+    .word ps2_irx_padman_fin - irx_padman
+
+    .balign 16
+    .globl irx_mtapman
+irx_mtapman:
+    .incbin "mtapman.irx"
+ps2_irx_mtapman_fin:
+    .balign 4
+    .globl tamanio_irx_mtapman
+tamanio_irx_mtapman:
+    .word ps2_irx_mtapman_fin - irx_mtapman
+    .endif

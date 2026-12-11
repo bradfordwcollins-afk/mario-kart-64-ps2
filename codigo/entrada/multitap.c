@@ -7,6 +7,10 @@
 #include "entrada/multitap.h"
 
 static int familia_x;
+static int modulos_propios; /* SIO2MAN/PADMAN/MTAPMAN de ps2sdk (dentro del ELF) en vez de los de la BIOS */
+
+extern u8 irx_sio2man[], irx_padman[], irx_mtapman[];
+extern u32 tamanio_irx_sio2man, tamanio_irx_padman, tamanio_irx_mtapman;
 static int mtap_cargado; /* sin XMTAPMAN, mtapInit() esperaria su servidor RPC para siempre */
 static int mtap_abierto[PUERTOS_MANDO_PS2];
 static int mtap_conectado[PUERTOS_MANDO_PS2];
@@ -14,6 +18,20 @@ static u32 ultima_vigilancia;
 
 int cargar_modulos_mando_ps2(void)
 {
+#ifdef SMK64_MODULOS_MANDO_PROPIOS
+    /* La BIOS del emulador de PS2 de PS4 no tiene XSIO2MAN/XPADMAN/XMTAPMAN: sin ellos no hay
+       multitap y con el multitap del emulador activado el mando 2 queda en la ranura 1B, que el
+       PADMAN viejo no ve. Los de ps2sdk son compatibles con los X (libpad y libmtap). */
+    if (ejecutar_modulo_iop("sio2man.irx", irx_sio2man, tamanio_irx_sio2man)) {
+        if (ejecutar_modulo_iop("padman.irx", irx_padman, tamanio_irx_padman)) {
+            familia_x = 1;
+            modulos_propios = 1;
+            mtap_cargado = ejecutar_modulo_iop("mtapman.irx", irx_mtapman, tamanio_irx_mtapman);
+            return 1;
+        }
+        registrar("mandos: padman.irx propio no cargo; se prueban los de la BIOS");
+    }
+#endif
     /* La familia X va junta: XPADMAN y XMTAPMAN necesitan XSIO2MAN, y no se mezcla con SIO2MAN. */
     if (cargar_modulo_iop("rom0:XSIO2MAN")) {
         familia_x = 1;
@@ -118,5 +136,5 @@ int conector_jugador_ps2(int jugador, int *puerto, int *ranura)
 /* Panel de prueba: bit 0 XMTAPMAN cargado, 1 puerto del multitap abierto, 2 conectado, 3 familia X */
 int multitap_estado_ps2(int puerto)
 {
-    return (mtap_cargado ? 1 : 0) | (mtap_abierto[puerto] ? 2 : 0) | (mtap_conectado[puerto] ? 4 : 0) | (familia_x ? 8 : 0);
+    return (mtap_cargado ? 1 : 0) | (mtap_abierto[puerto] ? 2 : 0) | (mtap_conectado[puerto] ? 4 : 0) | (familia_x ? 8 : 0) | (modulos_propios ? 16 : 0);
 }
