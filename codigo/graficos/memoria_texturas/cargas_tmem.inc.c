@@ -17,10 +17,16 @@ static u32 contador_carga; /* cargas desde el principio de la pasada */
 /* Cargas recientes (anillo) */
 #define ANILLO_CARGA 32
 
-static struct {
+typedef struct {
     u16 start, end; /* palabras de 64 bits [start, end) */
     const u8 *src;
-} anillo_carga[ANILLO_CARGA];
+    /* LOADTILE (para las claves de las texturas HD): w_carga 0 si fue un LOADBLOCK */
+    u16 w_carga, h_carga;
+    u32 bpl_imagen;
+    u8 siz_carga;
+} NotaCarga;
+
+static NotaCarga anillo_carga[ANILLO_CARGA];
 static u32 siguiente_anillo_carga;
 
 static void cargar_nota(u32 palabra_tmem, u32 palabras, const u8 *orig_)
@@ -36,7 +42,34 @@ static void cargar_nota(u32 palabra_tmem, u32 palabras, const u8 *orig_)
     anillo_carga[siguiente_anillo_carga % ANILLO_CARGA].start = (u16) palabra_tmem;
     anillo_carga[siguiente_anillo_carga % ANILLO_CARGA].end = (u16) (end > palabra_tmem ? end : palabra_tmem + 1);
     anillo_carga[siguiente_anillo_carga % ANILLO_CARGA].src = orig_;
+    anillo_carga[siguiente_anillo_carga % ANILLO_CARGA].w_carga = 0;
     siguiente_anillo_carga++;
+}
+
+/* Datos de un LOADTILE para la ultima nota */
+static void cargar_nota_tile(u32 w, u32 h, u32 bpl, u32 siz)
+{
+    NotaCarga *l = &anillo_carga[(siguiente_anillo_carga - 1) % ANILLO_CARGA];
+
+    l->siz_carga = (u8) siz;
+    l->w_carga = (u16) w;
+    l->h_carga = (u16) h;
+    l->bpl_imagen = bpl;
+}
+
+/* Nota de la carga que empieza en palabra_tmem, o NULL */
+static const NotaCarga *cargar_nota_en(u32 palabra_tmem)
+{
+    u32 i;
+
+    for (i = 1; i <= ANILLO_CARGA && i <= siguiente_anillo_carga; i++) {
+        const NotaCarga *l = &anillo_carga[(siguiente_anillo_carga - i) % ANILLO_CARGA];
+
+        if (l->start <= palabra_tmem && palabra_tmem < l->end) {
+            return (l->start == palabra_tmem) ? l : NULL;
+        }
+    }
+    return NULL;
 }
 
 static const u8 *cargar_orig_en(u32 palabra_tmem)
@@ -688,6 +721,18 @@ void tmem_cargar_tile(u32 w0, u32 w1)
     }
 
     cargar_nota(t->tmem, (th - tl + 1) * t->line, s_timg.addr + (((tl * s_timg.width + sl) << s_timg.siz) >> 1));
+    {
+        /* Como GLideN64 (gDPLoadTile): el tamano de la carga, recortado a la mascara del tile */
+        u32 w = sh - sl + 1, h = th - tl + 1;
+
+        if (t->masks != 0 && w > (1u << t->masks)) {
+            w = 1u << t->masks;
+        }
+        if (t->maskt != 0 && h > (1u << t->maskt)) {
+            h = 1u << t->maskt;
+        }
+        cargar_nota_tile(w, h, (s_timg.width << s_timg.siz) >> 1, s_timg.siz);
+    }
     if (s_timg.siz == G_IM_SIZ_32b) {
         antes_de_escritura_directa(0, PALABRAS_TMEM);
         memset(firmas_paleta_validas, 0, sizeof(firmas_paleta_validas));

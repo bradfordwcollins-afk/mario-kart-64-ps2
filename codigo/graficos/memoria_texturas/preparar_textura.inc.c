@@ -1,5 +1,197 @@
 // Preparar textura
 
+/* --- Texturas HD (ver incluir/graficos/texturas_hd.h) --- */
+
+#define TAMANIO_NEG_HD 512
+
+/* Texturas ya buscadas sin HD (clave de la cache y generacion de los paquetes) */
+static struct {
+    u32 k0, k1, gen;
+} neg_hd[TAMANIO_NEG_HD];
+static u32 generacion_cache_hd;
+
+/* Tamano y paso con los que GLideN64 calcula la clave (Textures.cpp: _loadHiresTexture) */
+static int dimensiones_glide(const TileRdp *tile, const NotaCarga *nota, u32 *w, u32 *h, u32 *bpl)
+{
+    if (nota->w_carga != 0) {
+        u32 ancho_imagen = (nota->bpl_imagen * 2) >> nota->siz_carga;
+        u32 ancho = nota->w_carga < ancho_imagen ? nota->w_carga : ancho_imagen; /* min(info.width, info.texWidth) */
+
+        if (nota->siz_carga > tile->siz) {
+            ancho <<= nota->siz_carga - tile->siz;
+        }
+        *w = ancho;
+        *h = nota->h_carga;
+        if (*h & 1) {
+            (*h)--; /* hack_MK64 de GLideN64, con el que se hizo el pack */
+        }
+        *bpl = nota->bpl_imagen;
+    } else {
+        u32 tw = ((tile->lrs >> 2) - (tile->uls >> 2)) & 0x3FF;
+        u32 th = ((tile->lrt >> 2) - (tile->ult >> 2)) & 0x3FF;
+        u32 mw, mh;
+
+        tw++;
+        th++;
+        mw = tile->masks ? (1u << tile->masks) : tw;
+        mh = tile->maskt ? (1u << tile->maskt) : th;
+        *w = ((tile->cms & G_TX_CLAMP) && tw <= 256) ? (mw < tw ? mw : tw) : mw;
+        *h = (((tile->cmt & G_TX_CLAMP) && th <= 256) || mh > 256) ? (mh < th ? mh : th) : mh;
+        *bpl = (tile->siz == G_IM_SIZ_32b) ? tile->line * 16u : tile->line * 8u;
+    }
+    return *w > 0 && *h > 0;
+}
+
+/* Clave de la paleta como GLideN64: RiceCRC32 de las entradas hasta el indice mas alto usado */
+static u32 crc_paleta_hd(const TileRdp *tile, const u8 *src, u32 w, u32 h, u32 bpl)
+{
+    u8 pal[512 + 8];
+    u32 cimax = 0, x, y, base = (tile->siz == G_IM_SIZ_4b) ? (u32) tile->palette * 16 : 0;
+
+    for (y = 0; y < h; y++) {
+        const u8 *f = src + y * bpl;
+
+        if (tile->siz == G_IM_SIZ_8b) {
+            for (x = 0; x < w; x++) {
+                cimax = f[x] > cimax ? f[x] : cimax;
+            }
+        } else {
+            for (x = 0; x < w / 2; x++) {
+                u32 a = f[x] >> 4, b = f[x] & 15;
+
+                cimax = a > cimax ? a : cimax;
+                cimax = b > cimax ? b : cimax;
+            }
+        }
+    }
+    aplicar_cargas_que_tocan(256, 256);
+    memset(pal, 0, sizeof(pal));
+    for (x = base; x < 256; x++) {
+        u32 c = tmem16((256 + x) * 8);
+
+        pal[(x - base) * 2] = (u8) (c >> 8);
+        pal[(x - base) * 2 + 1] = (u8) c;
+    }
+    return texturas_hd_rice_crc(pal, cimax + 1, 1, 2, 512);
+}
+
+static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0, u32 semilla, int nativo, u32 dw, u32 dh,
+                       int espejo, int limitar_s, int limitar_t, int es_rect, InfoTextura *salida)
+{
+    const NotaCarga *nota;
+    const EntradaHd *hd;
+    EntradaCache *e;
+    MemoPrep *m;
+    u32 gw, gh, bpl, crc, pc = 0, k1, ranura, gen, hw, hh, aw, x;
+    int con_paleta, de_pendiente;
+    int envolver_s = !limitar_s, envolver_t = !limitar_t;
+    u16 ax, ay, ah;
+
+    if (espejo) {
+        return 0;
+    }
+    nota = cargar_nota_en(tile->tmem & (TAMANIO_TMEM / 8 - 1));
+    /* La region que se decodifica (dw x dh) puede ser mayor que la clave de GLideN64: los menus
+       cargan tiles de ancho potencia de 2 (un titulo de 140 va en uno de 256) y GLideN64 quita la
+       fila impar de mas (hack_MK64). La imagen HD va arriba a la izquierda y el resto se rellena. */
+    if (nota == NULL || nota->src == NULL || !dimensiones_glide(tile, nota, &gw, &gh, &bpl) || gw > dw || gh > dh ||
+        !texturas_hd_hay_tamanio(tile->fmt, tile->siz, gw, gh)) {
+        return 0;
+    }
+
+    /* Ya en la cache (HD o no) */
+    k1 = clave_contenido(tile, tlut_modo, k0 ^ semilla, dw, dh, 0, 0, &de_pendiente, 1);
+    e = NULL;
+    if (!buscar_en_cache(k0, k1, &e) && de_pendiente) {
+        /* Como en la ruta normal: la clave salio de una carga aun no copiada */
+        aplicar_cargas_pendientes();
+        k1 = clave_contenido(tile, tlut_modo, k0 ^ semilla, dw, dh, 0, 0, &de_pendiente, 1);
+        buscar_en_cache(k0, k1, &e);
+    }
+    if (e != NULL) {
+        goto encontrado;
+    }
+    gen = texturas_hd_generacion();
+    ranura = (k0 * 31 + k1) & (TAMANIO_NEG_HD - 1);
+    if (neg_hd[ranura].k0 == k0 && neg_hd[ranura].k1 == k1 && neg_hd[ranura].gen == gen) {
+        return 0;
+    }
+
+    crc = texturas_hd_rice_crc(nota->src, gw, gh, tile->siz, bpl);
+    con_paleta = tile->siz < G_IM_SIZ_16b && (tlut_modo != 0 || tile->fmt == G_IM_FMT_CI);
+    if (con_paleta) {
+        pc = crc_paleta_hd(tile, nota->src, gw, gh, bpl);
+    }
+    hd = texturas_hd_buscar(crc, tile->fmt, tile->siz, pc, con_paleta);
+    if (es_rect) {
+        /* Rectangulos (menus, HUD): solo se muestrea la imagen; sin relleno hasta la mascara y con
+           CLAMP, para no gastar atlas (un fondo de 320x240 va en tiras con mascara de 512) */
+        dw = gw;
+        dh = gh;
+        envolver_s = envolver_t = 0;
+    }
+    hw = dw * (hd ? hd->escala : 1);
+    hh = dh * (hd ? hd->escala : 1);
+    aw = (hw + 3) & ~3u; /* las filas se suben en multiplos de 4 texels, como en la ruta normal */
+    if (hd == NULL || hd->w != gw || hd->h != gh || aw * hh > MAX_DECODIFICACION) {
+        neg_hd[ranura].k0 = k0;
+        neg_hd[ranura].k1 = k1;
+        neg_hd[ranura].gen = gen;
+        return 0;
+    }
+
+    EMPEZAR_PROF(DECODIFICACION_PROF);
+    if (!texturas_hd_descomprimir(hd, decodificacion, aw, hh, (banderas & BLANCO_RGB_TMEM) ? 1 : 0) ||
+        !reservar_atlas(aw, hh, envolver_s ? aw : 4, nativo, &ax, &ay, &ah)) {
+        FIN_PROF(DECODIFICACION_PROF);
+        return 0;
+    }
+    ranura = (k0 * 31 + k1) & (TAMANIO_CACHE - 1);
+    e = &s_cache[ranura];
+    for (x = 0; x < 8; x++) {
+        if (!s_cache[(ranura + x) & (TAMANIO_CACHE - 1)].valido) {
+            e = &s_cache[(ranura + x) & (TAMANIO_CACHE - 1)];
+            break;
+        }
+    }
+    e->x = ax;
+    e->y = ay;
+    e->ranura_w = (u16) aw;
+    e->ranura_h = ah;
+    e->key[0] = k0;
+    e->key[1] = k1;
+    e->w = dw;
+    e->h = dh;
+    e->envoltura_s = (u8) envolver_s;
+    e->envoltura_t = (u8) envolver_t;
+    e->src = NULL; /* no entra en reutilizar_candidato */
+    e->nativo = (u8) nativo;
+    e->tw = (u8) ilog2_ceil(hw);
+    e->th = (u8) ilog2_ceil(hh);
+    e->escala = hd->escala;
+    if (nativo) {
+        e->clamp = GS_SETREG_CLAMP(envolver_s ? 0 : 2, envolver_t ? 0 : 2, 0, envolver_s ? 0 : hw - 1, 0, envolver_t ? 0 : hh - 1);
+    } else {
+        e->clamp = GS_SETREG_CLAMP(envolver_s ? 3 : 2, envolver_t ? 3 : 2, envolver_s ? hw - 1 : ax, envolver_s ? ax : ax + hw - 1,
+                                   envolver_t ? hh - 1 : ay, envolver_t ? ay : ay + hh - 1);
+    }
+    e->valido = 1;
+    subir_rect_textura_gs(atlas_tbp, ATLAS_TBW, ax, ay, decodificacion, aw, hh);
+    estadisticas_tmem.decodificaciones++;
+    FIN_PROF(DECODIFICACION_PROF);
+
+encontrado:
+    m = &memo[siguiente_memo++ % TAMANIO_MEMO];
+    m->version = tmem_version;
+    m->k0 = k0;
+    m->seed = semilla;
+    m->e = e;
+    m->ek0 = e->key[0];
+    m->ek1 = e->key[1];
+    rellenar_salida(e, salida);
+    return 1;
+}
+
 static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, InfoTextura *salida)
 {
     const TileRdp *tile = &tiles_rdp[indice_tile];
@@ -8,8 +200,16 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
     u32 k0, k1, semilla, x, ranura;
     EntradaCache *e;
     MemoPrep *m;
-    int nativo;
+    int nativo, es_rect;
     int de_pendiente;
+
+    /* Cambiaron los paquetes HD: lo decodificado antes puede tener ahora version HD */
+    if (texturas_hd_generacion() != generacion_cache_hd) {
+        generacion_cache_hd = texturas_hd_generacion();
+        for (x = 0; x < TAMANIO_CACHE; x++) {
+            s_cache[x].valido = 0;
+        }
+    }
 
     /* Pantallas gigantes */
     if (buscar_pantalla_gigante(cargar_orig_en(tile->tmem & (TAMANIO_TMEM / 8 - 1)), salida)) {
@@ -28,6 +228,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
          ((banderas & BLANCO_RGB_TMEM) ? 0x80000000u : 0);
     semilla = decrementar_w | (decrementar_h << 11) | ((u32) tile->cmt << 22) | ((u32) tile->masks << 24) | ((u32) tile->maskt << 28);
     /* Triangulos que repiten la textura */
+    es_rect = (banderas & TMEM_PARA_RECT) != 0;
     nativo = !(banderas & TMEM_PARA_RECT) && (!limitar_s || !limitar_t);
     if (nativo) {
         semilla ^= 0x5BD1E995u;
@@ -43,6 +244,12 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
             rellenar_salida(m->e, salida);
             return 1;
         }
+    }
+
+    if (texturas_hd_activas() &&
+        intentar_hd(tile, tlut_modo, banderas, k0, semilla, nativo, decrementar_w, decrementar_h, mir_s || mir_t, limitar_s,
+                    limitar_t, es_rect, salida)) {
+        return 1;
     }
 
     if (ci_tbp != 0 && tile->siz == G_IM_SIZ_8b && (tile->fmt == G_IM_FMT_CI || tlut_modo != 0) && !mir_s && !mir_t &&
@@ -113,6 +320,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
             e->nativo = (u8) nativo;
             e->tw = (u8) ilog2_ceil(decrementar_w);
             e->th = (u8) ilog2_ceil(decrementar_h);
+            e->escala = 1;
             if (nativo) {
                 /* Coordenadas propias */
                 e->clamp = GS_SETREG_CLAMP(envolver_s ? 0 : 2, envolver_t ? 0 : 2, 0, envolver_s ? 0 : decrementar_w - 1, 0,

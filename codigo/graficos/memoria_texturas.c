@@ -10,6 +10,7 @@
 #include "sistema/sistema_ps2.h"
 #include "graficos/memoria_texturas.h"
 #include "graficos/pantallas_gigantes.h"
+#include "graficos/texturas_hd.h"
 #include "sistema/perfilado.h"
 #include "memoria_texturas/cargas_tmem.inc.c"
 #include "memoria_texturas/decodificar_y_cache.inc.c"

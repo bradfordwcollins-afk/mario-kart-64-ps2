@@ -868,6 +868,9 @@ void manejador_estado_juego(void) {
         case MENU_SELECCION_JUGADOR_DESDE_ABANDONAR:
         case MENU_SELECCION_CIRCUITO_DESDE_ABANDONAR:
             osViBlack(0);
+#ifdef TARGET_PS2
+            texturas_hd_entrar_menus();
+#endif
             actualizar_menus();
             inicializar_rcp();
             funcion_80094A64(gfx_pool);

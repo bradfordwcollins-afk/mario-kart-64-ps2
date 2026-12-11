@@ -97,7 +97,7 @@ CFLAGS   := $(OPT) -G0 -fno-strict-aliasing -fno-common -fwrapv -ffast-math -fno
 DATAFLAGS := -O1 -G0 -fno-toplevel-reorder -fno-common -fno-zero-initialized-in-bss -w $(DEFINES) $(INCLUDES)
 ASFLAGS  := -G0 -msingle-float -march=r5900 -I incluir/juego -I . -I $(BUILD) --defsym VERSION_US=1
 
-LDFLAGS  := -T compilacion/ps2.ld -L$(BUILD) -L$(PS2SDK)/ee/lib -L$(PS2DEV)/gsKit/lib \
+LDFLAGS  := -T compilacion/ps2.ld -L$(BUILD) -L$(PS2SDK)/ee/lib -L$(PS2DEV)/gsKit/lib -L$(PS2SDK)/ports/lib \
             -Wl,-zmax-page-size=128 -Wl,--gc-sections -Wl,-Map,$(OBJDIR)/smk64.map
 # Doble precision por software: caminos rapidos primero
 SOFTDOUBLE_RAPIDO := __adddf3 __subdf3 __muldf3 __extendsfdf2 __truncdfsf2 __floatsidf __fixdfsi \
@@ -106,7 +106,7 @@ LDFLAGS += $(foreach f,$(SOFTDOUBLE_RAPIDO),-Wl,--wrap=$(f))
 ifneq ($(findstring SMK64_PROF,$(EXTRA_DEFINES)),)
   LDFLAGS += -Wl,--wrap=memcpy -Wl,--wrap=memset -Wl,--wrap=__divdf3
 endif
-LIBS     := -lgskit_toolkit -lgskit -ldmakit -laudsrv -lpad -lmtap -lmc -lcdvd -ldebug -leedebug -lpatches -lkernel -lm -lc
+LIBS     := -lgskit_toolkit -lgskit -ldmakit -laudsrv -lpad -lmtap -lmc -lcdvd -ldebug -leedebug -lpatches -lkernel -lz -lm -lc
 
 # --- Codigo (en este orden de enlace) ------------------------------------------------
 
@@ -160,7 +160,7 @@ PS2_SRC := \
   codigo/sistema/retrazo_vertical.c codigo/sistema/ritmo_fisica.c codigo/sistema/carga_rom.c \
   codigo/sistema/tareas_rsp.c codigo/depuracion/muestreo_cpu.c codigo/sistema/guardado_ps2.c \
   codigo/sistema/segmentos.c codigo/sistema/doble_precision.c codigo/sistema/cronometro_fases.c \
-  codigo/graficos/memoria_texturas.c codigo/graficos/pantallas_gigantes.c \
+  codigo/graficos/memoria_texturas.c codigo/graficos/pantallas_gigantes.c codigo/graficos/texturas_hd.c \
   codigo/carrera/ia/caminos_vehiculos.c \
   codigo/sistema/descompresion_tkmk00.c codigo/sistema/descompresion_mio0.c $(EXTRA_SRC)
 
@@ -218,6 +218,31 @@ iso: $(ELF)
 	    ISO_NOMBRE_OPL=SLUS_999.99.SuperMarioKart64$(if $(filter 1,$(DEBUG)),_DEBUG).iso \
 	    ISO_CONTENIDO=compilaciones/disco/contenido$(if $(filter 1,$(DEBUG)),_debug) \
 	    sh herramientas/crear_iso.sh $(OBJDIR)/SLUS_999.99 $(ISO_NAME)
+
+# zlib de ps2sdk-ports: imagenes de los paquetes HD (inflate)
+$(BUILD)/codigo/graficos/texturas_hd.o: CFLAGS += -I$(PS2SDK)/ports/include
+
+# Texturas HD desde un pack de GLideN64 (MK64 Reloaded): ver herramientas/texturas_hd.py
+#   make texturas_hd HD_PACK=/ruta/a/MARIOKART64 [HD_PISTAS="luigi_raceway ..."] [HD_KARTS="mario ..."]
+#                    [HD_MENUS=0] [HD_HUD=0] [HD_ITEMS=0] [HD_ESCALA_KARTS=2]
+HD_PISTAS ?= mario_raceway choco_mountain bowsers_castle banshee_boardwalk yoshi_valley frappe_snowland \
+             koopa_troopa_beach royal_raceway luigi_raceway moo_moo_farm toads_turnpike kalimari_desert \
+             sherbet_land rainbow_road wario_stadium block_fort skyscraper double_deck dks_jungle_parkway big_donut
+HD_KARTS  ?= todos
+HD_MENUS  ?= 1
+HD_HUD    ?= 1
+HD_ITEMS  ?= 1
+HD_FONDOS ?= 1
+HD_ESCALA_KARTS ?= 1
+HD_KARTS_DOBLES ?= 1
+.PHONY: texturas_hd
+texturas_hd: $(MIO0TOOL)
+	$(if $(HD_PACK),,$(error falta HD_PACK=<carpeta MARIOKART64 del pack>))
+	$(V)python3 herramientas/texturas_hd.py --pack "$(HD_PACK)" --mio0 $(MIO0TOOL) \
+	    $(foreach p,$(HD_PISTAS),--pista $(p)) $(foreach k,$(HD_KARTS),--kart $(k)) \
+	    $(if $(filter 1,$(HD_MENUS)),--menus) $(if $(filter 1,$(HD_HUD)),--hud) \
+	    $(if $(filter 1,$(HD_ITEMS)),--items) $(if $(filter 1,$(HD_FONDOS)),--fondos) --escala-karts $(HD_ESCALA_KARTS) \
+	    $(if $(filter 1,$(HD_KARTS_DOBLES)),--karts-dobles)
 
 herramientas: $(MIO0TOOL) $(DLPACKER)
 

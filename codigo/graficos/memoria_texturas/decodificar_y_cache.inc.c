@@ -100,6 +100,7 @@ typedef struct {
     const u8 *src; /* RAM de la que se cargo (reutilizacion del hueco) */
     u8 nativo;     /* hueco alineado a pagina con TEX0 propio y REPEAT del GS */
     u8 tw, th;     /* log2 del tamano (TEX0 propio) */
+    u8 escala;     /* texels del GS por texel del N64 (texturas HD; 0 o 1: original) */
 } EntradaCache;
 
 static EntradaCache s_cache[TAMANIO_CACHE];
@@ -553,6 +554,17 @@ static void rellenar_salida(EntradaCache *e, InfoTextura *salida)
         salida->maceta_h_inv = 1.0f / salida->maceta_h;
         salida->origen_s = (float) e->x;
         salida->origen_t = (float) e->y;
+    }
+    if (e->escala > 1) {
+        /* Textura HD: todo en texels del N64, salvo CLAMP que va en los del GS */
+        float k = (float) e->escala, ik = 1.0f / k;
+
+        salida->maceta_w *= ik;
+        salida->maceta_h *= ik;
+        salida->maceta_w_inv *= k;
+        salida->maceta_h_inv *= k;
+        salida->origen_s *= ik;
+        salida->origen_t *= ik;
     }
     salida->envoltura_s = e->envoltura_s;
     salida->envoltura_t = e->envoltura_t;

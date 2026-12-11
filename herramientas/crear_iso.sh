@@ -35,6 +35,13 @@ if [ -n "${ISO_ROM:-}" ]; then
     cp "$ISO_ROM" "$STAGE/SMK64ROM.BIN"
     touch -d "@$SOURCE_DATE_EPOCH" "$STAGE/SMK64ROM.BIN"
 fi
+# Texturas HD (make texturas_hd), si las hay
+HD_DIR=${ISO_TEXTURAS_HD:-recursos/texturas_hd}
+for f in "$HD_DIR"/HD*.BIN; do
+    [ -f "$f" ] || continue
+    cp "$f" "$STAGE/"
+    touch -d "@$SOURCE_DATE_EPOCH" "$STAGE/$(basename "$f")"
+done
 touch -d "@$SOURCE_DATE_EPOCH" "$STAGE"
 
 genisoimage -quiet -iso-level 1 -input-charset iso8859-1 \

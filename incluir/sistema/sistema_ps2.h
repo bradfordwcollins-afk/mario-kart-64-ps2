@@ -65,6 +65,10 @@ extern u8 __rom_end[];
 int inicializar_rom_ps2(const char *camino_arranque);
 void esperar_rom_ps2(const void *direccion, u32 size);
 void progreso_rom_ps2(u32 *cargado_2, u32 *total);
+/* Archivo entero del disco o del host (ver carga_rom.c) */
+s32 leer_archivo_disco_ps2(const char *nombre, void *destino, u32 maximo);
+/* 1 cuando toda la ROM ya esta en la RAM */
+int rom_ps2_cargada(void);
 extern volatile int esperando_rom_ps2;
 
 #endif

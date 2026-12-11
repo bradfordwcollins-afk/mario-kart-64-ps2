@@ -248,3 +248,101 @@ void progreso_rom_ps2(u32 *cargado_2, u32 *total)
     *cargado_2 = cantidad_cargado;
     *total = trozos;
 }
+
+/* Otros archivos del disco (texturas HD): se leen enteros cuando la ROM ya esta en la RAM, para
+   no compartir la unidad con el hilo cargador. Devuelve los bytes del archivo, -1 si no existe y
+   -2 si no cabe o falla la lectura. Con destino NULL solo dice el tamano. En el disco se leen
+   sectores enteros: maximo tiene que llegar al tamano redondeado a 2048. */
+s32 leer_archivo_disco_ps2(const char *nombre, void *destino, u32 maximo)
+{
+    static int cd_iniciado;
+    char camino[64];
+    s32 r = -1;
+    int intr;
+
+    while (!todos_cargado && !fatal) {
+        DelayThread(2000);
+    }
+    if (fatal) {
+        return -2;
+    }
+    intr = DI();
+    esperando_rom_ps2++; /* el perro guardian da el tiempo de una carga */
+    if (intr) {
+        EI();
+    }
+    if (!desde_disc) {
+        FILE *f;
+
+        snprintf(camino, sizeof(camino), "host:%s", nombre);
+        bloquear_host();
+        f = fopen(camino, "rb");
+        if (f != NULL) {
+            long tam;
+
+            fseek(f, 0, SEEK_END);
+            tam = ftell(f);
+            if (tam < 0) {
+                r = -2;
+            } else if (destino == NULL) {
+                r = (s32) tam;
+            } else if ((u32) tam > maximo) {
+                r = -2;
+            } else {
+                fseek(f, 0, SEEK_SET);
+                r = (fread(destino, 1, (size_t) tam, f) == (size_t) tam) ? (s32) tam : -2;
+            }
+            fclose(f);
+        }
+        desbloquear_host();
+    }
+    if (r == -1) {
+        sceCdlFILE archivo;
+
+        snprintf(camino, sizeof(camino), "\\%s;1", nombre);
+        if (!desde_disc && !cd_iniciado) {
+            sceCdInit(SCECdINoD);
+        }
+        cd_iniciado = 1;
+        if (sceCdSearchFile(&archivo, camino)) {
+            u32 sectores = (archivo.size + 2047) / 2048;
+
+            if (destino == NULL) {
+                r = (s32) archivo.size;
+            } else if (sectores * 2048 > maximo) {
+                r = -2;
+            } else {
+                sceCdRMode mode;
+                int intentos;
+
+                mode.trycount = 16;
+                mode.spindlctrl = SCECdSpinNom;
+                mode.datapattern = SCECdSecS2048;
+                mode.pad = 0;
+                r = -2;
+                for (intentos = 0; intentos < 8 && r < 0; intentos++) {
+                    if (sceCdRead(archivo.lsn, sectores, destino, &mode) && esperar_cd(30000) &&
+                        sceCdGetError() == SCECdErNO) {
+                        r = (s32) archivo.size;
+                    } else {
+                        DelayThread(20000);
+                    }
+                }
+                if (r < 0) {
+                    registrar("disco: no se pudo leer %s", nombre);
+                }
+            }
+        }
+    }
+    intr = DI();
+    esperando_rom_ps2--;
+    if (intr) {
+        EI();
+    }
+    return r;
+}
+
+int rom_ps2_cargada(void)
+{
+    return todos_cargado || fatal;
+}

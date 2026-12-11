@@ -23,6 +23,9 @@
 #include "recursos/pistas/todas_listas_empaquetadas.h"
 #include "menus/menus.h"
 #include "datos/otras_texturas.h"
+#ifdef TARGET_PS2
+#include "graficos/texturas_hd.h"
+#endif
 
 extern s32 temporizador_demo;
 extern s16 dato_802BA048;
@@ -199,6 +202,10 @@ void preparar_carrera(void) {
     } else {
         siguiente_libre_memoria_direccion = dato_8015F730;
     }
+#ifdef TARGET_PS2
+    texturas_hd_preparar_carrera(id_circuito_actual);
+    MARCAR_TIEMPOS_PS2("texturas HD");
+#endif
     funcion_802969F8();
     MARCAR_TIEMPOS_PS2("func_802969F8");
     funcion_80005310();
