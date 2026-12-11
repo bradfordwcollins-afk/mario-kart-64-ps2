@@ -43,6 +43,7 @@ COMODIN = 1      # banderas: la paleta no cuenta (#$ en el pack)
 SIN_PALETA = 2   # banderas: textura sin paleta
 CLUT_COMPARTIDA = 4  # banderas: solo indices; la CLUT va en la cabecera del paquete
 DEFLATE = 8          # banderas: imagen en deflate crudo (zlib, sin cabecera) en vez de MIO0
+SUAVIZAR = 16        # banderas: el juego la amplia a 2x al descomprimirla (karts a 1x)
 MAX_TEXELS_HD = 256 * 256
 
 
@@ -331,7 +332,7 @@ def comprimir(mio0, datos):
         return open(b, 'rb').read()
 
 
-def escribir_paquete(camino, entradas, escala, mio0, compartida=False, binario=False):
+def escribir_paquete(camino, entradas, escala, mio0, compartida=False, binario=False, suavizar=False):
     """entradas: [(crc, crc_pal, fmt, siz, w, h, banderas, png)]
     compartida: una CLUT para todo el paquete (karts: la mitad de RAM que con una por imagen)."""
     entradas = sorted(entradas, key=lambda e: (e[0], e[1], e[2], e[3]))
@@ -365,6 +366,8 @@ def escribir_paquete(camino, entradas, escala, mio0, compartida=False, binario=F
             datos += comp
         desplazamiento, largo = ya[clave_img]
         banderas |= DEFLATE
+        if suavizar:
+            banderas |= SUAVIZAR
         if compartida:
             banderas |= CLUT_COMPARTIDA
         filas.append(struct.pack('<IIBBBBHHII', crc, pc, fmt, siz, escala, banderas, w, h, desplazamiento, largo))
@@ -394,6 +397,8 @@ def main():
     ap.add_argument('--escala', type=int, default=2, choices=[1, 2, 4], help='menus, HUD y pistas')
     ap.add_argument('--escala-karts', type=int, default=1, choices=[1, 2, 4],
                     help='karts (1: los 8 casi caben en la RAM libre; 2: solo 2)')
+    ap.add_argument('--sin-suavizar', action='store_true',
+                    help='los karts a 1x se ven a 1x (sin ampliarlos a 2x en el juego)')
     ap.add_argument('--karts-dobles', action='store_true',
                     help='ademas HDKDn.BIN a 2x, para carreras sin CPU de 1 o 2 jugadores')
     ap.add_argument('--ruedas', action='store_true',
@@ -434,7 +439,8 @@ def main():
         entradas, faltan = claves_kart(kart, indice, a.ruedas)
         for prefijo, escala in [('HDK', a.escala_karts)] + ([('HDKD', 2)] if a.karts_dobles else []):
             nombre = '%s%d.BIN' % (prefijo, KARTS.index(kart))
-            n, imgs, total = escribir_paquete(os.path.join(a.salida, nombre), entradas, escala, a.mio0, compartida=True)
+            n, imgs, total = escribir_paquete(os.path.join(a.salida, nombre), entradas, escala, a.mio0, compartida=True,
+                                              suavizar=(escala == 1 and not a.sin_suavizar))
             print('%-20s %s: %d claves, %d imagenes, %d sin HD, %d KB' % (kart, nombre, n, imgs, faltan, total // 1024))
 
 

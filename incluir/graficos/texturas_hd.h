@@ -19,7 +19,7 @@
  *       u32 crc_paleta   RiceCRC32 de la paleta (0 si no tiene o si es comodin)
  *       u8  fmt, siz     formato del RDP (G_IM_FMT_*, G_IM_SIZ_*)
  *       u8  escala       texels HD por texel del N64
- *       u8  banderas     HD_COMODIN, HD_SIN_PALETA, HD_CLUT_COMPARTIDA
+ *       u8  banderas     HD_COMODIN, HD_SIN_PALETA, HD_CLUT_COMPARTIDA, HD_DEFLATE, HD_SUAVIZAR
  *       u16 w, h         tamano original (el que usa GLideN64 para la clave)
  *       u32 desplazamiento, u32 largo   imagen comprimida (MIO0, o deflate crudo con HD_DEFLATE)
  *                                       desde el principio del archivo
@@ -32,6 +32,8 @@
 #define HD_SIN_PALETA      2
 #define HD_CLUT_COMPARTIDA 4 /* los indices usan la CLUT de la cabecera */
 #define HD_DEFLATE         8 /* imagen en deflate crudo (zlib) en vez de MIO0 */
+#define HD_SUAVIZAR       16 /* al descomprimir se amplia a 2x (borde EPX, interior bilineal):
+                                los karts a 1x, sin gastar RAM */
 
 typedef struct {
     u32 crc, crc_paleta;
@@ -57,6 +59,9 @@ int texturas_hd_hay_tamanio(u32 fmt, u32 siz, u32 w, u32 h);
 
 /* Busca la textura; devuelve la entrada o NULL. Con crc_paleta 0 solo valen las sin paleta. */
 const EntradaHd *texturas_hd_buscar(u32 crc, u32 fmt, u32 siz, u32 crc_paleta, int con_paleta);
+
+/* Texels del GS por texel del N64 de esa entrada (escala, o el doble si se amplia). */
+u32 texturas_hd_escala(const EntradaHd *e);
 
 /* Descomprime la imagen en CT32 (texels del GS, con el alfa ya en la escala del GS) en un bloque
    de paso x alto texels (>= w*escala x h*escala); lo que sobra repite el borde. */

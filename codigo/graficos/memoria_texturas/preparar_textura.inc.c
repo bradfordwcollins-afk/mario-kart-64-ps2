@@ -130,8 +130,8 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
         dh = gh;
         envolver_s = envolver_t = 0;
     }
-    hw = dw * (hd ? hd->escala : 1);
-    hh = dh * (hd ? hd->escala : 1);
+    hw = dw * (hd ? texturas_hd_escala(hd) : 1);
+    hh = dh * (hd ? texturas_hd_escala(hd) : 1);
     aw = (hw + 3) & ~3u; /* las filas se suben en multiplos de 4 texels, como en la ruta normal */
     if (hd == NULL || hd->w != gw || hd->h != gh || aw * hh > MAX_DECODIFICACION) {
         neg_hd[ranura].k0 = k0;
@@ -168,7 +168,7 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
     e->nativo = (u8) nativo;
     e->tw = (u8) ilog2_ceil(hw);
     e->th = (u8) ilog2_ceil(hh);
-    e->escala = hd->escala;
+    e->escala = (u8) texturas_hd_escala(hd);
     if (nativo) {
         e->clamp = GS_SETREG_CLAMP(envolver_s ? 0 : 2, envolver_t ? 0 : 2, 0, envolver_s ? 0 : hw - 1, 0, envolver_t ? 0 : hh - 1);
     } else {

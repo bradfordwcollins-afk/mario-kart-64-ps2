@@ -58,6 +58,11 @@ static s8 kart_cargado[MAX_KARTS_HD] = { -1, -1, -1, -1, -1, -1, -1, -1 };
 static u32 tamanios[TAMANIO_TAMANIOS]; /* 0: vacio */
 static int activas;
 static u32 generacion = 1;
+/* HD_SUAVIZAR (karts a 1x ampliados a 2x) en los karts de la CPU se quita en pantalla partida con
+   CPU (Gran Premio de 2 jugadores): ahi los 8 karts se dibujan dos veces y a 2x llenaban el atlas
+   de texturas. Los de los humanos se amplian siempre. */
+static int suavizar_activo = 1;
+static int karts_humanos; /* paquete_kart[0 .. karts_humanos-1] son los de los jugadores humanos */
 static u8 imagen[MAX_IMAGEN] __attribute__((aligned(64)));
 
 static inline uintptr_t alinear(uintptr_t v, uintptr_t a)
@@ -267,6 +272,15 @@ void texturas_hd_preparar_carrera(s32 id_circuito)
         }
     }
     humanos_validos = n;
+    karts_humanos = n;
+    {
+        int s = !(seleccion_modo == MODO_GRAN_PREMIO && humanos_validos >= 2);
+
+        if (s != suavizar_activo) {
+            suavizar_activo = s;
+            generacion++; /* lo ya decodificado cambia de tamano */
+        }
+    }
     if (seleccion_modo == MODO_GRAN_PREMIO) {
         for (c = 0; c < 8; c++) {
             for (i = 0; i < n && querer[i] != c; i++) {
@@ -468,6 +482,97 @@ static int inflar(const u8 *orig, u32 largo, u8 *dest, u32 tam)
     return inflate(&zs, Z_FINISH) == Z_STREAM_END && zs.total_out == tam;
 }
 
+/* Se amplia a 2x: siempre los karts de los humanos (pocas texturas aunque la pantalla vaya
+   partida) y los de la CPU salvo con suavizar_activo a 0. */
+static int suavizar_entrada(const EntradaHd *e)
+{
+    int i;
+
+    if (!(e->banderas & HD_SUAVIZAR)) {
+        return 0;
+    }
+    if (suavizar_activo) {
+        return 1;
+    }
+    for (i = 0; i < karts_humanos && i < MAX_KARTS_HD; i++) {
+        const Paquete *p = &paquete_kart[i];
+
+        if (p->base != NULL && e >= p->tabla && e < p->tabla + p->n) {
+            return 1;
+        }
+    }
+    return 0;
+}
+
+u32 texturas_hd_escala(const EntradaHd *e)
+{
+    return (u32) e->escala * (suavizar_entrada(e) ? 2u : 1u);
+}
+
+#define MAX_SUAVIZAR (128 * 128)
+static u32 base_suavizar[MAX_SUAVIZAR];
+
+/* Amplia a 2x una imagen CT32 con alfa todo o nada (0 transparente):
+   - el borde (la mascara de alfa) con EPX/Scale2x, que redondea las escaleras;
+   - el color, bilineal (pesos 9-3-3-1) solo con los vecinos opacos, sin oscurecer los bordes. */
+static void suavizar_2x(const u32 *o, u32 w, u32 h, u32 *d, u32 paso)
+{
+    u32 x, y;
+
+    for (y = 0; y < h; y++) {
+        for (x = 0; x < w; x++) {
+            u32 ym = y ? y - 1 : 0, yp = y + 1 < h ? y + 1 : y, xm = x ? x - 1 : 0, xp = x + 1 < w ? x + 1 : x;
+            u32 p = o[y * w + x];
+            int P = (p >> 24) != 0;
+            int A = (o[ym * w + x] >> 24) != 0, B = (o[y * w + xp] >> 24) != 0;
+            int C = (o[y * w + xm] >> 24) != 0, D = (o[yp * w + x] >> 24) != 0;
+            int m[4];
+            int k;
+
+            m[0] = (C == A && C != D && A != B) ? A : P;
+            m[1] = (A == B && A != C && B != D) ? B : P;
+            m[2] = (D == C && D != B && C != A) ? C : P;
+            m[3] = (B == D && B != A && D != C) ? D : P;
+            for (k = 0; k < 4; k++) {
+                u32 dy = k >> 1, dx = k & 1;
+                u32 *t = &d[(y * 2 + dy) * paso + x * 2 + dx];
+
+                if (!m[k]) {
+                    *t = 0;
+                    continue;
+                }
+                {
+                    /* Vecinos de la cuarta parte del texel: el propio, el de su lado en x, en y y la diagonal */
+                    u32 vy = dy ? yp : ym, vx = dx ? xp : xm;
+                    u32 v[4], w4[4] = { 9, 3, 3, 1 };
+                    u32 r = 0, g = 0, b = 0, a = 0, peso = 0, q;
+
+                    v[0] = p;
+                    v[1] = o[y * w + vx];
+                    v[2] = o[vy * w + x];
+                    v[3] = o[vy * w + vx];
+                    for (q = 0; q < 4; q++) {
+                        if (v[q] >> 24) {
+                            r += (v[q] & 0xFF) * w4[q];
+                            g += ((v[q] >> 8) & 0xFF) * w4[q];
+                            b += ((v[q] >> 16) & 0xFF) * w4[q];
+                            a += (v[q] >> 24) * w4[q];
+                            peso += w4[q];
+                        }
+                    }
+                    if (peso == 0) {
+                        /* Texel nuevo del borde sin vecinos opacos en su cuadrante: el opaco mas cercano */
+                        *t = P ? p : ((A ? o[ym * w + x] : B ? o[y * w + xp] : C ? o[y * w + xm] : o[yp * w + x]));
+                    } else {
+                        *t = ((r + peso / 2) / peso) | (((g + peso / 2) / peso) << 8) | (((b + peso / 2) / peso) << 16) |
+                             (((a + peso / 2) / peso) << 24);
+                    }
+                }
+            }
+        }
+    }
+}
+
 int texturas_hd_descomprimir(const EntradaHd *e, u32 *destino, u32 paso, u32 alto, u32 blanco)
 {
     const Paquete *p = paquete_de(e);
@@ -475,9 +580,12 @@ int texturas_hd_descomprimir(const EntradaHd *e, u32 *destino, u32 paso, u32 alt
     u32 clut[256];
     u32 w = (u32) e->w * e->escala, h = (u32) e->h * e->escala;
     u32 cabecera = (e->banderas & HD_CLUT_COMPARTIDA) ? 0 : 1024;
+    int suavizar = suavizar_entrada(e);
+    u32 sw = suavizar ? w * 2 : w, sh = suavizar ? h * 2 : h; /* tamano final */
     u32 tam, i, x, y;
 
-    if (p == NULL || paso < w || alto < h || e->desplazamiento + e->largo > p->reservado || e->largo < 16) {
+    if (p == NULL || paso < sw || alto < sh || e->desplazamiento + e->largo > p->reservado || e->largo < 16 ||
+        (suavizar && w * h > MAX_SUAVIZAR)) {
         return 0;
     }
     comp = p->base + e->desplazamiento;
@@ -505,24 +613,35 @@ int texturas_hd_descomprimir(const EntradaHd *e, u32 *destino, u32 paso, u32 alt
     } else {
         return 0;
     }
-    if (blanco) {
-        for (i = 0; i < 256; i++) {
-            clut[i] |= 0x00FFFFFFu;
+    idx = imagen + cabecera;
+    if (suavizar) {
+        for (i = 0; i < w * h; i++) {
+            base_suavizar[i] = clut[idx[i]];
+        }
+        suavizar_2x(base_suavizar, w, h, destino, paso);
+    } else {
+        for (y = 0; y < h; y++) {
+            u32 *fila = destino + y * paso;
+
+            for (x = 0; x < w; x++) {
+                fila[x] = clut[*idx++];
+            }
         }
     }
-    idx = imagen + cabecera;
-    for (y = 0; y < h; y++) {
+    for (y = 0; y < sh; y++) {
         u32 *fila = destino + y * paso;
 
-        for (x = 0; x < w; x++) {
-            fila[x] = clut[*idx++];
+        if (blanco) {
+            for (x = 0; x < sw; x++) {
+                fila[x] |= 0x00FFFFFFu;
+            }
         }
-        for (; x < paso; x++) {
-            fila[x] = fila[w - 1]; /* relleno: se repite el borde */
+        for (x = sw; x < paso; x++) {
+            fila[x] = fila[sw - 1]; /* relleno: se repite el borde */
         }
     }
-    for (; y < alto; y++) {
-        memcpy(destino + y * paso, destino + (h - 1) * paso, paso * sizeof(u32));
+    for (y = sh; y < alto; y++) {
+        memcpy(destino + y * paso, destino + (sh - 1) * paso, paso * sizeof(u32));
     }
     return 1;
 }
