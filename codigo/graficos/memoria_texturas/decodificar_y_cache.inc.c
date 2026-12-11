@@ -555,6 +555,7 @@ static void rellenar_salida(EntradaCache *e, InfoTextura *salida)
         salida->origen_s = (float) e->x;
         salida->origen_t = (float) e->y;
     }
+    salida->escala = e->escala > 1 ? (float) e->escala : 1.0f;
     if (e->escala > 1) {
         /* Textura HD: todo en texels del N64, salvo CLAMP que va en los del GS */
         float k = (float) e->escala, ik = 1.0f / k;
@@ -951,6 +952,7 @@ static int preparar_ci(const TileRdp *tile, int tlut_modo, int banderas, u32 dec
     salida->origen_t = 0.0f;
     salida->envoltura_s = (u8) envolver_s;
     salida->envoltura_t = (u8) envolver_t;
+    salida->escala = 1.0f;
     return 1;
 }
 

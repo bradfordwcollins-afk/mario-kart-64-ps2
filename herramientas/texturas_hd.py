@@ -253,6 +253,19 @@ def alfa_gs(a):
     return (a * 128 + 127) // 255
 
 
+def alfa_binario(im):
+    """Alfa todo o nada (al 50%), como las texturas RGBA16 del N64: el juego dibuja los menus y el
+    HUD con prueba de alfa y sin mezcla, y un borde semitransparente sale opaco (y blanquecino en
+    muchas imagenes del pack). Lo transparente queda en negro, como en las texturas originales:
+    algunas se dibujan sin mirar el alfa (las caras de la seleccion de personaje, con fondo negro)."""
+    import numpy as np
+    a = np.asarray(im).astype(np.uint8).copy()
+    transparente = a[:, :, 3] < 128
+    a[transparente] = 0
+    a[~transparente, 3] = 255
+    return Image.fromarray(a, 'RGBA')
+
+
 def cuantizar(im):
     """Imagen RGBA -> CLUT de 256 colores (formato de la cache: R | G<<8 | B<<16 | A_GS<<24) + indices."""
     q = im.quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
@@ -318,7 +331,7 @@ def comprimir(mio0, datos):
         return open(b, 'rb').read()
 
 
-def escribir_paquete(camino, entradas, escala, mio0, compartida=False):
+def escribir_paquete(camino, entradas, escala, mio0, compartida=False, binario=False):
     """entradas: [(crc, crc_pal, fmt, siz, w, h, banderas, png)]
     compartida: una CLUT para todo el paquete (karts: la mitad de RAM que con una por imagen)."""
     entradas = sorted(entradas, key=lambda e: (e[0], e[1], e[2], e[3]))
@@ -344,7 +357,7 @@ def escribir_paquete(camino, entradas, escala, mio0, compartida=False):
         clave_img = (png, w * escala, h * escala)
         if clave_img not in ya:
             im = redim[(png, w, h)]
-            crudo = indices_compartida(im, paleta_img) if compartida else cuantizar(im)
+            crudo = indices_compartida(im, paleta_img) if compartida else cuantizar(alfa_binario(im) if binario else im)
             comp = comprimir_deflate(crudo)
             while len(datos) % 16:
                 datos.append(0)
@@ -374,7 +387,7 @@ def main():
     ap.add_argument('--menus', action='store_true', help='HDMENU.BIN: menus y pantallas de inicio')
     ap.add_argument('--hud', action='store_true', help='HDHUD.BIN: HUD de carrera')
     ap.add_argument('--items', action='store_true', help='HDITEM.BIN: caparazones y platanos')
-    ap.add_argument('--escala-items', type=int, default=1, choices=[1, 2, 4])
+    ap.add_argument('--escala-items', type=int, default=2, choices=[1, 2, 4])
     ap.add_argument('--fondos', action='store_true', help='HDFONDO.BIN: fondos de titulo y menus')
     ap.add_argument('--escala-fondos', type=int, default=1, choices=[1, 2, 4],
                     help='1: a 2x un fondo de 320x240 llena el atlas de texturas de los menus')
@@ -400,13 +413,14 @@ def main():
     for activo, nombre, carpetas, escala, compartida in (
             (a.menus, 'HDMENU.BIN', CARPETAS_MENU, a.escala, False),
             (a.hud, 'HDHUD.BIN', CARPETAS_HUD, a.escala, False),
-            # Pocos colores: una CLUT para todo (57 KB en vez de 129 KB a 1x)
+            # Pocos colores: una CLUT para todo (129 KB a 2x)
             (a.items, 'HDITEM.BIN', CARPETAS_ITEMS, a.escala_items, True),
             (a.fondos, 'HDFONDO.BIN', CARPETAS_FONDOS, a.escala_fondos, False)):
         if not activo:
             continue
         entradas, sin_tamanio = claves_carpetas(a.pack, carpetas)
-        n, imgs, total = escribir_paquete(os.path.join(a.salida, nombre), entradas, escala, a.mio0, compartida)
+        n, imgs, total = escribir_paquete(os.path.join(a.salida, nombre), entradas, escala, a.mio0, compartida,
+                                          binario=nombre in ('HDMENU.BIN', 'HDHUD.BIN'))
         print('%-20s %s: %d claves, %d imagenes, %d KB%s' % ('+'.join(carpetas), nombre, n, imgs, total // 1024,
               (', %d sin tamano en mk64.tdb' % sin_tamanio) if sin_tamanio else ''))
     for pista in a.pista:

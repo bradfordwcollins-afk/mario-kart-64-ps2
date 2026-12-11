@@ -25,6 +25,8 @@ typedef struct {
     float maceta_w_inv, maceta_h_inv;
     float origen_s, origen_t;   /* origen del hueco dentro de la textura del GS */
     u8 envoltura_s, envoltura_t;    /* 1: el eje repite (REGION_REPEAT) */
+    float escala;   /* texels del GS por texel del N64: 1, o 2 en una textura HD. origen_*, width y
+                       height van en texels del N64; CLAMP (y lo que se escriba en el) en los del GS */
 } InfoTextura;
 
 void tmem_inicializar(void);

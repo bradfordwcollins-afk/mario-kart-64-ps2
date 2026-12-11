@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-ID=SLUS_999.99
+ID=${ISO_ID:-SLUS_999.99}   # numero de serie (el fpkg de PS4 saca de aqui su TITLE_ID)
 VOLUME=SMK64_PS2
 ELF=${1:-build/ps2/$ID}
 ISO=${2:-compilaciones/SLUS_999.99.SuperMarioKart64.iso}

@@ -531,8 +531,8 @@ static void agregar_pasada_rect(int tile, const VerticeGs *a, const VerticeGs *b
     agregar.tex0 = blanco.tex0 | ((u64) (alpha_desde_tex ? 1 : 0) << 34);
     agregar.clamp = (St.gs.clamp == St.tex.clamp)
                         ? blanco.clamp
-                        : desplazar_clamp_region(St.gs.clamp, (int) (blanco.origen_s - St.tex.origen_s),
-                                                 (int) (blanco.origen_t - St.tex.origen_t));
+                        : desplazar_clamp_region(St.gs.clamp, (int) floorf((blanco.origen_s - St.tex.origen_s) * St.tex.escala + 0.5f),
+                                                 (int) floorf((blanco.origen_t - St.tex.origen_t) * St.tex.escala + 0.5f));
     agregar.alpha = GS_SETREG_ALPHA(0, 2, 0, 1, 0);
     agregar.prim = (agregar.prim | (1 << 6)) & ~(1u << 5); /* ABE si, FGE no */
     gs_aplicar_estado(&agregar);
@@ -626,19 +626,22 @@ static void dibujar_texrect(u32 w0, u32 w1, u32 mitad2, u32 halfc, int voltear)
                 int maxu = (int) St.tex.width - 1;
                 int lo = lento < 0 ? 0 : (lento > maxu ? maxu : lento);
                 int hi = shi < lo ? lo : (shi > maxu ? maxu : shi);
-                u32 apagado = (u32) St.tex.origen_s;
+                /* En texels del GS: una textura HD tiene escala texels por texel del N64 */
+                u32 k = (u32) St.tex.escala;
+                u32 apagado = (u32) (St.tex.origen_s * St.tex.escala + 0.5f);
 
-                clamp = (clamp & ~((u64) 3 | ((u64) 0xFFFFF << 4))) | 2 | ((u64) (apagado + lo) << 4) |
-                        ((u64) (apagado + hi) << 14);
+                clamp = (clamp & ~((u64) 3 | ((u64) 0xFFFFF << 4))) | 2 | ((u64) (apagado + lo * k) << 4) |
+                        ((u64) (apagado + (hi + 1) * k - 1) << 14);
             }
             if (!St.tex.envoltura_t || (tlo >= 0 && thi < (int) St.tex.height)) {
                 int maxv = (int) St.tex.height - 1;
                 int lo = tlo < 0 ? 0 : (tlo > maxv ? maxv : tlo);
                 int hi = thi < lo ? lo : (thi > maxv ? maxv : thi);
-                u32 apagado = (u32) St.tex.origen_t;
+                u32 k = (u32) St.tex.escala;
+                u32 apagado = (u32) (St.tex.origen_t * St.tex.escala + 0.5f);
 
-                clamp = (clamp & ~(((u64) 3 << 2) | ((u64) 0xFFFFF << 24))) | ((u64) 2 << 2) | ((u64) (apagado + lo) << 24) |
-                        ((u64) (apagado + hi) << 34);
+                clamp = (clamp & ~(((u64) 3 << 2) | ((u64) 0xFFFFF << 24))) | ((u64) 2 << 2) | ((u64) (apagado + lo * k) << 24) |
+                        ((u64) (apagado + (hi + 1) * k - 1) << 34);
             }
             if (clamp != St.gs.clamp) {
                 St.gs.clamp = clamp;

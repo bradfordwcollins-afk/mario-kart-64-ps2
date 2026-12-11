@@ -107,6 +107,7 @@ int buscar_pantalla_gigante(const void *orig_, InfoTextura *salida)
         salida->maceta_h_inv = 1.0f / 32.0f;
         salida->origen_s = 0.0f;
         salida->origen_t = 0.0f;
+        salida->escala = 1.0f;
         salida->envoltura_s = 0;
         salida->envoltura_t = 0;
         return 1;
