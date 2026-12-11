@@ -927,6 +927,7 @@ void comprobar_item_usar_jugador(void) {
     }
 }
 
+#include "juego/trucos.h"
 #include "carrera/actores/caparazon_verde/actualizar.inc.c"
 
 #include "carrera/actores/caparazones_azul_y_rojo/actualizar.inc.c"

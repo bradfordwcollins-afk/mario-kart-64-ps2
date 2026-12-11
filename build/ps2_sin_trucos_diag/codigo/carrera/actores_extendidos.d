@@ -28,6 +28,7 @@ build/ps2_sin_trucos_diag/codigo/carrera/actores_extendidos.o: \
  incluir/carrera/actualizar_objetos.h incluir/carrera/animacion.h \
  incluir/juego/objetos.h incluir/juego/curvas.h incluir/carrera/efectos.h \
  incluir/juego/sonidos.h codigo/carrera/actores/banana/actualizar.inc.c \
+ incluir/juego/trucos.h \
  codigo/carrera/actores/caparazon_verde/actualizar.inc.c \
  codigo/carrera/actores/caparazones_azul_y_rojo/actualizar.inc.c
 incluir/libultra/ultra64.h:
@@ -87,5 +88,6 @@ incluir/juego/curvas.h:
 incluir/carrera/efectos.h:
 incluir/juego/sonidos.h:
 codigo/carrera/actores/banana/actualizar.inc.c:
+incluir/juego/trucos.h:
 codigo/carrera/actores/caparazon_verde/actualizar.inc.c:
 codigo/carrera/actores/caparazones_azul_y_rojo/actualizar.inc.c:
