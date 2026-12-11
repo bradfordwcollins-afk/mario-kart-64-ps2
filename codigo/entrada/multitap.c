@@ -15,6 +15,7 @@ static int mtap_cargado; /* sin XMTAPMAN, mtapInit() esperaria su servidor RPC p
 static int mtap_abierto[PUERTOS_MANDO_PS2];
 static int mtap_conectado[PUERTOS_MANDO_PS2];
 static u32 ultima_vigilancia;
+static u32 inicio_vigilancia;
 
 int cargar_modulos_mando_ps2(void)
 {
@@ -75,6 +76,14 @@ int vigilar_multitap_ps2(void)
     int puerto, cambio = 0;
     u32 ahora = contador_vblank();
 
+    /* Solo los primeros segundos tras arrancar: en el emulador de PS4 el multitap no se quita, y
+       preguntar cada segundo (una llamada RPC al IOP) coincidia con la carga del disco y el audio. */
+    if (inicio_vigilancia == 0) {
+        inicio_vigilancia = ahora ? ahora : 1;
+    }
+    if (ahora - inicio_vigilancia > 60 * 10) {
+        return 0;
+    }
     if (ahora - ultima_vigilancia < 60) {
         return 0;
     }

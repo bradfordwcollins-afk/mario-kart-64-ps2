@@ -993,72 +993,72 @@ Archive member included to satisfy reference by file (symbol)
 
 Discarded input sections
 
- .reginfo       0x00000000       0x18 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .reginfo       0x00000000       0x18 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .MIPS.abiflags
-                0x00000000       0x18 /tmp/cclSCKEv.ltrans0.ltrans.o
- .pdr           0x00000000      0xac0 /tmp/cclSCKEv.ltrans0.ltrans.o
- .comment       0x00000000       0x13 /tmp/ccSFOzh3.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cceuPDKm.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccpqWYhJ.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccxz8e5D.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccj5FG8n.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccUxgug8.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccR7CwOF.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccsRnclu.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccwBGjo6.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc3sMfx1.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccKAzjVX.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSe5mxF.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccOhjU9m.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccOex1AN.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc8apm0Y.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccDfRTCa.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccTfQrSo.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSoLjNr.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccJjvXwS.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSWWvf0.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc0t7vMS.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccOqnwJG.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccGggI20.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccb2TWt9.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccGI4332.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccCDbOo3.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cceCaB9h.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc8Yure1.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccWwyTUP.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccEtIbaI.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccRNIRW1.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccNGMY7w.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccuctP9p.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc7NSEBL.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cctspA4A.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccz5ZMTQ.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc6hth94.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccWTMlZL.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc0fuxIp.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccJolUhd.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccTQGKNF.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cctvMu1l.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc1kapcW.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccyC4LLT.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccqSVdHJ.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccPDnn7S.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccxy6OtY.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccRqzpbb.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccyZ9lUK.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccuLRYPM.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccItcfOw.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccl0Qoiy.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccA9DWqG.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccY8h0Gf.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccjUUYT9.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccFCdvRO.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccBzTu74.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc4pmHFh.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cca1xStc.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc6Akcp1.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccizcD5r.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccGuloDw.debug.temp.o
+                0x00000000       0x18 /tmp/cc3SJEi1.ltrans0.ltrans.o
+ .pdr           0x00000000      0xac0 /tmp/cc3SJEi1.ltrans0.ltrans.o
+ .comment       0x00000000       0x13 /tmp/ccBzesVC.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccrvJGuB.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccpHDsk0.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccv7k4HZ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cch8dup8.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccdgcxaL.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccnsBmpP.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cchllxOR.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccxAU8yJ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccBZfMX7.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccpIKx2L.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccvW2KFR.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccYSGV4u.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc4JmTXk.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccJgiue6.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cccZRg8F.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccS3AkzG.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccGaRTUR.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccpCXs69.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc53xBeq.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccuYavqt.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccj11zKW.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccPZfbVD.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cccCmMcC.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc1Ij7P5.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc07uA6k.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccRflxZK.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cchN8gno.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccw2HcMV.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc96lXl3.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc7PTBVa.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccEAOITb.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccDxgcUR.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccTDob6b.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cczkS31p.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cczjtnCJ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccEtgSok.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccCroAt5.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccNUeXfw.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc3IPYJP.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc8KRL1z.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccoiNo9V.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cccqMZ8t.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccHaHYay.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccYPLMDK.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc2EHTua.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cceygpsm.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccxhMw0l.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cch9Wotx.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cci6Rhcg.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccIAWCO7.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc9hiERd.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccqsd7ag.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccZiCaoz.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccv1oth9.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccI5b2v4.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc2NYz0j.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccE83Wve.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccJklYSL.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccghO3hk.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccPD5Lh5.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccI7QXGU.debug.temp.o
  .text          0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .data          0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .bss           0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
@@ -4301,69 +4301,69 @@ Name             Origin             Length             Attributes
 Linker script and memory map
 
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/../../../../mips64r5900el-ps2-elf/lib/crt0.o
-LOAD /tmp/cclSCKEv.ltrans0.ltrans.o
-LOAD /tmp/ccSFOzh3.debug.temp.o
-LOAD /tmp/cceuPDKm.debug.temp.o
-LOAD /tmp/ccpqWYhJ.debug.temp.o
-LOAD /tmp/ccxz8e5D.debug.temp.o
-LOAD /tmp/ccj5FG8n.debug.temp.o
-LOAD /tmp/ccUxgug8.debug.temp.o
-LOAD /tmp/ccR7CwOF.debug.temp.o
-LOAD /tmp/ccsRnclu.debug.temp.o
-LOAD /tmp/ccwBGjo6.debug.temp.o
-LOAD /tmp/cc3sMfx1.debug.temp.o
-LOAD /tmp/ccKAzjVX.debug.temp.o
-LOAD /tmp/ccSe5mxF.debug.temp.o
-LOAD /tmp/ccOhjU9m.debug.temp.o
-LOAD /tmp/ccOex1AN.debug.temp.o
-LOAD /tmp/cc8apm0Y.debug.temp.o
-LOAD /tmp/ccDfRTCa.debug.temp.o
-LOAD /tmp/ccTfQrSo.debug.temp.o
-LOAD /tmp/ccSoLjNr.debug.temp.o
-LOAD /tmp/ccJjvXwS.debug.temp.o
-LOAD /tmp/ccSWWvf0.debug.temp.o
-LOAD /tmp/cc0t7vMS.debug.temp.o
-LOAD /tmp/ccOqnwJG.debug.temp.o
-LOAD /tmp/ccGggI20.debug.temp.o
-LOAD /tmp/ccb2TWt9.debug.temp.o
-LOAD /tmp/ccGI4332.debug.temp.o
-LOAD /tmp/ccCDbOo3.debug.temp.o
-LOAD /tmp/cceCaB9h.debug.temp.o
-LOAD /tmp/cc8Yure1.debug.temp.o
-LOAD /tmp/ccWwyTUP.debug.temp.o
-LOAD /tmp/ccEtIbaI.debug.temp.o
-LOAD /tmp/ccRNIRW1.debug.temp.o
-LOAD /tmp/ccNGMY7w.debug.temp.o
-LOAD /tmp/ccuctP9p.debug.temp.o
-LOAD /tmp/cc7NSEBL.debug.temp.o
-LOAD /tmp/cctspA4A.debug.temp.o
-LOAD /tmp/ccz5ZMTQ.debug.temp.o
-LOAD /tmp/cc6hth94.debug.temp.o
-LOAD /tmp/ccWTMlZL.debug.temp.o
-LOAD /tmp/cc0fuxIp.debug.temp.o
-LOAD /tmp/ccJolUhd.debug.temp.o
-LOAD /tmp/ccTQGKNF.debug.temp.o
-LOAD /tmp/cctvMu1l.debug.temp.o
-LOAD /tmp/cc1kapcW.debug.temp.o
-LOAD /tmp/ccyC4LLT.debug.temp.o
-LOAD /tmp/ccqSVdHJ.debug.temp.o
-LOAD /tmp/ccPDnn7S.debug.temp.o
-LOAD /tmp/ccxy6OtY.debug.temp.o
-LOAD /tmp/ccRqzpbb.debug.temp.o
-LOAD /tmp/ccyZ9lUK.debug.temp.o
-LOAD /tmp/ccuLRYPM.debug.temp.o
-LOAD /tmp/ccItcfOw.debug.temp.o
-LOAD /tmp/ccl0Qoiy.debug.temp.o
-LOAD /tmp/ccA9DWqG.debug.temp.o
-LOAD /tmp/ccY8h0Gf.debug.temp.o
-LOAD /tmp/ccjUUYT9.debug.temp.o
-LOAD /tmp/ccFCdvRO.debug.temp.o
-LOAD /tmp/ccBzTu74.debug.temp.o
-LOAD /tmp/cc4pmHFh.debug.temp.o
-LOAD /tmp/cca1xStc.debug.temp.o
-LOAD /tmp/cc6Akcp1.debug.temp.o
-LOAD /tmp/ccizcD5r.debug.temp.o
-LOAD /tmp/ccGuloDw.debug.temp.o
+LOAD /tmp/cc3SJEi1.ltrans0.ltrans.o
+LOAD /tmp/ccBzesVC.debug.temp.o
+LOAD /tmp/ccrvJGuB.debug.temp.o
+LOAD /tmp/ccpHDsk0.debug.temp.o
+LOAD /tmp/ccv7k4HZ.debug.temp.o
+LOAD /tmp/cch8dup8.debug.temp.o
+LOAD /tmp/ccdgcxaL.debug.temp.o
+LOAD /tmp/ccnsBmpP.debug.temp.o
+LOAD /tmp/cchllxOR.debug.temp.o
+LOAD /tmp/ccxAU8yJ.debug.temp.o
+LOAD /tmp/ccBZfMX7.debug.temp.o
+LOAD /tmp/ccpIKx2L.debug.temp.o
+LOAD /tmp/ccvW2KFR.debug.temp.o
+LOAD /tmp/ccYSGV4u.debug.temp.o
+LOAD /tmp/cc4JmTXk.debug.temp.o
+LOAD /tmp/ccJgiue6.debug.temp.o
+LOAD /tmp/cccZRg8F.debug.temp.o
+LOAD /tmp/ccS3AkzG.debug.temp.o
+LOAD /tmp/ccGaRTUR.debug.temp.o
+LOAD /tmp/ccpCXs69.debug.temp.o
+LOAD /tmp/cc53xBeq.debug.temp.o
+LOAD /tmp/ccuYavqt.debug.temp.o
+LOAD /tmp/ccj11zKW.debug.temp.o
+LOAD /tmp/ccPZfbVD.debug.temp.o
+LOAD /tmp/cccCmMcC.debug.temp.o
+LOAD /tmp/cc1Ij7P5.debug.temp.o
+LOAD /tmp/cc07uA6k.debug.temp.o
+LOAD /tmp/ccRflxZK.debug.temp.o
+LOAD /tmp/cchN8gno.debug.temp.o
+LOAD /tmp/ccw2HcMV.debug.temp.o
+LOAD /tmp/cc96lXl3.debug.temp.o
+LOAD /tmp/cc7PTBVa.debug.temp.o
+LOAD /tmp/ccEAOITb.debug.temp.o
+LOAD /tmp/ccDxgcUR.debug.temp.o
+LOAD /tmp/ccTDob6b.debug.temp.o
+LOAD /tmp/cczkS31p.debug.temp.o
+LOAD /tmp/cczjtnCJ.debug.temp.o
+LOAD /tmp/ccEtgSok.debug.temp.o
+LOAD /tmp/ccCroAt5.debug.temp.o
+LOAD /tmp/ccNUeXfw.debug.temp.o
+LOAD /tmp/cc3IPYJP.debug.temp.o
+LOAD /tmp/cc8KRL1z.debug.temp.o
+LOAD /tmp/ccoiNo9V.debug.temp.o
+LOAD /tmp/cccqMZ8t.debug.temp.o
+LOAD /tmp/ccHaHYay.debug.temp.o
+LOAD /tmp/ccYPLMDK.debug.temp.o
+LOAD /tmp/cc2EHTua.debug.temp.o
+LOAD /tmp/cceygpsm.debug.temp.o
+LOAD /tmp/ccxhMw0l.debug.temp.o
+LOAD /tmp/cch9Wotx.debug.temp.o
+LOAD /tmp/cci6Rhcg.debug.temp.o
+LOAD /tmp/ccIAWCO7.debug.temp.o
+LOAD /tmp/cc9hiERd.debug.temp.o
+LOAD /tmp/ccqsd7ag.debug.temp.o
+LOAD /tmp/ccZiCaoz.debug.temp.o
+LOAD /tmp/ccv1oth9.debug.temp.o
+LOAD /tmp/ccI5b2v4.debug.temp.o
+LOAD /tmp/cc2NYz0j.debug.temp.o
+LOAD /tmp/ccE83Wve.debug.temp.o
+LOAD /tmp/ccJklYSL.debug.temp.o
+LOAD /tmp/ccghO3hk.debug.temp.o
+LOAD /tmp/ccPD5Lh5.debug.temp.o
+LOAD /tmp/ccI7QXGU.debug.temp.o
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
 LOAD build/ps2/rom.elf
@@ -4542,7 +4542,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 .text           0x00100000   0x15d3d8
                 0x00100000                        _ftext = .
  *(.text)
- .text          0x00100000     0x6b28 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .text          0x00100000     0x6b28 /tmp/cc3SJEi1.ltrans0.ltrans.o
                 0x00100088                ee_level1_ex_dispatcher
                 0x00100108                ee_level2_ex_dispatcher
                 0x001001e8                ee_dbg_set_level1_handler
@@ -9069,7 +9069,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 .data           0x00265300    0x10c04
                 0x00265300                        _fdata = .
  *(.data)
- .data          0x00265300      0xa14 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .data          0x00265300      0xa14 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .data          0x00265d14       0x60 build/ps2/codigo/sistema/bucle_principal.o
                 0x00265d14                seleccion_cantidad_jugador_1
                 0x00265d18                dato_800DC528
@@ -9964,7 +9964,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 
 .rodata         0x00275f80    0x2cf98
  *(.rodata)
- .rodata        0x00275f80      0x448 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .rodata        0x00275f80      0x448 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .rodata        0x002763c8       0x28 build/ps2/codigo/sistema/bucle_principal.o
  .rodata        0x002763f0       0x98 build/ps2/codigo/carrera/preparacion_carrera.o
  .rodata        0x00276488       0x18 build/ps2/codigo/carrera/camara.o
@@ -10096,9 +10096,9 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
  .rodata        0x0029c360      0x2b2 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/../../../../mips64r5900el-ps2-elf/lib/libc.a(libc_a-svfiscanf.o)
  *(.rodata.*)
  .rodata.str1.8
-                0x0029c612        0x0 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x0029c612        0x0 /tmp/cc3SJEi1.ltrans0.ltrans.o
                                 0x191 (size before relaxing)
- .rodata.cst4   0x0029c612        0x0 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .rodata.cst4   0x0029c612        0x0 /tmp/cc3SJEi1.ltrans0.ltrans.o
                                   0x4 (size before relaxing)
  *fill*         0x0029c612        0x6 
  .rodata.str1.8
@@ -10619,7 +10619,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 
 .bss            0x00412500   0x8135c0
  *(.bss)
- .bss           0x00412500     0xd758 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .bss           0x00412500     0xd758 /tmp/cc3SJEi1.ltrans0.ltrans.o
                 0x00412500                __ee_ex_l1_stack
                 0x00414500                __ee_ex_l2_stack
                 0x00418500                __ee_ex_l1_frame
@@ -12308,7 +12308,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 
 .mdebug.abiN32  0x00000000        0x0
  .mdebug.abiN32
-                0x00000000        0x0 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x00000000        0x0 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .mdebug.abiN32
                 0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
  .mdebug.abiN32
@@ -13273,7 +13273,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
                 0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtend.o
 
 .comment        0x00000000       0x12
- .comment       0x00000000        0x0 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .comment       0x00000000        0x0 /tmp/cc3SJEi1.ltrans0.ltrans.o
                                  0x13 (size before relaxing)
  .comment       0x00000000       0x12 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
                                  0x13 (size before relaxing)
@@ -14241,7 +14241,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 .gnu.attributes
                 0x00000000       0x10
  .gnu.attributes
-                0x00000000       0x10 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x00000000       0x10 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .gnu.attributes
                 0x00000010       0x10 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .gnu.attributes
@@ -15409,130 +15409,130 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
  .pdr           0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtn.o
 
 .debug_info     0x00000000    0x9393c
- .debug_info    0x00000000     0x527d /tmp/cclSCKEv.ltrans0.ltrans.o
- .debug_info    0x0000527d      0x2a6 /tmp/ccSFOzh3.debug.temp.o
+ .debug_info    0x00000000     0x527d /tmp/cc3SJEi1.ltrans0.ltrans.o
+ .debug_info    0x0000527d      0x2a6 /tmp/ccBzesVC.debug.temp.o
                 0x0000527d                crt0.c.d89847c3
- .debug_info    0x00005523      0x593 /tmp/cceuPDKm.debug.temp.o
+ .debug_info    0x00005523      0x593 /tmp/ccrvJGuB.debug.temp.o
                 0x00005523                gsCore.c.a6f327a8
- .debug_info    0x00005ab6      0x58e /tmp/ccpqWYhJ.debug.temp.o
+ .debug_info    0x00005ab6      0x58e /tmp/ccpHDsk0.debug.temp.o
                 0x00005ab6                gsCore.c.07242eaf
- .debug_info    0x00006044      0x71c /tmp/ccxz8e5D.debug.temp.o
+ .debug_info    0x00006044      0x71c /tmp/ccv7k4HZ.debug.temp.o
                 0x00006044                gsInit.c.360503d8
- .debug_info    0x00006760      0x71e /tmp/ccj5FG8n.debug.temp.o
+ .debug_info    0x00006760      0x71e /tmp/cch8dup8.debug.temp.o
                 0x00006760                gsInit.c.c437d0ea
- .debug_info    0x00006e7e      0x114 /tmp/ccUxgug8.debug.temp.o
+ .debug_info    0x00006e7e      0x114 /tmp/ccdgcxaL.debug.temp.o
                 0x00006e7e                gsTexture.c.32d75f60
- .debug_info    0x00006f92      0x5a1 /tmp/ccR7CwOF.debug.temp.o
+ .debug_info    0x00006f92      0x5a1 /tmp/ccnsBmpP.debug.temp.o
                 0x00006f92                gsCore.c.1a549e5c
- .debug_info    0x00007533      0x587 /tmp/ccsRnclu.debug.temp.o
+ .debug_info    0x00007533      0x587 /tmp/cchllxOR.debug.temp.o
                 0x00007533                gsCore.c.9dcb02f1
- .debug_info    0x00007aba      0x5b9 /tmp/ccwBGjo6.debug.temp.o
+ .debug_info    0x00007aba      0x5b9 /tmp/ccxAU8yJ.debug.temp.o
                 0x00007aba                gsCore.c.44c00033
- .debug_info    0x00008073       0xa1 /tmp/cc3sMfx1.debug.temp.o
+ .debug_info    0x00008073       0xa1 /tmp/ccBZfMX7.debug.temp.o
                 0x00008073                gsCore.c.ee6477ed
- .debug_info    0x00008114      0x8d0 /tmp/ccKAzjVX.debug.temp.o
+ .debug_info    0x00008114      0x8d0 /tmp/ccpIKx2L.debug.temp.o
                 0x00008114                gsCore.c.018d4d9c
- .debug_info    0x000089e4      0x616 /tmp/ccSe5mxF.debug.temp.o
+ .debug_info    0x000089e4      0x616 /tmp/ccvW2KFR.debug.temp.o
                 0x000089e4                gsCore.c.e369db01
- .debug_info    0x00008ffa      0x5c9 /tmp/ccOhjU9m.debug.temp.o
+ .debug_info    0x00008ffa      0x5c9 /tmp/ccYSGV4u.debug.temp.o
                 0x00008ffa                gsCore.c.e219253c
- .debug_info    0x000095c3      0x173 /tmp/ccOex1AN.debug.temp.o
+ .debug_info    0x000095c3      0x173 /tmp/cc4JmTXk.debug.temp.o
                 0x000095c3                gsCore.c.749a5df7
- .debug_info    0x00009736      0x10f /tmp/cc8apm0Y.debug.temp.o
+ .debug_info    0x00009736      0x10f /tmp/ccJgiue6.debug.temp.o
                 0x00009736                gsCore.c.cf1a7fc1
- .debug_info    0x00009845      0x5a4 /tmp/ccDfRTCa.debug.temp.o
+ .debug_info    0x00009845      0x5a4 /tmp/cccZRg8F.debug.temp.o
                 0x00009845                gsCore.c.925628a3
- .debug_info    0x00009de9      0x57a /tmp/ccTfQrSo.debug.temp.o
+ .debug_info    0x00009de9      0x57a /tmp/ccS3AkzG.debug.temp.o
                 0x00009de9                gsCore.c.4b49b75f
- .debug_info    0x0000a363       0xa4 /tmp/ccSoLjNr.debug.temp.o
+ .debug_info    0x0000a363       0xa4 /tmp/ccGaRTUR.debug.temp.o
                 0x0000a363                gsInit.c.d31d50fb
- .debug_info    0x0000a407      0x21b /tmp/ccJjvXwS.debug.temp.o
+ .debug_info    0x0000a407      0x21b /tmp/ccpCXs69.debug.temp.o
                 0x0000a407                gsInit.c.255bede9
- .debug_info    0x0000a622      0x676 /tmp/ccSWWvf0.debug.temp.o
+ .debug_info    0x0000a622      0x676 /tmp/cc53xBeq.debug.temp.o
                 0x0000a622                gsPrimitive.c.bdc2abf6
- .debug_info    0x0000ac98      0x728 /tmp/cc0t7vMS.debug.temp.o
+ .debug_info    0x0000ac98      0x728 /tmp/ccuYavqt.debug.temp.o
                 0x0000ac98                gsTexManager.c.7016004d
- .debug_info    0x0000b3c0       0xa1 /tmp/ccOqnwJG.debug.temp.o
+ .debug_info    0x0000b3c0       0xa1 /tmp/ccj11zKW.debug.temp.o
                 0x0000b3c0                gsCore.c.23d7090b
- .debug_info    0x0000b461      0x621 /tmp/ccGggI20.debug.temp.o
+ .debug_info    0x0000b461      0x621 /tmp/ccPZfbVD.debug.temp.o
                 0x0000b461                gsCore.c.aac51f57
- .debug_info    0x0000ba82      0x201 /tmp/ccb2TWt9.debug.temp.o
+ .debug_info    0x0000ba82      0x201 /tmp/cccCmMcC.debug.temp.o
                 0x0000ba82                gsTexManager.c.6c61ed61
- .debug_info    0x0000bc83      0x2aa /tmp/ccGI4332.debug.temp.o
+ .debug_info    0x0000bc83      0x2aa /tmp/cc1Ij7P5.debug.temp.o
                 0x0000bc83                dmaCore.c.5d8a1caf
- .debug_info    0x0000bf2d      0x260 /tmp/ccCDbOo3.debug.temp.o
+ .debug_info    0x0000bf2d      0x260 /tmp/cc07uA6k.debug.temp.o
                 0x0000bf2d                dmaCore.c.1e247ae5
- .debug_info    0x0000c18d      0x248 /tmp/cceCaB9h.debug.temp.o
+ .debug_info    0x0000c18d      0x248 /tmp/ccRflxZK.debug.temp.o
                 0x0000c18d                dmaCore.c.50c8ee40
- .debug_info    0x0000c3d5      0x263 /tmp/cc8Yure1.debug.temp.o
+ .debug_info    0x0000c3d5      0x263 /tmp/cchN8gno.debug.temp.o
                 0x0000c3d5                dmaCore.c.3ab62469
- .debug_info    0x0000c638      0x2fc /tmp/ccWwyTUP.debug.temp.o
+ .debug_info    0x0000c638      0x2fc /tmp/ccw2HcMV.debug.temp.o
                 0x0000c638                dmaInit.c.24cd8742
- .debug_info    0x0000c934      0x193 /tmp/ccEtIbaI.debug.temp.o
+ .debug_info    0x0000c934      0x193 /tmp/cc96lXl3.debug.temp.o
                 0x0000c934                dmaInit.c.0593f9e5
- .debug_info    0x0000cac7      0xee3 /tmp/ccRNIRW1.debug.temp.o
+ .debug_info    0x0000cac7      0xee3 /tmp/cc7PTBVa.debug.temp.o
                 0x0000cac7                audsrv_rpc.c.a26cf777
- .debug_info    0x0000d9aa     0x1584 /tmp/ccNGMY7w.debug.temp.o
+ .debug_info    0x0000d9aa     0x1584 /tmp/ccEAOITb.debug.temp.o
                 0x0000d9aa                libpad.c.d74e847c
- .debug_info    0x0000ef2e      0x465 /tmp/ccuctP9p.debug.temp.o
+ .debug_info    0x0000ef2e      0x465 /tmp/ccDxgcUR.debug.temp.o
                 0x0000ef2e                libmtap.c.8d345a82
- .debug_info    0x0000f393     0x13aa /tmp/cc7NSEBL.debug.temp.o
+ .debug_info    0x0000f393     0x13aa /tmp/ccTDob6b.debug.temp.o
                 0x0000f393                libmc.c.f6545028
- .debug_info    0x0001073d      0x64c /tmp/cctspA4A.debug.temp.o
+ .debug_info    0x0001073d      0x64c /tmp/cczkS31p.debug.temp.o
                 0x0001073d                scr_printf.c.4bb58b82
- .debug_info    0x00010d89       0x8d /tmp/ccz5ZMTQ.debug.temp.o
+ .debug_info    0x00010d89       0x8d /tmp/cczjtnCJ.debug.temp.o
                 0x00010d89                font.c.9d308fbc
- .debug_info    0x00010e16      0xace /tmp/cc6hth94.debug.temp.o
+ .debug_info    0x00010e16      0xace /tmp/ccEtgSok.debug.temp.o
                 0x00010e16                ee_debug.c.a04e3623
- .debug_info    0x000118e4      0x68b /tmp/ccWTMlZL.debug.temp.o
+ .debug_info    0x000118e4      0x68b /tmp/ccCroAt5.debug.temp.o
                 0x000118e4                patch_enable_lmb.c.00355826
- .debug_info    0x00011f6f      0x342 /tmp/cc0fuxIp.debug.temp.o
+ .debug_info    0x00011f6f      0x342 /tmp/ccNUeXfw.debug.temp.o
                 0x00011f6f                patch_disable_prefix_check.c.8846d73b
- .debug_info    0x000122b1      0x535 /tmp/ccJolUhd.debug.temp.o
+ .debug_info    0x000122b1      0x535 /tmp/cc3IPYJP.debug.temp.o
                 0x000122b1                common.c.16b900e5
- .debug_info    0x000127e6      0x517 /tmp/ccTQGKNF.debug.temp.o
+ .debug_info    0x000127e6      0x517 /tmp/cc8KRL1z.debug.temp.o
                 0x000127e6                smod.c.f842ac4f
- .debug_info    0x00012cfd      0x5f8 /tmp/cctvMu1l.debug.temp.o
+ .debug_info    0x00012cfd      0x5f8 /tmp/ccoiNo9V.debug.temp.o
                 0x00012cfd                slib.c.0e0e0822
- .debug_info    0x000132f5      0x1d4 /tmp/cc1kapcW.debug.temp.o
+ .debug_info    0x000132f5      0x1d4 /tmp/cccqMZ8t.debug.temp.o
                 0x000132f5                alarm.c.822e9554
- .debug_info    0x000134c9      0x2d6 /tmp/ccyC4LLT.debug.temp.o
+ .debug_info    0x000134c9      0x2d6 /tmp/ccHaHYay.debug.temp.o
                 0x000134c9                pthread_init.c.f999370c
- .debug_info    0x0001379f      0x47a /tmp/ccqSVdHJ.debug.temp.o
+ .debug_info    0x0001379f      0x47a /tmp/ccYPLMDK.debug.temp.o
                 0x0001379f                pthread_terminate.c.d08c373b
- .debug_info    0x00013c19      0x265 /tmp/ccPDnn7S.debug.temp.o
+ .debug_info    0x00013c19      0x265 /tmp/cc2EHTua.debug.temp.o
                 0x00013c19                pthread_key_create.c.c2126015
- .debug_info    0x00013e7e      0x4e6 /tmp/ccxy6OtY.debug.temp.o
+ .debug_info    0x00013e7e      0x4e6 /tmp/cceygpsm.debug.temp.o
                 0x00013e7e                pthread_key_delete.c.58be4b37
- .debug_info    0x00014364      0x24d /tmp/ccRqzpbb.debug.temp.o
+ .debug_info    0x00014364      0x24d /tmp/ccxhMw0l.debug.temp.o
                 0x00014364                pthread_mutex_unlock.c.b4d4daed
- .debug_info    0x000145b1      0x27a /tmp/ccyZ9lUK.debug.temp.o
+ .debug_info    0x000145b1      0x27a /tmp/cch9Wotx.debug.temp.o
                 0x000145b1                pthread_mutex_destroy.c.55b5f7a2
- .debug_info    0x0001482b      0x28d /tmp/ccuLRYPM.debug.temp.o
+ .debug_info    0x0001482b      0x28d /tmp/cci6Rhcg.debug.temp.o
                 0x0001482b                pthread_mutex_lock.c.09e060a5
- .debug_info    0x00014ab8      0x1f8 /tmp/ccItcfOw.debug.temp.o
+ .debug_info    0x00014ab8      0x1f8 /tmp/ccIAWCO7.debug.temp.o
                 0x00014ab8                pthread_mutex_trylock.c.64f4235a
- .debug_info    0x00014cb0      0x3c5 /tmp/ccl0Qoiy.debug.temp.o
+ .debug_info    0x00014cb0      0x3c5 /tmp/cc9hiERd.debug.temp.o
                 0x00014cb0                pthread_self.c.dac03bc1
- .debug_info    0x00015075      0x30c /tmp/ccA9DWqG.debug.temp.o
+ .debug_info    0x00015075      0x30c /tmp/ccqsd7ag.debug.temp.o
                 0x00015075                pthread_equal.c.b254fc9a
- .debug_info    0x00015381      0x3f8 /tmp/ccY8h0Gf.debug.temp.o
+ .debug_info    0x00015381      0x3f8 /tmp/ccZiCaoz.debug.temp.o
                 0x00015381                pte_tkAssocDestroy.c.b30e4720
- .debug_info    0x00015779      0x2ae /tmp/ccjUUYT9.debug.temp.o
+ .debug_info    0x00015779      0x2ae /tmp/ccv1oth9.debug.temp.o
                 0x00015779                pte_mutex_check_need_init.c.0a5fbbda
- .debug_info    0x00015a27      0x35d /tmp/ccFCdvRO.debug.temp.o
+ .debug_info    0x00015a27      0x35d /tmp/ccI5b2v4.debug.temp.o
                 0x00015a27                pte_new.c.1f86a43a
- .debug_info    0x00015d84      0x5a3 /tmp/ccBzTu74.debug.temp.o
+ .debug_info    0x00015d84      0x5a3 /tmp/cc2NYz0j.debug.temp.o
                 0x00015d84                global.c.b8411245
- .debug_info    0x00016327      0x3ea /tmp/cc4pmHFh.debug.temp.o
+ .debug_info    0x00016327      0x3ea /tmp/ccE83Wve.debug.temp.o
                 0x00016327                pte_reuse.c.b28c945b
- .debug_info    0x00016711      0x1b9 /tmp/cca1xStc.debug.temp.o
+ .debug_info    0x00016711      0x1b9 /tmp/ccJklYSL.debug.temp.o
                 0x00016711                pthread_getspecific.c.676dc0a2
- .debug_info    0x000168ca      0x51c /tmp/cc6Akcp1.debug.temp.o
+ .debug_info    0x000168ca      0x51c /tmp/ccghO3hk.debug.temp.o
                 0x000168ca                pthread_setspecific.c.67fab86f
- .debug_info    0x00016de6      0x402 /tmp/ccizcD5r.debug.temp.o
+ .debug_info    0x00016de6      0x402 /tmp/ccPD5Lh5.debug.temp.o
                 0x00016de6                pte_tkAssocCreate.c.4e513372
- .debug_info    0x000171e8      0x266 /tmp/ccGuloDw.debug.temp.o
+ .debug_info    0x000171e8      0x266 /tmp/ccI7QXGU.debug.temp.o
                 0x000171e8                pthread_mutex_init.c.7d75458f
  .debug_info    0x0001744e      0x699 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_info    0x00017ae7      0x8fa /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
@@ -15968,69 +15968,69 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
  .debug_info    0x00093630      0x30c /usr/local/ps2dev/ps2sdk/ee/lib/libkernel.a(iFreeTimerCounter.o)
 
 .debug_abbrev   0x00000000    0x270dc
- .debug_abbrev  0x00000000      0x318 /tmp/cclSCKEv.ltrans0.ltrans.o
- .debug_abbrev  0x00000318      0x1ac /tmp/ccSFOzh3.debug.temp.o
- .debug_abbrev  0x000004c4      0x149 /tmp/cceuPDKm.debug.temp.o
- .debug_abbrev  0x0000060d      0x13d /tmp/ccpqWYhJ.debug.temp.o
- .debug_abbrev  0x0000074a      0x1dd /tmp/ccxz8e5D.debug.temp.o
- .debug_abbrev  0x00000927      0x1d1 /tmp/ccj5FG8n.debug.temp.o
- .debug_abbrev  0x00000af8       0xb1 /tmp/ccUxgug8.debug.temp.o
- .debug_abbrev  0x00000ba9      0x14d /tmp/ccR7CwOF.debug.temp.o
- .debug_abbrev  0x00000cf6      0x14d /tmp/ccsRnclu.debug.temp.o
- .debug_abbrev  0x00000e43      0x160 /tmp/ccwBGjo6.debug.temp.o
- .debug_abbrev  0x00000fa3       0x4c /tmp/cc3sMfx1.debug.temp.o
- .debug_abbrev  0x00000fef      0x227 /tmp/ccKAzjVX.debug.temp.o
- .debug_abbrev  0x00001216      0x186 /tmp/ccSe5mxF.debug.temp.o
- .debug_abbrev  0x0000139c      0x177 /tmp/ccOhjU9m.debug.temp.o
- .debug_abbrev  0x00001513       0xca /tmp/ccOex1AN.debug.temp.o
- .debug_abbrev  0x000015dd       0xbf /tmp/cc8apm0Y.debug.temp.o
- .debug_abbrev  0x0000169c      0x141 /tmp/ccDfRTCa.debug.temp.o
- .debug_abbrev  0x000017dd      0x123 /tmp/ccTfQrSo.debug.temp.o
- .debug_abbrev  0x00001900       0x4c /tmp/ccSoLjNr.debug.temp.o
- .debug_abbrev  0x0000194c       0xfe /tmp/ccJjvXwS.debug.temp.o
- .debug_abbrev  0x00001a4a      0x1be /tmp/ccSWWvf0.debug.temp.o
- .debug_abbrev  0x00001c08      0x1d0 /tmp/cc0t7vMS.debug.temp.o
- .debug_abbrev  0x00001dd8       0x4c /tmp/ccOqnwJG.debug.temp.o
- .debug_abbrev  0x00001e24      0x184 /tmp/ccGggI20.debug.temp.o
- .debug_abbrev  0x00001fa8       0xee /tmp/ccb2TWt9.debug.temp.o
- .debug_abbrev  0x00002096       0xa2 /tmp/ccGI4332.debug.temp.o
- .debug_abbrev  0x00002138       0xd1 /tmp/ccCDbOo3.debug.temp.o
- .debug_abbrev  0x00002209       0xb6 /tmp/cceCaB9h.debug.temp.o
- .debug_abbrev  0x000022bf       0xc7 /tmp/cc8Yure1.debug.temp.o
- .debug_abbrev  0x00002386       0xc4 /tmp/ccWwyTUP.debug.temp.o
- .debug_abbrev  0x0000244a       0xde /tmp/ccEtIbaI.debug.temp.o
- .debug_abbrev  0x00002528      0x291 /tmp/ccRNIRW1.debug.temp.o
- .debug_abbrev  0x000027b9      0x257 /tmp/ccNGMY7w.debug.temp.o
- .debug_abbrev  0x00002a10      0x141 /tmp/ccuctP9p.debug.temp.o
- .debug_abbrev  0x00002b51      0x2e4 /tmp/cc7NSEBL.debug.temp.o
- .debug_abbrev  0x00002e35      0x202 /tmp/cctspA4A.debug.temp.o
- .debug_abbrev  0x00003037       0x58 /tmp/ccz5ZMTQ.debug.temp.o
- .debug_abbrev  0x0000308f      0x245 /tmp/cc6hth94.debug.temp.o
- .debug_abbrev  0x000032d4      0x1a7 /tmp/ccWTMlZL.debug.temp.o
- .debug_abbrev  0x0000347b      0x168 /tmp/cc0fuxIp.debug.temp.o
- .debug_abbrev  0x000035e3      0x19f /tmp/ccJolUhd.debug.temp.o
- .debug_abbrev  0x00003782      0x18b /tmp/ccTQGKNF.debug.temp.o
- .debug_abbrev  0x0000390d      0x18e /tmp/cctvMu1l.debug.temp.o
- .debug_abbrev  0x00003a9b      0x104 /tmp/cc1kapcW.debug.temp.o
- .debug_abbrev  0x00003b9f      0x13e /tmp/ccyC4LLT.debug.temp.o
- .debug_abbrev  0x00003cdd      0x1e0 /tmp/ccqSVdHJ.debug.temp.o
- .debug_abbrev  0x00003ebd      0x139 /tmp/ccPDnn7S.debug.temp.o
- .debug_abbrev  0x00003ff6      0x1eb /tmp/ccxy6OtY.debug.temp.o
- .debug_abbrev  0x000041e1      0x114 /tmp/ccRqzpbb.debug.temp.o
- .debug_abbrev  0x000042f5      0x13e /tmp/ccyZ9lUK.debug.temp.o
- .debug_abbrev  0x00004433      0x112 /tmp/ccuLRYPM.debug.temp.o
- .debug_abbrev  0x00004545       0xf8 /tmp/ccItcfOw.debug.temp.o
- .debug_abbrev  0x0000463d      0x1b6 /tmp/ccl0Qoiy.debug.temp.o
- .debug_abbrev  0x000047f3      0x14b /tmp/ccA9DWqG.debug.temp.o
- .debug_abbrev  0x0000493e      0x1a8 /tmp/ccY8h0Gf.debug.temp.o
- .debug_abbrev  0x00004ae6      0x129 /tmp/ccjUUYT9.debug.temp.o
- .debug_abbrev  0x00004c0f      0x17e /tmp/ccFCdvRO.debug.temp.o
- .debug_abbrev  0x00004d8d      0x15d /tmp/ccBzTu74.debug.temp.o
- .debug_abbrev  0x00004eea      0x19a /tmp/cc4pmHFh.debug.temp.o
- .debug_abbrev  0x00005084       0xd9 /tmp/cca1xStc.debug.temp.o
- .debug_abbrev  0x0000515d      0x215 /tmp/cc6Akcp1.debug.temp.o
- .debug_abbrev  0x00005372      0x1a7 /tmp/ccizcD5r.debug.temp.o
- .debug_abbrev  0x00005519      0x11f /tmp/ccGuloDw.debug.temp.o
+ .debug_abbrev  0x00000000      0x318 /tmp/cc3SJEi1.ltrans0.ltrans.o
+ .debug_abbrev  0x00000318      0x1ac /tmp/ccBzesVC.debug.temp.o
+ .debug_abbrev  0x000004c4      0x149 /tmp/ccrvJGuB.debug.temp.o
+ .debug_abbrev  0x0000060d      0x13d /tmp/ccpHDsk0.debug.temp.o
+ .debug_abbrev  0x0000074a      0x1dd /tmp/ccv7k4HZ.debug.temp.o
+ .debug_abbrev  0x00000927      0x1d1 /tmp/cch8dup8.debug.temp.o
+ .debug_abbrev  0x00000af8       0xb1 /tmp/ccdgcxaL.debug.temp.o
+ .debug_abbrev  0x00000ba9      0x14d /tmp/ccnsBmpP.debug.temp.o
+ .debug_abbrev  0x00000cf6      0x14d /tmp/cchllxOR.debug.temp.o
+ .debug_abbrev  0x00000e43      0x160 /tmp/ccxAU8yJ.debug.temp.o
+ .debug_abbrev  0x00000fa3       0x4c /tmp/ccBZfMX7.debug.temp.o
+ .debug_abbrev  0x00000fef      0x227 /tmp/ccpIKx2L.debug.temp.o
+ .debug_abbrev  0x00001216      0x186 /tmp/ccvW2KFR.debug.temp.o
+ .debug_abbrev  0x0000139c      0x177 /tmp/ccYSGV4u.debug.temp.o
+ .debug_abbrev  0x00001513       0xca /tmp/cc4JmTXk.debug.temp.o
+ .debug_abbrev  0x000015dd       0xbf /tmp/ccJgiue6.debug.temp.o
+ .debug_abbrev  0x0000169c      0x141 /tmp/cccZRg8F.debug.temp.o
+ .debug_abbrev  0x000017dd      0x123 /tmp/ccS3AkzG.debug.temp.o
+ .debug_abbrev  0x00001900       0x4c /tmp/ccGaRTUR.debug.temp.o
+ .debug_abbrev  0x0000194c       0xfe /tmp/ccpCXs69.debug.temp.o
+ .debug_abbrev  0x00001a4a      0x1be /tmp/cc53xBeq.debug.temp.o
+ .debug_abbrev  0x00001c08      0x1d0 /tmp/ccuYavqt.debug.temp.o
+ .debug_abbrev  0x00001dd8       0x4c /tmp/ccj11zKW.debug.temp.o
+ .debug_abbrev  0x00001e24      0x184 /tmp/ccPZfbVD.debug.temp.o
+ .debug_abbrev  0x00001fa8       0xee /tmp/cccCmMcC.debug.temp.o
+ .debug_abbrev  0x00002096       0xa2 /tmp/cc1Ij7P5.debug.temp.o
+ .debug_abbrev  0x00002138       0xd1 /tmp/cc07uA6k.debug.temp.o
+ .debug_abbrev  0x00002209       0xb6 /tmp/ccRflxZK.debug.temp.o
+ .debug_abbrev  0x000022bf       0xc7 /tmp/cchN8gno.debug.temp.o
+ .debug_abbrev  0x00002386       0xc4 /tmp/ccw2HcMV.debug.temp.o
+ .debug_abbrev  0x0000244a       0xde /tmp/cc96lXl3.debug.temp.o
+ .debug_abbrev  0x00002528      0x291 /tmp/cc7PTBVa.debug.temp.o
+ .debug_abbrev  0x000027b9      0x257 /tmp/ccEAOITb.debug.temp.o
+ .debug_abbrev  0x00002a10      0x141 /tmp/ccDxgcUR.debug.temp.o
+ .debug_abbrev  0x00002b51      0x2e4 /tmp/ccTDob6b.debug.temp.o
+ .debug_abbrev  0x00002e35      0x202 /tmp/cczkS31p.debug.temp.o
+ .debug_abbrev  0x00003037       0x58 /tmp/cczjtnCJ.debug.temp.o
+ .debug_abbrev  0x0000308f      0x245 /tmp/ccEtgSok.debug.temp.o
+ .debug_abbrev  0x000032d4      0x1a7 /tmp/ccCroAt5.debug.temp.o
+ .debug_abbrev  0x0000347b      0x168 /tmp/ccNUeXfw.debug.temp.o
+ .debug_abbrev  0x000035e3      0x19f /tmp/cc3IPYJP.debug.temp.o
+ .debug_abbrev  0x00003782      0x18b /tmp/cc8KRL1z.debug.temp.o
+ .debug_abbrev  0x0000390d      0x18e /tmp/ccoiNo9V.debug.temp.o
+ .debug_abbrev  0x00003a9b      0x104 /tmp/cccqMZ8t.debug.temp.o
+ .debug_abbrev  0x00003b9f      0x13e /tmp/ccHaHYay.debug.temp.o
+ .debug_abbrev  0x00003cdd      0x1e0 /tmp/ccYPLMDK.debug.temp.o
+ .debug_abbrev  0x00003ebd      0x139 /tmp/cc2EHTua.debug.temp.o
+ .debug_abbrev  0x00003ff6      0x1eb /tmp/cceygpsm.debug.temp.o
+ .debug_abbrev  0x000041e1      0x114 /tmp/ccxhMw0l.debug.temp.o
+ .debug_abbrev  0x000042f5      0x13e /tmp/cch9Wotx.debug.temp.o
+ .debug_abbrev  0x00004433      0x112 /tmp/cci6Rhcg.debug.temp.o
+ .debug_abbrev  0x00004545       0xf8 /tmp/ccIAWCO7.debug.temp.o
+ .debug_abbrev  0x0000463d      0x1b6 /tmp/cc9hiERd.debug.temp.o
+ .debug_abbrev  0x000047f3      0x14b /tmp/ccqsd7ag.debug.temp.o
+ .debug_abbrev  0x0000493e      0x1a8 /tmp/ccZiCaoz.debug.temp.o
+ .debug_abbrev  0x00004ae6      0x129 /tmp/ccv1oth9.debug.temp.o
+ .debug_abbrev  0x00004c0f      0x17e /tmp/ccI5b2v4.debug.temp.o
+ .debug_abbrev  0x00004d8d      0x15d /tmp/cc2NYz0j.debug.temp.o
+ .debug_abbrev  0x00004eea      0x19a /tmp/ccE83Wve.debug.temp.o
+ .debug_abbrev  0x00005084       0xd9 /tmp/ccJklYSL.debug.temp.o
+ .debug_abbrev  0x0000515d      0x215 /tmp/ccghO3hk.debug.temp.o
+ .debug_abbrev  0x00005372      0x1a7 /tmp/ccPD5Lh5.debug.temp.o
+ .debug_abbrev  0x00005519      0x11f /tmp/ccI7QXGU.debug.temp.o
  .debug_abbrev  0x00005638      0x1de /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_abbrev  0x00005816      0x1f9 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_abbrev  0x00005a0f       0xfa /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -16467,7 +16467,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 .debug_loclists
                 0x00000000     0x854a
  .debug_loclists
-                0x00000000     0x4420 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x00000000     0x4420 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .debug_loclists
                 0x00004420     0x26d0 /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(inflate.c.o)
  .debug_loclists
@@ -16483,7 +16483,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 
 .debug_aranges  0x00000000     0x34d8
  .debug_aranges
-                0x00000000       0x20 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x00000000       0x20 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .debug_aranges
                 0x00000020       0x20 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_aranges
@@ -17352,7 +17352,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 .debug_rnglists
                 0x00000000      0xd1f
  .debug_rnglists
-                0x00000000      0xbe0 /tmp/cclSCKEv.ltrans0.ltrans.o
+                0x00000000      0xbe0 /tmp/cc3SJEi1.ltrans0.ltrans.o
  .debug_rnglists
                 0x00000be0       0x8b /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(inflate.c.o)
  .debug_rnglists
@@ -17361,69 +17361,69 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
                 0x00000c96       0x89 /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(crc32.c.o)
 
 .debug_line     0x00000000    0x48258
- .debug_line    0x00000000     0x56db /tmp/cclSCKEv.ltrans0.ltrans.o
- .debug_line    0x000056db      0x15e /tmp/ccSFOzh3.debug.temp.o
- .debug_line    0x00005839       0x51 /tmp/cceuPDKm.debug.temp.o
- .debug_line    0x0000588a       0x51 /tmp/ccpqWYhJ.debug.temp.o
- .debug_line    0x000058db       0x68 /tmp/ccxz8e5D.debug.temp.o
- .debug_line    0x00005943       0x7f /tmp/ccj5FG8n.debug.temp.o
- .debug_line    0x000059c2       0x4c /tmp/ccUxgug8.debug.temp.o
- .debug_line    0x00005a0e       0x51 /tmp/ccR7CwOF.debug.temp.o
- .debug_line    0x00005a5f       0x51 /tmp/ccsRnclu.debug.temp.o
- .debug_line    0x00005ab0       0x55 /tmp/ccwBGjo6.debug.temp.o
- .debug_line    0x00005b05       0x43 /tmp/cc3sMfx1.debug.temp.o
- .debug_line    0x00005b48       0x6d /tmp/ccKAzjVX.debug.temp.o
- .debug_line    0x00005bb5       0x51 /tmp/ccSe5mxF.debug.temp.o
- .debug_line    0x00005c06       0x5a /tmp/ccOhjU9m.debug.temp.o
- .debug_line    0x00005c60       0x4c /tmp/ccOex1AN.debug.temp.o
- .debug_line    0x00005cac       0x5e /tmp/cc8apm0Y.debug.temp.o
- .debug_line    0x00005d0a       0x51 /tmp/ccDfRTCa.debug.temp.o
- .debug_line    0x00005d5b       0x4c /tmp/ccTfQrSo.debug.temp.o
- .debug_line    0x00005da7       0x43 /tmp/ccSoLjNr.debug.temp.o
- .debug_line    0x00005dea       0x6c /tmp/ccJjvXwS.debug.temp.o
- .debug_line    0x00005e56       0x5a /tmp/ccSWWvf0.debug.temp.o
- .debug_line    0x00005eb0       0x55 /tmp/cc0t7vMS.debug.temp.o
- .debug_line    0x00005f05       0x43 /tmp/ccOqnwJG.debug.temp.o
- .debug_line    0x00005f48       0x51 /tmp/ccGggI20.debug.temp.o
- .debug_line    0x00005f99       0x51 /tmp/ccb2TWt9.debug.temp.o
- .debug_line    0x00005fea       0x4c /tmp/ccGI4332.debug.temp.o
- .debug_line    0x00006036       0x55 /tmp/ccCDbOo3.debug.temp.o
- .debug_line    0x0000608b       0x4c /tmp/cceCaB9h.debug.temp.o
- .debug_line    0x000060d7       0x4c /tmp/cc8Yure1.debug.temp.o
- .debug_line    0x00006123       0x4c /tmp/ccWwyTUP.debug.temp.o
- .debug_line    0x0000616f       0x55 /tmp/ccEtIbaI.debug.temp.o
- .debug_line    0x000061c4      0x133 /tmp/ccRNIRW1.debug.temp.o
- .debug_line    0x000062f7      0x116 /tmp/ccNGMY7w.debug.temp.o
- .debug_line    0x0000640d       0xbc /tmp/ccuctP9p.debug.temp.o
- .debug_line    0x000064c9      0x18f /tmp/cc7NSEBL.debug.temp.o
- .debug_line    0x00006658      0x157 /tmp/cctspA4A.debug.temp.o
- .debug_line    0x000067af       0x68 /tmp/ccz5ZMTQ.debug.temp.o
- .debug_line    0x00006817      0x129 /tmp/cc6hth94.debug.temp.o
- .debug_line    0x00006940      0x14d /tmp/ccWTMlZL.debug.temp.o
- .debug_line    0x00006a8d      0x121 /tmp/cc0fuxIp.debug.temp.o
- .debug_line    0x00006bae       0xef /tmp/ccJolUhd.debug.temp.o
- .debug_line    0x00006c9d      0x17e /tmp/ccTQGKNF.debug.temp.o
- .debug_line    0x00006e1b      0x17e /tmp/cctvMu1l.debug.temp.o
- .debug_line    0x00006f99       0x7d /tmp/cc1kapcW.debug.temp.o
- .debug_line    0x00007016       0x99 /tmp/ccyC4LLT.debug.temp.o
- .debug_line    0x000070af      0x134 /tmp/ccqSVdHJ.debug.temp.o
- .debug_line    0x000071e3       0xd2 /tmp/ccPDnn7S.debug.temp.o
- .debug_line    0x000072b5      0x135 /tmp/ccxy6OtY.debug.temp.o
- .debug_line    0x000073ea       0xa1 /tmp/ccRqzpbb.debug.temp.o
- .debug_line    0x0000748b       0xe9 /tmp/ccyZ9lUK.debug.temp.o
- .debug_line    0x00007574       0x9f /tmp/ccuLRYPM.debug.temp.o
- .debug_line    0x00007613       0xa2 /tmp/ccItcfOw.debug.temp.o
- .debug_line    0x000076b5       0xe8 /tmp/ccl0Qoiy.debug.temp.o
- .debug_line    0x0000779d       0xbf /tmp/ccA9DWqG.debug.temp.o
- .debug_line    0x0000785c      0x10b /tmp/ccY8h0Gf.debug.temp.o
- .debug_line    0x00007967       0xa6 /tmp/ccjUUYT9.debug.temp.o
- .debug_line    0x00007a0d      0x12a /tmp/ccFCdvRO.debug.temp.o
- .debug_line    0x00007b37       0xdb /tmp/ccBzTu74.debug.temp.o
- .debug_line    0x00007c12      0x118 /tmp/cc4pmHFh.debug.temp.o
- .debug_line    0x00007d2a       0x8c /tmp/cca1xStc.debug.temp.o
- .debug_line    0x00007db6       0xef /tmp/cc6Akcp1.debug.temp.o
- .debug_line    0x00007ea5      0x10a /tmp/ccizcD5r.debug.temp.o
- .debug_line    0x00007faf       0xd2 /tmp/ccGuloDw.debug.temp.o
+ .debug_line    0x00000000     0x56db /tmp/cc3SJEi1.ltrans0.ltrans.o
+ .debug_line    0x000056db      0x15e /tmp/ccBzesVC.debug.temp.o
+ .debug_line    0x00005839       0x51 /tmp/ccrvJGuB.debug.temp.o
+ .debug_line    0x0000588a       0x51 /tmp/ccpHDsk0.debug.temp.o
+ .debug_line    0x000058db       0x68 /tmp/ccv7k4HZ.debug.temp.o
+ .debug_line    0x00005943       0x7f /tmp/cch8dup8.debug.temp.o
+ .debug_line    0x000059c2       0x4c /tmp/ccdgcxaL.debug.temp.o
+ .debug_line    0x00005a0e       0x51 /tmp/ccnsBmpP.debug.temp.o
+ .debug_line    0x00005a5f       0x51 /tmp/cchllxOR.debug.temp.o
+ .debug_line    0x00005ab0       0x55 /tmp/ccxAU8yJ.debug.temp.o
+ .debug_line    0x00005b05       0x43 /tmp/ccBZfMX7.debug.temp.o
+ .debug_line    0x00005b48       0x6d /tmp/ccpIKx2L.debug.temp.o
+ .debug_line    0x00005bb5       0x51 /tmp/ccvW2KFR.debug.temp.o
+ .debug_line    0x00005c06       0x5a /tmp/ccYSGV4u.debug.temp.o
+ .debug_line    0x00005c60       0x4c /tmp/cc4JmTXk.debug.temp.o
+ .debug_line    0x00005cac       0x5e /tmp/ccJgiue6.debug.temp.o
+ .debug_line    0x00005d0a       0x51 /tmp/cccZRg8F.debug.temp.o
+ .debug_line    0x00005d5b       0x4c /tmp/ccS3AkzG.debug.temp.o
+ .debug_line    0x00005da7       0x43 /tmp/ccGaRTUR.debug.temp.o
+ .debug_line    0x00005dea       0x6c /tmp/ccpCXs69.debug.temp.o
+ .debug_line    0x00005e56       0x5a /tmp/cc53xBeq.debug.temp.o
+ .debug_line    0x00005eb0       0x55 /tmp/ccuYavqt.debug.temp.o
+ .debug_line    0x00005f05       0x43 /tmp/ccj11zKW.debug.temp.o
+ .debug_line    0x00005f48       0x51 /tmp/ccPZfbVD.debug.temp.o
+ .debug_line    0x00005f99       0x51 /tmp/cccCmMcC.debug.temp.o
+ .debug_line    0x00005fea       0x4c /tmp/cc1Ij7P5.debug.temp.o
+ .debug_line    0x00006036       0x55 /tmp/cc07uA6k.debug.temp.o
+ .debug_line    0x0000608b       0x4c /tmp/ccRflxZK.debug.temp.o
+ .debug_line    0x000060d7       0x4c /tmp/cchN8gno.debug.temp.o
+ .debug_line    0x00006123       0x4c /tmp/ccw2HcMV.debug.temp.o
+ .debug_line    0x0000616f       0x55 /tmp/cc96lXl3.debug.temp.o
+ .debug_line    0x000061c4      0x133 /tmp/cc7PTBVa.debug.temp.o
+ .debug_line    0x000062f7      0x116 /tmp/ccEAOITb.debug.temp.o
+ .debug_line    0x0000640d       0xbc /tmp/ccDxgcUR.debug.temp.o
+ .debug_line    0x000064c9      0x18f /tmp/ccTDob6b.debug.temp.o
+ .debug_line    0x00006658      0x157 /tmp/cczkS31p.debug.temp.o
+ .debug_line    0x000067af       0x68 /tmp/cczjtnCJ.debug.temp.o
+ .debug_line    0x00006817      0x129 /tmp/ccEtgSok.debug.temp.o
+ .debug_line    0x00006940      0x14d /tmp/ccCroAt5.debug.temp.o
+ .debug_line    0x00006a8d      0x121 /tmp/ccNUeXfw.debug.temp.o
+ .debug_line    0x00006bae       0xef /tmp/cc3IPYJP.debug.temp.o
+ .debug_line    0x00006c9d      0x17e /tmp/cc8KRL1z.debug.temp.o
+ .debug_line    0x00006e1b      0x17e /tmp/ccoiNo9V.debug.temp.o
+ .debug_line    0x00006f99       0x7d /tmp/cccqMZ8t.debug.temp.o
+ .debug_line    0x00007016       0x99 /tmp/ccHaHYay.debug.temp.o
+ .debug_line    0x000070af      0x134 /tmp/ccYPLMDK.debug.temp.o
+ .debug_line    0x000071e3       0xd2 /tmp/cc2EHTua.debug.temp.o
+ .debug_line    0x000072b5      0x135 /tmp/cceygpsm.debug.temp.o
+ .debug_line    0x000073ea       0xa1 /tmp/ccxhMw0l.debug.temp.o
+ .debug_line    0x0000748b       0xe9 /tmp/cch9Wotx.debug.temp.o
+ .debug_line    0x00007574       0x9f /tmp/cci6Rhcg.debug.temp.o
+ .debug_line    0x00007613       0xa2 /tmp/ccIAWCO7.debug.temp.o
+ .debug_line    0x000076b5       0xe8 /tmp/cc9hiERd.debug.temp.o
+ .debug_line    0x0000779d       0xbf /tmp/ccqsd7ag.debug.temp.o
+ .debug_line    0x0000785c      0x10b /tmp/ccZiCaoz.debug.temp.o
+ .debug_line    0x00007967       0xa6 /tmp/ccv1oth9.debug.temp.o
+ .debug_line    0x00007a0d      0x12a /tmp/ccI5b2v4.debug.temp.o
+ .debug_line    0x00007b37       0xdb /tmp/cc2NYz0j.debug.temp.o
+ .debug_line    0x00007c12      0x118 /tmp/ccE83Wve.debug.temp.o
+ .debug_line    0x00007d2a       0x8c /tmp/ccJklYSL.debug.temp.o
+ .debug_line    0x00007db6       0xef /tmp/ccghO3hk.debug.temp.o
+ .debug_line    0x00007ea5      0x10a /tmp/ccPD5Lh5.debug.temp.o
+ .debug_line    0x00007faf       0xd2 /tmp/ccI7QXGU.debug.temp.o
  .debug_line    0x00008081      0x246 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_line    0x000082c7      0x2c9 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_line    0x00008590      0x15a /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -17858,131 +17858,131 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
  .debug_line    0x000480f8      0x160 /usr/local/ps2dev/ps2sdk/ee/lib/libkernel.a(iFreeTimerCounter.o)
 
 .debug_str      0x00000000     0xa4bc
- .debug_str     0x00000000        0x0 /tmp/cclSCKEv.ltrans0.ltrans.o
+ .debug_str     0x00000000        0x0 /tmp/cc3SJEi1.ltrans0.ltrans.o
                                 0x174 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSFOzh3.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccBzesVC.debug.temp.o
                                 0x26a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cceuPDKm.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccrvJGuB.debug.temp.o
                                 0x46b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccpqWYhJ.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccpHDsk0.debug.temp.o
                                 0x466 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccxz8e5D.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccv7k4HZ.debug.temp.o
                                 0x581 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccj5FG8n.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cch8dup8.debug.temp.o
                                 0x4f9 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccUxgug8.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccdgcxaL.debug.temp.o
                                 0x20f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccR7CwOF.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccnsBmpP.debug.temp.o
                                 0x475 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccsRnclu.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cchllxOR.debug.temp.o
                                 0x475 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccwBGjo6.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccxAU8yJ.debug.temp.o
                                 0x485 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc3sMfx1.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccBZfMX7.debug.temp.o
                                 0x1c6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccKAzjVX.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccpIKx2L.debug.temp.o
                                 0x584 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSe5mxF.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccvW2KFR.debug.temp.o
                                 0x4a4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccOhjU9m.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccYSGV4u.debug.temp.o
                                 0x4af (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccOex1AN.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc4JmTXk.debug.temp.o
                                 0x22b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc8apm0Y.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccJgiue6.debug.temp.o
                                 0x1e6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccDfRTCa.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cccZRg8F.debug.temp.o
                                 0x471 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccTfQrSo.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccS3AkzG.debug.temp.o
                                 0x45a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSoLjNr.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccGaRTUR.debug.temp.o
                                 0x1d4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccJjvXwS.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccpCXs69.debug.temp.o
                                 0x24a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSWWvf0.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc53xBeq.debug.temp.o
                                 0x4d3 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc0t7vMS.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccuYavqt.debug.temp.o
                                 0x52d (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccOqnwJG.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccj11zKW.debug.temp.o
                                 0x1c2 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccGggI20.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccPZfbVD.debug.temp.o
                                 0x4a8 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccb2TWt9.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cccCmMcC.debug.temp.o
                                 0x286 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccGI4332.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc1Ij7P5.debug.temp.o
                                 0x229 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccCDbOo3.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc07uA6k.debug.temp.o
                                 0x241 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cceCaB9h.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccRflxZK.debug.temp.o
                                 0x23b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc8Yure1.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cchN8gno.debug.temp.o
                                 0x252 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccWwyTUP.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccw2HcMV.debug.temp.o
                                 0x23f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccEtIbaI.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc96lXl3.debug.temp.o
                                 0x238 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccRNIRW1.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc7PTBVa.debug.temp.o
                                 0x8dd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccNGMY7w.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccEAOITb.debug.temp.o
                                 0x86f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccuctP9p.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccDxgcUR.debug.temp.o
                                 0x33e (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc7NSEBL.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccTDob6b.debug.temp.o
                                 0xa03 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cctspA4A.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cczkS31p.debug.temp.o
                                 0x362 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccz5ZMTQ.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cczjtnCJ.debug.temp.o
                                 0x13b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc6hth94.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccEtgSok.debug.temp.o
                                 0x70f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccWTMlZL.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccCroAt5.debug.temp.o
                                 0x48d (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc0fuxIp.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccNUeXfw.debug.temp.o
                                 0x2bd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccJolUhd.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc3IPYJP.debug.temp.o
                                 0x342 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccTQGKNF.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc8KRL1z.debug.temp.o
                                 0x340 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cctvMu1l.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccoiNo9V.debug.temp.o
                                 0x3d6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc1kapcW.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cccqMZ8t.debug.temp.o
                                 0x1ed (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccyC4LLT.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccHaHYay.debug.temp.o
                                 0x409 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccqSVdHJ.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccYPLMDK.debug.temp.o
                                 0x54f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccPDnn7S.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc2EHTua.debug.temp.o
                                 0x318 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccxy6OtY.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cceygpsm.debug.temp.o
                                 0x539 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccRqzpbb.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccxhMw0l.debug.temp.o
                                 0x3dd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccyZ9lUK.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cch9Wotx.debug.temp.o
                                 0x42e (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccuLRYPM.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cci6Rhcg.debug.temp.o
                                 0x414 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccItcfOw.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccIAWCO7.debug.temp.o
                                 0x373 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccl0Qoiy.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc9hiERd.debug.temp.o
                                 0x452 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccA9DWqG.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccqsd7ag.debug.temp.o
                                 0x3c6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccY8h0Gf.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccZiCaoz.debug.temp.o
                                 0x452 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccjUUYT9.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccv1oth9.debug.temp.o
                                 0x49a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccFCdvRO.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccI5b2v4.debug.temp.o
                                 0x467 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccBzTu74.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc2NYz0j.debug.temp.o
                                 0x5e4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc4pmHFh.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccE83Wve.debug.temp.o
                                 0x4ce (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cca1xStc.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccJklYSL.debug.temp.o
                                 0x281 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc6Akcp1.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccghO3hk.debug.temp.o
                                 0x54f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccizcD5r.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccPD5Lh5.debug.temp.o
                                 0x448 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccGuloDw.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccI7QXGU.debug.temp.o
                                 0x3e8 (size before relaxing)
  .debug_str     0x00000000     0xa4bc /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
                                 0x42b (size before relaxing)
@@ -18850,7 +18850,7 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
                                 0x336 (size before relaxing)
 
 .debug_frame    0x00000000     0x5e00
- .debug_frame   0x00000000      0xcac /tmp/cclSCKEv.ltrans0.ltrans.o
+ .debug_frame   0x00000000      0xcac /tmp/cc3SJEi1.ltrans0.ltrans.o
  .debug_frame   0x00000cac       0x50 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_frame   0x00000cfc       0x5c /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_frame   0x00000d58       0x2c /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -19182,91 +19182,91 @@ OUTPUT(build/ps2/smk64.elf elf32-nlittlemips)
 .debug_line_str
                 0x00000000      0x577
  .debug_line_str
-                0x00000000      0x577 /tmp/cceuPDKm.debug.temp.o
+                0x00000000      0x577 /tmp/ccrvJGuB.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccpqWYhJ.debug.temp.o
+                0x00000577        0x0 /tmp/ccpHDsk0.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccxz8e5D.debug.temp.o
+                0x00000577        0x0 /tmp/ccv7k4HZ.debug.temp.o
                                 0x1de (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccj5FG8n.debug.temp.o
+                0x00000577        0x0 /tmp/cch8dup8.debug.temp.o
                                 0x287 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccUxgug8.debug.temp.o
+                0x00000577        0x0 /tmp/ccdgcxaL.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccR7CwOF.debug.temp.o
+                0x00000577        0x0 /tmp/ccnsBmpP.debug.temp.o
                                 0x158 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccsRnclu.debug.temp.o
+                0x00000577        0x0 /tmp/cchllxOR.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccwBGjo6.debug.temp.o
+                0x00000577        0x0 /tmp/ccxAU8yJ.debug.temp.o
                                 0x194 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc3sMfx1.debug.temp.o
+                0x00000577        0x0 /tmp/ccBZfMX7.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccKAzjVX.debug.temp.o
+                0x00000577        0x0 /tmp/ccpIKx2L.debug.temp.o
                                 0x208 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccSe5mxF.debug.temp.o
+                0x00000577        0x0 /tmp/ccvW2KFR.debug.temp.o
                                 0x154 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccOhjU9m.debug.temp.o
+                0x00000577        0x0 /tmp/ccYSGV4u.debug.temp.o
                                 0x19d (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccOex1AN.debug.temp.o
+                0x00000577        0x0 /tmp/cc4JmTXk.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc8apm0Y.debug.temp.o
+                0x00000577        0x0 /tmp/ccJgiue6.debug.temp.o
                                 0x1cc (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccDfRTCa.debug.temp.o
+                0x00000577        0x0 /tmp/cccZRg8F.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccTfQrSo.debug.temp.o
+                0x00000577        0x0 /tmp/ccS3AkzG.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccSoLjNr.debug.temp.o
+                0x00000577        0x0 /tmp/ccGaRTUR.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccJjvXwS.debug.temp.o
+                0x00000577        0x0 /tmp/ccpCXs69.debug.temp.o
                                 0x228 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccSWWvf0.debug.temp.o
+                0x00000577        0x0 /tmp/cc53xBeq.debug.temp.o
                                 0x1a2 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc0t7vMS.debug.temp.o
+                0x00000577        0x0 /tmp/ccuYavqt.debug.temp.o
                                 0x199 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccOqnwJG.debug.temp.o
+                0x00000577        0x0 /tmp/ccj11zKW.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccGggI20.debug.temp.o
+                0x00000577        0x0 /tmp/ccPZfbVD.debug.temp.o
                                 0x154 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccb2TWt9.debug.temp.o
+                0x00000577        0x0 /tmp/cccCmMcC.debug.temp.o
                                 0x164 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccGI4332.debug.temp.o
+                0x00000577        0x0 /tmp/cc1Ij7P5.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccCDbOo3.debug.temp.o
+                0x00000577        0x0 /tmp/cc07uA6k.debug.temp.o
                                 0x186 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cceCaB9h.debug.temp.o
+                0x00000577        0x0 /tmp/ccRflxZK.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc8Yure1.debug.temp.o
+                0x00000577        0x0 /tmp/cchN8gno.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccWwyTUP.debug.temp.o
+                0x00000577        0x0 /tmp/ccw2HcMV.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccEtIbaI.debug.temp.o
+                0x00000577        0x0 /tmp/cc96lXl3.debug.temp.o
                                 0x194 (size before relaxing)
 
 .debug_loc      0x00000000    0x3d556
