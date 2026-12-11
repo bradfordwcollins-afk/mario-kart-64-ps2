@@ -16,6 +16,11 @@ PS2DEV ?= /usr/local/ps2dev
 # make TRUCOS=0: sin la fila CHEATS de Opciones (se compila aparte)
 TRUCOS ?= 1
 BUILD   := build/ps2$(if $(filter 0,$(TRUCOS)),_sin_trucos)
+# make DIAG_MANDOS=1: version de prueba con un panel de los conectores de mando (multitap)
+DIAG_MANDOS ?= 0
+ifeq ($(DIAG_MANDOS),1)
+  BUILD := $(BUILD)_diag
+endif
 PREFIX  := mips64r5900el-ps2-elf-
 CC      := $(PREFIX)gcc
 AS      := $(PREFIX)as
@@ -97,6 +102,12 @@ WARNINGS := -Wall -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-
 OPT      ?= -O2
 ifeq ($(TRUCOS),0)
   DEFINES += -DSMK64_SIN_TRUCOS=1
+endif
+ifeq ($(DIAG_MANDOS),1)
+  DEFINES += -DSMK64_DIAG_MANDOS=1
+  ifneq ($(MEDIDOR),1)
+    EXTRA_SRC += codigo/depuracion/texto_pantalla.c
+  endif
 endif
 CFLAGS   := $(OPT) -G0 -fno-strict-aliasing -fno-common -fwrapv -ffast-math -fno-reciprocal-math $(WARNINGS) $(DEFINES) $(INCLUDES)
 DATAFLAGS := -O1 -G0 -fno-toplevel-reorder -fno-common -fno-zero-initialized-in-bss -w $(DEFINES) $(INCLUDES)

@@ -9,7 +9,7 @@
 #include "sistema/sistema_ps2.h"
 #include "graficos/pantallas_gigantes.h"
 #include "sistema/perfilado.h"
-#ifdef SMK64_MEDIDOR
+#if defined(SMK64_MEDIDOR) || defined(SMK64_DIAG_MANDOS)
 #include "depuracion/medidor_rendimiento.h"
 #endif
 
@@ -173,7 +173,7 @@ u64 gs_valor_zbuf(int escribir_activacion)
     return GS_SETREG_ZBUF(s_gs->ZBuffer / 8192, s_gs->PSMZ & 0xF, escribir_activacion ? 0 : 1);
 }
 
-#ifdef SMK64_MEDIDOR
+#if defined(SMK64_MEDIDOR) || defined(SMK64_DIAG_MANDOS)
 /* El panel del medidor va justo detras del Z-buffer */
 u32 gs_vram_medidor(void)
 {

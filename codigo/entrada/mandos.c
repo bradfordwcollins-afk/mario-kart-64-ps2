@@ -306,6 +306,69 @@ void leer_mandos_ps2(void)
     }
 }
 
+#ifdef SMK64_DIAG_MANDOS
+#include <stdio.h>
+#include "graficos/sintetizador_gs.h"
+#include "depuracion/texto_pantalla.h"
+
+/* Panel de prueba del multitap: que conectores ve el juego y que botones llegan por cada uno.
+   Se reescribe cada 6 frames; el contador de abajo deja ver si el juego se congela. */
+static TexturaTexto diag_texto;
+
+void diag_mandos_dibujar(void)
+{
+    static u32 frames;
+    static int iniciado;
+    char linea[TEXTO_COLUMNAS + 8];
+    int p, r, j, n = 0;
+
+    if (!iniciado) {
+        iniciado = 1;
+        diag_texto.vram = gs_vram_medidor();
+    }
+    if ((frames++ % 6) == 0) {
+        texto_limpiar(&diag_texto);
+        snprintf(linea, sizeof(linea), "PAD %s MTAP1 %X MTAP2 %X  F %u", padman_ok ? "OK" : "NO", multitap_estado_ps2(0),
+                 multitap_estado_ps2(1), (unsigned) frames);
+        texto_escribir_linea(&diag_texto, n++, linea, TEXTO_AMARILLO);
+        for (p = 0; p < PUERTOS_MANDO_PS2; p++) {
+            for (r = 0; r < RANURAS_MULTITAP; r++) {
+                struct padButtonStatus b;
+                int est = estado_conector[p][r], gs, leido;
+
+                if (est == PUERTO_CERRADO) {
+                    snprintf(linea, sizeof(linea), "%d%c CERRADO", p + 1, 'A' + r);
+                    texto_escribir_linea(&diag_texto, n++, linea, TEXTO_BLANCO);
+                    continue;
+                }
+                gs = padGetState(p, r);
+                memset(&b, 0xFF, sizeof(b));
+                leido = padRead(p, r, &b);
+                snprintf(linea, sizeof(linea), "%d%c E%d/%d L%d BOT %04X ID %d", p + 1, 'A' + r, est, gs, leido,
+                         (unsigned) (0xFFFFu ^ b.btns), padInfoMode(p, r, PAD_MODECURID, 0));
+                texto_escribir_linea(&diag_texto, n++, linea,
+                                     (leido && (0xFFFFu ^ b.btns)) ? TEXTO_VERDE : (gs == PAD_STATE_STABLE ? TEXTO_BLANCO : TEXTO_ROJO));
+            }
+        }
+        {
+            char *q = linea;
+
+            for (j = 0; j < MAXCONTROLLERS; j++) {
+                int pp, rr;
+
+                if (padman_ok && resolver_conector(j, &pp, &rr)) {
+                    q += sprintf(q, "J%d=%d%c%s ", j + 1, pp + 1, 'A' + rr, s_rellenos[j].button ? "*" : "");
+                } else {
+                    q += sprintf(q, "J%d=-- ", j + 1);
+                }
+            }
+            texto_escribir_linea(&diag_texto, n++, linea, TEXTO_AMARILLO);
+        }
+    }
+    texto_dibujar(&diag_texto, 32.0f, 24.0f, 11);
+}
+#endif
+
 s32 osContInit(OSMesgQueue *mq, u8 *bitpattern, OSContStatus *situacion)
 {
     int puerto;

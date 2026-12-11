@@ -114,3 +114,9 @@ int conector_jugador_ps2(int jugador, int *puerto, int *ranura)
     }
     return 0;
 }
+
+/* Panel de prueba: bit 0 XMTAPMAN cargado, 1 puerto del multitap abierto, 2 conectado, 3 familia X */
+int multitap_estado_ps2(int puerto)
+{
+    return (mtap_cargado ? 1 : 0) | (mtap_abierto[puerto] ? 2 : 0) | (mtap_conectado[puerto] ? 4 : 0) | (familia_x ? 8 : 0);
+}

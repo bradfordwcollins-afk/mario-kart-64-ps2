@@ -23,5 +23,6 @@ int multitap_conectado_ps2(int puerto);
 
 /* Conector fisico que maneja al jugador (0-3). 0 si ese jugador no tiene conector. */
 int conector_jugador_ps2(int jugador, int *puerto, int *ranura);
+int multitap_estado_ps2(int puerto);
 
 #endif

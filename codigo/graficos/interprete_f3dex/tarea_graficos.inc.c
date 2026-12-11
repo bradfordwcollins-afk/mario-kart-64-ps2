@@ -100,6 +100,12 @@ void ejecutar_tarea_graficos(Gfx *dl)
 #ifdef SMK64_MEDIDOR
     medidor_dibujar();
 #endif
+#ifdef SMK64_DIAG_MANDOS
+    {
+        void diag_mandos_dibujar(void);
+        diag_mandos_dibujar();
+    }
+#endif
     meta_paquete_gs(negro);
     fijar_gancho_desborde_gs(NULL);
     subidas_capturar_gs(0);
@@ -137,6 +143,12 @@ void ejecutar_tarea_graficos(Gfx *dl)
         dibujar_overlay_dev();
 #ifdef SMK64_MEDIDOR
         medidor_dibujar();
+#endif
+#ifdef SMK64_DIAG_MANDOS
+        {
+            void diag_mandos_dibujar(void);
+            diag_mandos_dibujar();
+        }
 #endif
         meta_paquete_gs(negro);
         if (tmem_pasada_fallido() || interp_abort || gs_paquete_fallido(INTERP_PAQUETE_GS) || pos_descarte != cantidad_descarte) {
