@@ -11,6 +11,17 @@ static struct {
 static u32 generacion_cache_hd;
 static int hd_aplazado; /* intentar_hd dejo esta textura para otro frame */
 
+/* Imagenes HD ya mostradas desde que cambiaron los paquetes. Una que ya se vio en HD no se aplaza
+   nunca mas: si el atlas la desaloja y vuelve, sale HD al momento (antes volvia un rato la original
+   y la presentacion parpadeaba entre HD y original). Cada textura cambia de original a HD una vez. */
+#define BITS_VISTO_HD 8192
+static u32 visto_hd[BITS_VISTO_HD / 32];
+
+static inline u32 indice_visto_hd(const EntradaHd *hd)
+{
+    return (((u32) (unsigned long) hd >> 2) * 2654435761u) >> (32 - 13);
+}
+
 /* Tamano y paso con los que GLideN64 calcula la clave (Textures.cpp: _loadHiresTexture) */
 static int dimensiones_glide(const TileRdp *tile, const NotaCarga *nota, u32 *w, u32 *h, u32 *bpl)
 {
@@ -147,7 +158,8 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
         return 0;
     }
 
-    if (!es_rect && en_presentacion_carrera() && sin_presupuesto_hd()) {
+    if (!es_rect && en_presentacion_carrera() && sin_presupuesto_hd() &&
+        !(visto_hd[indice_visto_hd(hd) >> 5] & (1u << (indice_visto_hd(hd) & 31)))) {
         hd_aplazado = 1; /* la ruta normal pone la original, marcada como pendiente */
         return 0;
     }
@@ -161,6 +173,7 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
             FIN_PROF(DECODIFICACION_PROF);
             return 0;
         }
+        visto_hd[indice_visto_hd(hd) >> 5] |= 1u << (indice_visto_hd(hd) & 31);
     }
     ranura = (k0 * 31 + k1) & (TAMANIO_CACHE - 1);
     e = &s_cache[ranura];
@@ -223,6 +236,7 @@ static int preparar_impl_tmem(int indice_tile, int tlut_modo, int banderas, Info
     /* Cambiaron los paquetes HD: lo decodificado antes puede tener ahora version HD */
     if (texturas_hd_generacion() != generacion_cache_hd) {
         generacion_cache_hd = texturas_hd_generacion();
+        memset(visto_hd, 0, sizeof(visto_hd));
         for (x = 0; x < TAMANIO_CACHE; x++) {
             s_cache[x].valido = 0;
         }
