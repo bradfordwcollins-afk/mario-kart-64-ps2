@@ -993,72 +993,72 @@ Archive member included to satisfy reference by file (symbol)
 
 Discarded input sections
 
- .reginfo       0x00000000       0x18 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .reginfo       0x00000000       0x18 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .MIPS.abiflags
-                0x00000000       0x18 /tmp/ccEFLfHE.ltrans0.ltrans.o
- .pdr           0x00000000      0xac0 /tmp/ccEFLfHE.ltrans0.ltrans.o
- .comment       0x00000000       0x13 /tmp/cchMF3Um.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc4m1kAb.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccpklUmT.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccD1JKHq.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccCKjZfL.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccYDANMd.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccOwYBnn.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccasfemU.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccsfi33I.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccmgiG8D.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc9INBhA.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccWIsfH5.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccTLjZcS.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccN0UrDx.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccM2rMFX.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc5JgdpS.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSkbnSx.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccQ8Cgv3.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccurrmuT.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccl4ZK51.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccvGG2Gu.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cccQVoKf.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSh49NG.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccRPk1qw.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccTlyky7.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc7ZyuHy.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccTnOklE.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cch4wgi0.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc7GbbU7.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccJtRkTD.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cclycJO6.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cca8yeZR.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cczADYEp.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccy4pkoB.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccKPMxuu.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccan3NgF.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccffIxIL.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccSZTs24.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc58LvJT.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc1F7d2E.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc1SX6Up.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc2j6L6H.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccDqhXBd.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccJRXM85.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccN0qePV.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccR4Rr5X.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccKfBnlJ.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccbGWUyy.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc3RgZYe.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cch67rEn.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccXg3qPh.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccZSbz8n.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc1hAyoD.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccVGIZ3q.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccJZxylK.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccfbPcDk.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc2XDhSX.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc8NkNQc.debug.temp.o
- .comment       0x00000000       0x13 /tmp/cc5zXyHB.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccriZzNC.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccH071v6.debug.temp.o
- .comment       0x00000000       0x13 /tmp/ccAUqF8I.debug.temp.o
+                0x00000000       0x18 /tmp/ccDv8T7K.ltrans0.ltrans.o
+ .pdr           0x00000000      0xac0 /tmp/ccDv8T7K.ltrans0.ltrans.o
+ .comment       0x00000000       0x13 /tmp/ccHQAMeC.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccD3M9Fx.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccNmVM7S.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccvJOYmQ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cchO4QKj.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cchOLIVz.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cciJOrF0.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc60ds5q.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccXCmvlx.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccRBN6fU.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc4xa0Zr.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccqTn2Lq.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccXeD6Sr.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccREy0af.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccvOY0uy.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc2upswV.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccGf7fig.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc7O5hy8.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccKrSKM0.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cczsm65u.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc4Nea9G.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccfMKuQ2.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccgG7f4Q.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccyJnck4.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccz1BVjn.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cco1Abl1.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccaZDpG8.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccVSJ9Kk.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccmBC4le.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc8pSXy5.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccjsAipl.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccL1fFFX.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccC1L6yX.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc9JTMSZ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc0gj66g.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccurjvKz.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cckdP0Ng.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccRqD73d.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc5A7sZt.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccrSNzMI.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccXVeSxq.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc3NzW6a.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccnkc9ye.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccehJLqe.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccBYCdCP.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cca54VHU.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc51h7DT.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccXapdad.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccqXOP6y.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccT7vEkv.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccezmjjg.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccjKdLz3.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccZzP7e5.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccVzm5Xs.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccAJvkSh.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccS2yvK2.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccIUjSRQ.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cc4za0x0.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccJ2GuJc.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/cct7oJf3.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccx5DDOC.debug.temp.o
+ .comment       0x00000000       0x13 /tmp/ccQmZK0x.debug.temp.o
  .text          0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .data          0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .bss           0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
@@ -4307,69 +4307,69 @@ Name             Origin             Length             Attributes
 Linker script and memory map
 
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/../../../../mips64r5900el-ps2-elf/lib/crt0.o
-LOAD /tmp/ccEFLfHE.ltrans0.ltrans.o
-LOAD /tmp/cchMF3Um.debug.temp.o
-LOAD /tmp/cc4m1kAb.debug.temp.o
-LOAD /tmp/ccpklUmT.debug.temp.o
-LOAD /tmp/ccD1JKHq.debug.temp.o
-LOAD /tmp/ccCKjZfL.debug.temp.o
-LOAD /tmp/ccYDANMd.debug.temp.o
-LOAD /tmp/ccOwYBnn.debug.temp.o
-LOAD /tmp/ccasfemU.debug.temp.o
-LOAD /tmp/ccsfi33I.debug.temp.o
-LOAD /tmp/ccmgiG8D.debug.temp.o
-LOAD /tmp/cc9INBhA.debug.temp.o
-LOAD /tmp/ccWIsfH5.debug.temp.o
-LOAD /tmp/ccTLjZcS.debug.temp.o
-LOAD /tmp/ccN0UrDx.debug.temp.o
-LOAD /tmp/ccM2rMFX.debug.temp.o
-LOAD /tmp/cc5JgdpS.debug.temp.o
-LOAD /tmp/ccSkbnSx.debug.temp.o
-LOAD /tmp/ccQ8Cgv3.debug.temp.o
-LOAD /tmp/ccurrmuT.debug.temp.o
-LOAD /tmp/ccl4ZK51.debug.temp.o
-LOAD /tmp/ccvGG2Gu.debug.temp.o
-LOAD /tmp/cccQVoKf.debug.temp.o
-LOAD /tmp/ccSh49NG.debug.temp.o
-LOAD /tmp/ccRPk1qw.debug.temp.o
-LOAD /tmp/ccTlyky7.debug.temp.o
-LOAD /tmp/cc7ZyuHy.debug.temp.o
-LOAD /tmp/ccTnOklE.debug.temp.o
-LOAD /tmp/cch4wgi0.debug.temp.o
-LOAD /tmp/cc7GbbU7.debug.temp.o
-LOAD /tmp/ccJtRkTD.debug.temp.o
-LOAD /tmp/cclycJO6.debug.temp.o
-LOAD /tmp/cca8yeZR.debug.temp.o
-LOAD /tmp/cczADYEp.debug.temp.o
-LOAD /tmp/ccy4pkoB.debug.temp.o
-LOAD /tmp/ccKPMxuu.debug.temp.o
-LOAD /tmp/ccan3NgF.debug.temp.o
-LOAD /tmp/ccffIxIL.debug.temp.o
-LOAD /tmp/ccSZTs24.debug.temp.o
-LOAD /tmp/cc58LvJT.debug.temp.o
-LOAD /tmp/cc1F7d2E.debug.temp.o
-LOAD /tmp/cc1SX6Up.debug.temp.o
-LOAD /tmp/cc2j6L6H.debug.temp.o
-LOAD /tmp/ccDqhXBd.debug.temp.o
-LOAD /tmp/ccJRXM85.debug.temp.o
-LOAD /tmp/ccN0qePV.debug.temp.o
-LOAD /tmp/ccR4Rr5X.debug.temp.o
-LOAD /tmp/ccKfBnlJ.debug.temp.o
-LOAD /tmp/ccbGWUyy.debug.temp.o
-LOAD /tmp/cc3RgZYe.debug.temp.o
-LOAD /tmp/cch67rEn.debug.temp.o
-LOAD /tmp/ccXg3qPh.debug.temp.o
-LOAD /tmp/ccZSbz8n.debug.temp.o
-LOAD /tmp/cc1hAyoD.debug.temp.o
-LOAD /tmp/ccVGIZ3q.debug.temp.o
-LOAD /tmp/ccJZxylK.debug.temp.o
-LOAD /tmp/ccfbPcDk.debug.temp.o
-LOAD /tmp/cc2XDhSX.debug.temp.o
-LOAD /tmp/cc8NkNQc.debug.temp.o
-LOAD /tmp/cc5zXyHB.debug.temp.o
-LOAD /tmp/ccriZzNC.debug.temp.o
-LOAD /tmp/ccH071v6.debug.temp.o
-LOAD /tmp/ccAUqF8I.debug.temp.o
+LOAD /tmp/ccDv8T7K.ltrans0.ltrans.o
+LOAD /tmp/ccHQAMeC.debug.temp.o
+LOAD /tmp/ccD3M9Fx.debug.temp.o
+LOAD /tmp/ccNmVM7S.debug.temp.o
+LOAD /tmp/ccvJOYmQ.debug.temp.o
+LOAD /tmp/cchO4QKj.debug.temp.o
+LOAD /tmp/cchOLIVz.debug.temp.o
+LOAD /tmp/cciJOrF0.debug.temp.o
+LOAD /tmp/cc60ds5q.debug.temp.o
+LOAD /tmp/ccXCmvlx.debug.temp.o
+LOAD /tmp/ccRBN6fU.debug.temp.o
+LOAD /tmp/cc4xa0Zr.debug.temp.o
+LOAD /tmp/ccqTn2Lq.debug.temp.o
+LOAD /tmp/ccXeD6Sr.debug.temp.o
+LOAD /tmp/ccREy0af.debug.temp.o
+LOAD /tmp/ccvOY0uy.debug.temp.o
+LOAD /tmp/cc2upswV.debug.temp.o
+LOAD /tmp/ccGf7fig.debug.temp.o
+LOAD /tmp/cc7O5hy8.debug.temp.o
+LOAD /tmp/ccKrSKM0.debug.temp.o
+LOAD /tmp/cczsm65u.debug.temp.o
+LOAD /tmp/cc4Nea9G.debug.temp.o
+LOAD /tmp/ccfMKuQ2.debug.temp.o
+LOAD /tmp/ccgG7f4Q.debug.temp.o
+LOAD /tmp/ccyJnck4.debug.temp.o
+LOAD /tmp/ccz1BVjn.debug.temp.o
+LOAD /tmp/cco1Abl1.debug.temp.o
+LOAD /tmp/ccaZDpG8.debug.temp.o
+LOAD /tmp/ccVSJ9Kk.debug.temp.o
+LOAD /tmp/ccmBC4le.debug.temp.o
+LOAD /tmp/cc8pSXy5.debug.temp.o
+LOAD /tmp/ccjsAipl.debug.temp.o
+LOAD /tmp/ccL1fFFX.debug.temp.o
+LOAD /tmp/ccC1L6yX.debug.temp.o
+LOAD /tmp/cc9JTMSZ.debug.temp.o
+LOAD /tmp/cc0gj66g.debug.temp.o
+LOAD /tmp/ccurjvKz.debug.temp.o
+LOAD /tmp/cckdP0Ng.debug.temp.o
+LOAD /tmp/ccRqD73d.debug.temp.o
+LOAD /tmp/cc5A7sZt.debug.temp.o
+LOAD /tmp/ccrSNzMI.debug.temp.o
+LOAD /tmp/ccXVeSxq.debug.temp.o
+LOAD /tmp/cc3NzW6a.debug.temp.o
+LOAD /tmp/ccnkc9ye.debug.temp.o
+LOAD /tmp/ccehJLqe.debug.temp.o
+LOAD /tmp/ccBYCdCP.debug.temp.o
+LOAD /tmp/cca54VHU.debug.temp.o
+LOAD /tmp/cc51h7DT.debug.temp.o
+LOAD /tmp/ccXapdad.debug.temp.o
+LOAD /tmp/ccqXOP6y.debug.temp.o
+LOAD /tmp/ccT7vEkv.debug.temp.o
+LOAD /tmp/ccezmjjg.debug.temp.o
+LOAD /tmp/ccjKdLz3.debug.temp.o
+LOAD /tmp/ccZzP7e5.debug.temp.o
+LOAD /tmp/ccVzm5Xs.debug.temp.o
+LOAD /tmp/ccAJvkSh.debug.temp.o
+LOAD /tmp/ccS2yvK2.debug.temp.o
+LOAD /tmp/ccIUjSRQ.debug.temp.o
+LOAD /tmp/cc4za0x0.debug.temp.o
+LOAD /tmp/ccJ2GuJc.debug.temp.o
+LOAD /tmp/cct7oJf3.debug.temp.o
+LOAD /tmp/ccx5DDOC.debug.temp.o
+LOAD /tmp/ccQmZK0x.debug.temp.o
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
 LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
 LOAD build/ps2_sin_trucos_diag/rom.elf
@@ -4549,7 +4549,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 .text           0x00100000   0x15dbd8
                 0x00100000                        _ftext = .
  *(.text)
- .text          0x00100000     0x6b28 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .text          0x00100000     0x6b28 /tmp/ccDv8T7K.ltrans0.ltrans.o
                 0x00100088                ee_level1_ex_dispatcher
                 0x00100108                ee_level2_ex_dispatcher
                 0x001001e8                ee_dbg_set_level1_handler
@@ -7300,723 +7300,723 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
                 0x001e7840                subir_imagen_gs
                 0x001e7be0                subir_rect_textura_gs
                 0x001e7c20                gs_subir_textura
- .text          0x001e7c60     0x10d8 build/ps2_sin_trucos_diag/codigo/entrada/mandos.o
+ .text          0x001e7c60     0x10f8 build/ps2_sin_trucos_diag/codigo/entrada/mandos.o
                 0x001e8118                inicializar_mandos_ps2
                 0x001e8138                leer_mandos_ps2
                 0x001e8750                diag_mandos_dibujar
-                0x001e8b58                osContInit
-                0x001e8c60                osContStartReadData
-                0x001e8ca0                osContGetReadData
-                0x001e8cd0                osContStartQuery
-                0x001e8d08                osContGetQuery
-                0x001e8d30                osContSetCh
- .text          0x001e8d38      0x530 build/ps2_sin_trucos_diag/codigo/entrada/multitap.o
-                0x001e8d38                cargar_modulos_mando_ps2
-                0x001e8ea0                modulos_mando_x_ps2
-                0x001e8eb0                inicializar_multitap_ps2
-                0x001e9000                vigilar_multitap_ps2
-                0x001e9148                multitap_conectado_ps2
-                0x001e9160                conector_jugador_ps2
-                0x001e91f0                multitap_estado_ps2
- .text          0x001e9268      0x120 build/ps2_sin_trucos_diag/codigo/sistema/arranque_ps2.o
-                0x001e9268                cargar_modulo_iop
-                0x001e92f0                ejecutar_modulo_iop
- .text          0x001e9388     0x1208 build/ps2_sin_trucos_diag/codigo/sistema/memory_card.o
-                0x001e96d8                cargar_partida
-                0x001ea2e8                cargando_memcard_ps2
-                0x001ea2f8                esperar_cargado_memcard_ps2
-                0x001ea408                pedir_guardado
-                0x001ea428                inicializar_memory_card
- .text          0x001ea590      0x690 build/ps2_sin_trucos_diag/codigo/sistema/hardware.o
-                0x001ea590                tiempo_actual
-                0x001ea648                osGetTime
-                0x001ea708                osSetTime
-                0x001ea7d0                osGetCount
-                0x001ea888                osInvalDCache
-                0x001ea890                osInvalICache
-                0x001ea898                osWritebackDCache
-                0x001ea8a0                osWritebackDCacheAll
-                0x001ea8a8                osVirtualToPhysical
-                0x001ea8b8                osPhysicalToVirtual
-                0x001ea8c0                osInitialize
-                0x001ea8c8                inicializar_hardware_libultra
-                0x001ea988                osCreatePiManager
-                0x001ea9c0                osPiGetCmdQueue
-                0x001ea9d0                osPiStartDma
-                0x001eab40                osEPiStartDma
-                0x001eab60                osCartRomInit
-                0x001eab70                pantalla_en_negro
-                0x001eab80                osCreateViManager
-                0x001eab88                osViSetMode
-                0x001eab90                osViSetSpecialFeatures
-                0x001eab98                osViBlack
-                0x001eaba8                osViSetXScale
-                0x001eabb0                osViSetYScale
-                0x001eabb8                osViSwapBuffer
-                0x001eabd0                osViGetCurrentFramebuffer
-                0x001eabe0                osViGetNextFramebuffer
-                0x001eabf0                __osGetCurrFaultedThread
-                0x001eabf8                osSyncPrintf
- .text          0x001eac20      0xf50 build/ps2_sin_trucos_diag/codigo/sistema/hilos.o
-                0x001eb010                prioridad_ee
-                0x001eb060                hilo_actual
-                0x001eb080                inicializar_hilos
-                0x001eb098                id_hilo_ee_de
-                0x001eb0f8                osCreateThread
-                0x001eb2f0                osStartThread
-                0x001eb378                osStopThread
-                0x001eb428                osDestroyThread
-                0x001eb508                osSetThreadPri
-                0x001eb5d8                osGetThreadPri
-                0x001eb660                osGetThreadId
-                0x001eb6e8                osYieldThread
-                0x001eb758                osCreateMesgQueue
-                0x001eb778                osRecvMesg
-                0x001eb988                osSendMesg
-                0x001eb990                osJamMesg
-                0x001eb998                osSetEventMesg
-                0x001eb9d0                enviar_evento_sistema
-                0x001eba68                __osDisableInt
-                0x001ebb10                __osRestoreInt
- .text          0x001ebb70      0x4f0 build/ps2_sin_trucos_diag/codigo/sistema/retrazo_vertical.o
-                0x001ebbb0                contador_vblank
-                0x001ebbc0                inicializar_retrazo
-                0x001ebc80                osViSetEvent
-                0x001ebca0                fijar_evento_audio_vi_os_ps2
-                0x001ebcb8                osSetTimer
-                0x001ebda0                osStopTimer
-                0x001ebe30                avanzar_temporizadores
- .text          0x001ec060      0x240 build/ps2_sin_trucos_diag/codigo/sistema/ritmo_fisica.o
-                0x001ec060                ps2_ritmo_pasos
-                0x001ec0b0                ps2_ritmo_imagen
- .text          0x001ec2a0      0xcb0 build/ps2_sin_trucos_diag/codigo/sistema/carga_rom.o
-                0x001ec6a0                inicializar_rom_ps2
-                0x001ec910                esperar_rom_ps2
-                0x001ecb40                progreso_rom_ps2
-                0x001ecb60                leer_archivo_disco_ps2
-                0x001ecf28                rom_ps2_cargada
- .text          0x001ecf50      0x110 build/ps2_sin_trucos_diag/codigo/sistema/tareas_rsp.o
-                0x001ecf50                osSpTaskLoad
-                0x001ecf60                osSpTaskStartGo
-                0x001ed008                ejecutar_tarea_audio_rsp_ps2
-                0x001ed050                osSpTaskYield
-                0x001ed058                osSpTaskYielded
- .text          0x001ed060      0x1c8 build/ps2_sin_trucos_diag/codigo/depuracion/muestreo_cpu.o
-                0x001ed118                registrar_bucle_inactivo
-                0x001ed1b0                cantidades_muestreador_ps2
-                0x001ed1d0                leer_muestras_cpu
- .text          0x001ed228      0xb78 build/ps2_sin_trucos_diag/codigo/sistema/guardado_ps2.o
-                0x001ed228                marcar_partida_modificada
-                0x001ed250                marcar_partida_modificada_sin_aviso
-                0x001ed260                tomar_partida_modificada
-                0x001ed270                osEepromProbe
-                0x001ed290                osEepromRead
-                0x001ed2f0                osEepromWrite
-                0x001ed368                osEepromLongRead
-                0x001ed3e8                osEepromLongWrite
-                0x001ed488                osPfsIsPlug
-                0x001ed4b8                osPfsInit
-                0x001ed540                osPfsInitPak
-                0x001ed5c8                osPfsChecker
-                0x001ed5f8                osPfsRepairId
-                0x001ed628                osPfsFindFile
-                0x001ed7a0                osPfsAllocateFile
-                0x001eda00                osPfsDeleteFile
-                0x001eda98                osPfsReadWriteFile
-                0x001edbb0                osPfsFileState
-                0x001edcc0                osPfsFreeBlocks
-                0x001edd38                osPfsNumFiles
- .text          0x001edda0      0x1d0 build/ps2_sin_trucos_diag/codigo/sistema/segmentos.o
-                0x001edda0                guardar_segmentos_iniciales
-                0x001edea8                reiniciar_segmento_carreras
-                0x001edef8                reiniciar_segmento_final
-                0x001edf48                rmon_printf
- .text          0x001edf70     0x1008 build/ps2_sin_trucos_diag/codigo/sistema/doble_precision.o
-                0x001edf70                __wrap___adddf3
-                0x001ee258                __wrap___subdf3
-                0x001ee548                __wrap___muldf3
-                0x001ee730                __wrap___extendsfdf2
-                0x001ee7a0                __wrap___truncdfsf2
-                0x001ee8a0                __wrap___floatsidf
-                0x001ee908                __wrap___fixdfsi
-                0x001ee978                __wrap___ltdf2
-                0x001eea78                __wrap___gtdf2
-                0x001eeb78                __wrap___ledf2
-                0x001eec78                __wrap___gedf2
-                0x001eed78                __wrap___eqdf2
-                0x001eee78                __wrap___nedf2
- .text          0x001eef78      0x880 build/ps2_sin_trucos_diag/codigo/sistema/cronometro_fases.o
-                0x001eef78                empezar_tiempos_ps2
-                0x001ef0b8                marcar_tiempos_ps2
-                0x001ef160                fin_tiempos_ps2
-                0x001ef1d8                ps2_tiempos_esperado_frame
-                0x001ef240                ps2_tiempos_frame_shown
-                0x001ef300                ps2_tiempos_activo_grupo
-                0x001ef310                ps2_tiempos_ultimo_paso
-                0x001ef320                informe_tiempos_ps2
-                0x001ef600                summary_tiempos_ps2
- .text          0x001ef7f8     0x6328 build/ps2_sin_trucos_diag/codigo/graficos/memoria_texturas.o
-                0x001f1fb8                tmem_fijar_imagen
-                0x001f1fd8                tmem_timg
-                0x001f2008                tmem_fijar_tile
-                0x001f20b8                tmem_fijar_tamanio_tile
-                0x001f2100                ps2_tmem_estatico_rango
-                0x001f2188                ps2_tmem_estatico_bloque
-                0x001f22b0                estatico_origen_tmem
-                0x001f2378                escribir_ram_tmem_ps2
-                0x001f24b8                tmem_cargar_bloque
-                0x001f2a90                tmem_cargar_tile
-                0x001f3270                tmem_cargar_tlut
-                0x001f3750                tmem_inicializar
-                0x001f3990                tmem_empezar_frame
-                0x001f3aa8                pasada_empezar_tmem
-                0x001f3b18                cargar_serie_tmem
-                0x001f3b38                tmem_pasada_fallido
-                0x001f3b80                preparar_textura
- .text          0x001f5b20      0x330 build/ps2_sin_trucos_diag/codigo/graficos/pantallas_gigantes.o
-                0x001f5b20                reiniciar_pantallas_gigantes
-                0x001f5b38                copiar_pantalla_gigante
-                0x001f5c18                empezar_frame_pantallas_gigantes
-                0x001f5d10                buscar_pantalla_gigante
- .text          0x001f5e50     0x23a8 build/ps2_sin_trucos_diag/codigo/graficos/texturas_hd.o
-                0x001f65d8                texturas_hd_entrar_menus
-                0x001f66c8                texturas_hd_preparar_carrera
-                0x001f6c70                texturas_hd_activas
-                0x001f6c80                texturas_hd_generacion
-                0x001f6c90                texturas_hd_hay_tamanio
-                0x001f6d18                texturas_hd_buscar
-                0x001f6fd8                texturas_hd_escala
-                0x001f7030                texturas_hd_descomprimir
-                0x001f80b0                texturas_hd_rice_crc
- .text          0x001f81f8      0x238 build/ps2_sin_trucos_diag/codigo/carrera/ia/caminos_vehiculos.o
-                0x001f8298                busqueda_camino_vehiculo_ps2
-                0x001f8320                comprobar_camino_vehiculo_ps2
- .text          0x001f8430      0xd40 build/ps2_sin_trucos_diag/codigo/sistema/descompresion_tkmk00.o
-                0x001f8980                decodificar_tkmk00
- .text          0x001f9170      0xf60 build/ps2_sin_trucos_diag/codigo/sistema/descompresion_mio0.o
-                0x001f9320                decodificar_cabecera_mio0
-                0x001f93f8                codificar_cabecera_mio0
-                0x001f9490                decodificar_mio0
-                0x001f9620                codificar_mio0
-                0x001f9d08                decodificar_archivo_mio0
-                0x001f9f00                codificar_archivo_mio0
- .text          0x001fa0d0      0x3f8 build/ps2_sin_trucos_diag/codigo/depuracion/texto_pantalla.o
-                0x001fa0d0                texto_limpiar
-                0x001fa108                texto_escribir_linea
-                0x001fa258                texto_dibujar
- .text          0x001fa4c8    0x164d0 build/ps2_sin_trucos_diag/jp/codigo/carrera/ia/ia_vehiculos_y_camara.o
-                0x001faeb8                obtener_angulo_entre_camino
-                0x001faef0                chocar_con_vehiculo_es
-                0x001fbd08                ajustar_posicion_por_angulo
-                0x001fbdc0                renderizar_banderas_distancia_vehiculo_conjunto
-                0x001fbfc8                detectar_sentido_jugador_incorrecto
-                0x001fc1e0                fijar_puestos
-                0x001fc600                actualizar_clasificacion_jugador
-                0x001fc7e0                fijar_circuito_fin_puestos_con_tiempo
-                0x001fca30                es_punto_camino_en_rango
-                0x001fcac8                funcion_80007D04
-                0x001fcd58                funcion_80007FA4
-                0x001fd088                funcion_800088D8
-                0x001fd558                regular_cpu_rapidez
-                0x001fd8e8                fijar_camino_actual
-                0x001fd9a0                actualizar_finalizacion_jugador
-                0x001fda58                yoshi_valley_camino_cpu
-                0x001fdb80                tiempo_cruzado_linea_meta
-                0x001fdbb0                reproducir_cpu_efecto_sonido
-                0x001fdcb0                actualizar_sonido_temporizador_jugador
-                0x001fdf18                funcion_8000B140
-                0x001fe3c8                son_en_curva
-                0x001fe3e8                es_lejos_desde_camino
-                0x001fe448                calcular_factor_posicion_pista
-                0x001fe510                actualizar_factor_posicion_jugador
-                0x001fe5b0                calcular_posicion_desplazamiento_pista
-                0x001fe6c0                fijar_posicion_desplazamiento_pista
-                0x001fe7e8                funcion_8000BD94
-                0x001fe8e8                buscar_mas_cercano_camino_punto_pista_seccion
-                0x001fec50                actualizar_seleccion_camino_jugador
-                0x001fed10                actualizar_indice_camino_con_pista
-                0x001fee20                actualizar_indice_camino
-                0x001fef50                ajustar_indice_camino_wario_stadium
-                0x001fefa8                empezar_linea_camino_ajustar_en
-                0x001ff030                actualizar_camino_indice_pista_seccion
-                0x001ff0d8                actualizar_camino_jugador
-                0x001ff648                actualizar_finalizacion_camino_cpu
-                0x001ff7f8                actualizar_finalizacion_camino_jugador
-                0x001ffd48                buscar_mas_cercano_vehiculos_camino_punto
-                0x001ffe30                funcion_8000D24C
-                0x001ffea8                funcion_8000D2B4
-                0x001fffc8                funcion_8000D33C
-                0x00200068                cpu_pista_posicion_factor
-                0x002000d0                determinar_ideal_cpu_posicion_desplazamiento
-                0x002003b0                funcion_8000D6D0
-                0x002005b8                funcion_8000D940
-                0x002007c0                actualizar_camino_siguiente_vehiculo
-                0x00200908                aparecer_posiciones_conjunto_kart_bomba
-                0x00200b68                actualizar_karts_bomba
-                0x00201808                agregar_actor_en_lista_actor_vigente
-                0x00201870                agregar_caparazon_rojo_en_lista_actor_vigente
-                0x00201908                agregar_caparazon_verde_en_lista_actor_vigente
-                0x002019a0                agregar_caparazon_azul_en_lista_actor_vigente
-                0x00201a38                eliminar_actor_en_lista_actor_vigente
-                0x00201a70                funcion_8000EEDC
-                0x00201a98                generar_humo_jugador
-                0x00201be8                funcion_8000F0E0
-                0x00201c00                funcion_8000F124
-                0x00201d38                borrar_punto_camino
-                0x00201d48                inicializar_jugadores
-                0x00202720                calcular_limites_pista
-                0x002028d0                calcular_curvatura_pista
-                0x00202ea8                analizar_secciones_pista
-                0x00202ee8                calcular_camino_angulo
-                0x00202fd0                analizar_angulo_camino
-                0x002030a0                analizar_camino_curvo
-                0x00203170                funcion_80010F40
-                0x002031d0                funcion_80010FA0
-                0x00203238                funcion_80011014
-                0x00203860                procesar_datos_camino
-                0x002038f0                cargar_camino_pista
-                0x00203a18                generar_2d_camino
-                0x00203a88                copiar_comportamiento_cpu_circuitos
-                0x00203ae0                reiniciar_ninguno_comportamiento_cpu
-                0x00203b18                reiniciar_comportamiento_cpu
-                0x00203b58                fin_comportamiento_cpu
-                0x00203c90                funcion_80011EC0
-                0x00203ef8                empezar_comportamiento_cpu
-                0x00204170                comportamiento_cpu
-                0x002041c8                generar_camino_tren
-                0x002042c8                generar_camino_ferry
-                0x00204398                aparecer_vehiculo_en_ruta
-                0x00204470                aparecer_vehiculos_circuito
-                0x002047d0                fijar_vehiculo_pos_camino_punto
-                0x00204828                inicializar_trenes_vehiculos
-                0x00204a48                sincronizar_componentes_tren
-                0x00204aa8                actualizar_trenes_vehiculo
-                0x00204df8                manejar_interacciones_trenes
-                0x00204e40                funcion_80013054
-                0x00205050                comprobar_distancia_cruce_ai
-                0x00205230                inicializar_ferry_vehiculos
-                0x002052b0                actualizar_barcos_paleta_vehiculo
-                0x002056e8                manejar_interacciones_barcos_paleta
-                0x002057f0                inicializar_toads_turnpike_vehiculo
-                0x00205aa0                funcion_80013C74
-                0x00205b28                actualizar_vehiculo_seguir_camino_punto
-                0x00205e08                actualizar_vehiculos
-                0x00205fa0                manejar_interacciones_vehiculo
-                0x00206008                jugador_pista_posicion_factor_vehiculo
-                0x002060d8                actualizar_jugador_pista_posicion_factor_desde_vehiculo
-                0x002061f0                inicializar_camiones_caja_vehiculos
-                0x002062d8                actualizar_camiones_caja_vehiculo
-                0x00206320                manejar_interacciones_camiones_caja
-                0x002063a0                actualizar_jugador_pista_posicion_factor_desde_camiones_caja
-                0x00206498                inicializar_omnibus_escuela_vehiculos
-                0x00206580                actualizar_omnibus_escuela_vehiculo
-                0x002065c8                manejar_interacciones_omnibus_escuela
-                0x00206648                actualizar_jugador_pista_posicion_factor_desde_omnibus
-                0x00206740                inicializar_camiones_vehiculos
-                0x00206828                actualizar_camiones_cisterna_vehiculo
-                0x00206870                manejar_interacciones_camiones_cisterna
-                0x002068f0                actualizar_jugador_pista_posicion_factor_desde_camion_cisterna
-                0x002069e8                inicializar_automoviles_vehiculos
-                0x00206ad0                inicializar_punto_camino_circuito
-                0x00206ed0                actualizar_automoviles_vehiculo
-                0x00206f18                manejar_interacciones_automoviles
-                0x00206f98                actualizar_jugador_pista_posicion_factor_desde_automoviles
-                0x00207090                funcion_80014D30
-                0x00207118                funcion_80014DE4
-                0x00207340                funcion_80014EE4
-                0x00207630                calcular_vector_arriba_camara
-                0x00207788                funcion_8001530C
-                0x00207790                funcion_80015390
-                0x002078f8                funcion_80015314
-                0x00207930                funcion_80015544
-                0x00207b18                funcion_80015A9C
-                0x00207c70                funcion_800162CC
-                0x00207db8                funcion_80016C3C
-                0x00208118                funcion_80017054
-                0x00208668                funcion_80017720
-                0x002087d0                funcion_80017F10
-                0x00208940                funcion_80018718
-                0x00208ab0                funcion_80019118
-                0x00208c88                funcion_8001968C
-                0x00208c98                funcion_8001969C
-                0x00208d90                funcion_80019760
-                0x00208ec0                empezar_disparo_cinematica_camara
-                0x002091a0                funcion_80019B50
-                0x00209298                funcion_80019C50
-                0x00209390                funcion_80019D2C
-                0x00209458                funcion_80019DE4
-                0x00209468                funcion_80019DF4
-                0x002094a8                funcion_80019E58
-                0x00209538                funcion_80019ED0
-                0x00209630                funcion_80019FB4
-                0x00209780                funcion_8001A0A4
-                0x002097a0                funcion_8001A0DC
-                0x00209898                funcion_8001A124
-                0x00209990                funcion_8001A220
-                0x00209ac0                funcion_8001A310
-                0x00209af8                funcion_8001A348
-                0x00209b88                funcion_8001577C
-                0x00209fb0                funcion_80015C94
-                0x0020a678                funcion_80016494
-                0x0020af38                funcion_800178F4
-                0x0020b530                funcion_800180F0
-                0x0020bb30                funcion_800188F4
-                0x0020c320                funcion_8001933C
-                0x0020c7a8                funcion_8001A3D8
-                0x0020c808                funcion_8001A450
-                0x0020c900                funcion_8001A518
-                0x0020ca40                funcion_8001A588
-                0x0020d148                funcion_8001AAAC
-                0x0020d180                funcion_8001AB00
-                0x0020d1b8                cpu_decisiones_rama_item
-                0x0020d240                funcion_8001ABE0
-                0x0020d248                borrar_estrategias_vencido
-                0x0020d268                cpu_usar_item_estrategia
-                0x0020e628                actualizar_jugador
-                0x002101b8                funcion_8001BE78
-                0x002103a8                funcion_8001C05C
-                0x002104c8                funcion_8001C14C
-                0x002108c0                renderizar_karts_bomba_envoltura
-                0x00210918                funcion_8001C42C
- .text          0x00210998    0x23a28 build/ps2_sin_trucos_diag/jp/codigo/menus/elementos_menu.o
-                0x00211280                exponente_por_elevar_cuadrado
-                0x00211398                menu_ln
-                0x00211630                exponencial_menu
-                0x00211860                pot_menu
-                0x00211a40                pot2_menu
-                0x00211b08                normalizar_a_intervalo_unidad
-                0x00211bc8                intercambiar_valores
-                0x00211be0                funcion_80091D74
-                0x00211d38                funcion_80091EE4
-                0x00211e00                funcion_80092148
-                0x00211e40                funcion_800921B4
-                0x00211e50                efecto_rainbow_texto
-                0x00211ef8                fijar_rainbow_color_texto_si_seleccionado
-                0x00211f10                funcion_80092258
-                0x00211f30                funcion_80092290
-                0x00211f50                funcion_800925CC
-                0x00211fb0                funcion_80092C80
-                0x00211fc0                funcion_80092DF8
-                0x00212058                funcion_80092E1C
-                0x002120f0                funcion_80092EE4
-                0x00212250                car_a_indice_glifo
-                0x002123f0                obtener_ancho_cadena
-                0x00212410                fijar_color_texto
-                0x00212420                funcion_80093C88
-                0x00212428                funcion_80093C90
-                0x00212430                funcion_80093E60
-                0x00212528                funcion_800942D0
-                0x00212850                funcion_80094660
-                0x00212978                renderizar_bandera_a_cuadros
-                0x00212c08                seleccionar_case_destello_dibujo
-                0x00212d58                seleccionar_lento_case_destello_dibujo
-                0x00212eb8                seleccionar_rapido_case_destello_dibujo
-                0x00213050                funcion_800959F8
-                0x002130f0                funcion_80095AE0
-                0x00213148                funcion_80095BD0
-                0x00213440                funcion_80095E10
-                0x002138f0                funcion_800963F0
-                0x00213f70                funcion_80097274
-                0x002145b0                funcion_80097A14
-                0x00214650                funcion_80097AE4
-                0x00214670                funcion_80097E58
-                0x002146a8                funcion_80098558
-                0x002148f8                funcion_800987D0
-                0x00214da8                dibujar_relleno_caja
-                0x00214eb0                dibujar_caja
-                0x00214fa8                funcion_80096CD8
-                0x002154e0                funcion_80098FC8
-                0x002155b8                copiar_segmento_mio0_dma
-                0x00215630                texturas_tkmk00_dma
-                0x002156a8                borrar_texturas_menu
-                0x002156c0                segmentado_a_duplicado_virtual
-                0x002156f8                segmentado_a_duplicado_virtual_2
-                0x00215730                cargar_img_menu
-                0x00215a18                funcion_80099394
-                0x00215d48                funcion_8009952C
-                0x00215f60                cargar_menu_img_comp_tipo
-                0x002162d0                cargar_menu_img_mio0_forzado
-                0x002162d8                funcion_80099958
-                0x00216470                funcion_80099A70
-                0x00216480                funcion_80099A94
-                0x002164e0                funcion_80099AEC
-                0x002167f0                funcion_80099E54
-                0x00216800                funcion_80099E60
-                0x00216870                funcion_80099EC4
-                0x00216c38                funcion_8009A238
-                0x00216d38                funcion_8009A2F0
-                0x00216db0                funcion_8009A344
-                0x00216dd8                seleccionar_menu_personaje_animar
-                0x00216f20                funcion_8009A478
-                0x00217070                funcion_8009A594
-                0x002171e0                funcion_8009A640
-                0x002172d8                funcion_8009A878
-                0x00217480                funcion_8009A944
-                0x002175a0                funcion_8009A9FC
-                0x002176c0                funcion_8009AB7C
-                0x00217780                funcion_8009AD78
-                0x00217860                convertir_img_a_escala_grises
-                0x00217bd0                ajustar_color_img
-                0x00217ca8                funcion_8009B8C4
-                0x00217d10                funcion_8009B938
-                0x00217d30                funcion_8009B954
-                0x00217da0                funcion_8009B998
-                0x00217dd0                funcion_8009B9D0
-                0x00217e60                renderizar_texturas_menu
-                0x00218150                funcion_8009BC9C
-                0x00218458                imprimir_letra
-                0x00218760                imprimir_texto0
-                0x00218960                imprimir_modo_texto_1
-                0x00218968                funcion_800930E4
-                0x00218988                imprimir_modo_texto_2
-                0x00218b18                imprimir_texto1
-                0x00218e78                imprimir_izquierda_texto1
-                0x00218e80                imprimir_modo_centro_texto1_1
-                0x00218e88                imprimir_derecha_texto1
-                0x00218e90                imprimir_modo_centro_texto1_2
-                0x00218fa8                imprimir_texto2
-                0x002191e0                funcion_800939C8
-                0x002191e8                dibujar_texto
-                0x002191f0                funcion_8009C204
-                0x00219408                funcion_8009C434
-                0x00219690                funcion_8009A6D4
-                0x00219718                funcion_8009A76C
-                0x00219860                funcion_8009C708
-                0x00219a90                funcion_8009A7EC
-                0x00219b18                funcion_8009C918
-                0x00219b78                dibujar_fundido_en
-                0x00219d10                dibujar_fundido_negro_en
-                0x00219d18                dibujar_fundido_blanco_en
-                0x00219d20                funcion_8009CE1C
-                0x00219d60                funcion_8009CE64
-                0x0021a7a8                funcion_8009D77C
-                0x0021a920                funcion_8009D958
-                0x0021a928                funcion_8009D978
-                0x0021a930                funcion_8009D998
-                0x0021aaa0                funcion_8009DAA8
-                0x0021ab90                funcion_8009DB8C
-                0x0021ae80                funcion_8009CA6C
-                0x0021b070                funcion_80093C1C
-                0x0021b0d8                funcion_8009CA2C
-                0x0021b118                funcion_8009DEF8
-                0x0021b168                funcion_8009DF4C
-                0x0021b1c0                funcion_8009DF6C
-                0x0021b218                funcion_8009DF8C
-                0x0021b270                funcion_8009DFE0
-                0x0021b2c8                funcion_8009E000
-                0x0021b320                funcion_8009E020
-                0x0021b3e8                funcion_8009E088
-                0x0021b4b0                funcion_8009E0F0
-                0x0021b518                funcion_8009E17C
-                0x0021b558                funcion_8009E1C0
-                0x0021b5a0                funcion_8009E1E4
-                0x0021b5f0                funcion_8009E208
-                0x0021b640                funcion_8009E230
-                0x0021b690                funcion_8009E258
-                0x0021b6e0                funcion_8009E280
-                0x0021b730                funcion_8009E2F0
-                0x0021b958                funcion_8009E2A8
-                0x0021b990                funcion_80093A30
-                0x0021b9d8                funcion_8009E5BC
-                0x0021ba00                funcion_8009E5FC
-                0x0021ba30                borrar_menus
-                0x0021ba58                agregar_item_menu
-                0x0021cce8                funcion_80091FA4
-                0x0021cef0                funcion_80092500
-                0x0021cf48                funcion_80092564
-                0x0021cf78                funcion_800925A0
-                0x0021cf90                funcion_80092604
-                0x0021cfa8                funcion_80092630
-                0x0021cfc0                funcion_8009265C
-                0x0021cfd8                funcion_80092688
-                0x0021ded8                preparar_menus
-                0x0021def8                funcion_80091B78
-                0x0021e0f0                funcion_800A08D8
-                0x0021e1a8                funcion_800A095C
-                0x0021e260                funcion_800A09E0
-                0x0021e348                funcion_800A0AD0
-                0x0021e430                funcion_800A0B80
-                0x0021e7f0                funcion_800A0DFC
-                0x0021e908                funcion_800A0EB8
-                0x0021ea00                funcion_800A0FA4
-                0x0021ec48                funcion_800A10CC
-                0x0021ed48                renderizar_jugador_cursor
-                0x0021ee50                funcion_800A12BC
-                0x0021eef8                funcion_800A1350
-                0x0021eff0                funcion_800A143C
-                0x0021f138                funcion_800A1500
-                0x0021f2a0                funcion_800A15EC
-                0x0021f4a0                funcion_800A1780
-                0x0021f660                renderizar_menu_item_datos_circuito_imagen
-                0x0021f818                funcion_800A1F30
-                0x0021f8a0                funcion_800A2D1C
-                0x0021fa60                funcion_800A32B4
-                0x0021fe50                funcion_800A2EB8
-                0x002202f8                funcion_800A3A10
-                0x002203a8                funcion_800A3ADC
-                0x00220690                funcion_800A34A8
-                0x00220c80                renderizar_tiempo_vuelta
-                0x002211a8                renderizar_veces_vuelta
-                0x002217c0                renderizar_menu_item_datos_circuito_info
-                0x002219d8                renderizar_contrarreloj_texto_meta
-                0x00221be0                renderizar_menu_item_anuncio_fantasma
-                0x00221d70                renderizar_menu_pausa_contrarreloj
-                0x00222628                renderizar_menu_pausa_versus
-                0x002227f8                renderizar_pausa_gran_premio
-                0x00222b78                renderizar_batalla_pausa
-                0x00222d48                renderizar_menu_pausa
-                0x00222dc8                funcion_800A6034
-                0x00222df0                funcion_800A66A8
-                0x00223098                menu_item_datos_circuito_seleccionable
-                0x002232a0                funcion_800A1DE0
-                0x002233f8                funcion_800A6154
-                0x00223738                funcion_800A1FB0
-                0x002249b8                renderizar_menu_item_fin_circuito_opcion
-                0x00225af0                funcion_800A3E60
-                0x002263a8                funcion_800A54EC
-                0x00226628                funcion_800A69C8
-                0x002268c0                funcion_800A6D94
-                0x00226a08                funcion_800A6E94
-                0x00226df8                funcion_800A6BEC
-                0x00226ec0                funcion_800A6CC0
-                0x00226f90                funcion_800A638C
-                0x002273b8                funcion_800A70E8
-                0x002273d8                funcion_800A7258
-                0x00227440                funcion_800A72FC
-                0x002275d8                funcion_800A7448
-                0x00227778                funcion_800A75A0
-                0x002277c8                funcion_800A761C
-                0x00227a18                renderizar_creditos_item_menu
-                0x00227aa0                convertir_numero_a_ascii
-                0x00227b08                escribir_guiones
-                0x00227b20                obtener_minutos_registro_tiempo
-                0x00227c08                obtener_segundos_registro_tiempo
-                0x00227d28                obtener_centesimas_registro_tiempo
-                0x00227e10                funcion_800A79F4
-                0x00227e80                funcion_800A8270
-                0x00228248                funcion_800A8564
-                0x002283b0                funcion_800A86E8
-                0x00228498                funcion_800A874C
-                0x00228938                funcion_800A890C
-                0x00228a58                funcion_800A8A98
-                0x00228ca8                funcion_800A8CA4
-                0x00228e68                renderizar_introduccion_batalla
-                0x00228f08                funcion_800A8EC0
-                0x00228f28                funcion_800A8F48
-                0x00229108                funcion_800A90D4
-                0x00229270                renderizar_menus
-                0x0022aea0                funcion_800A91D8
-                0x0022af68                funcion_800A9208
-                0x0022afd0                funcion_800A9278
-                0x0022b038                funcion_800A92E8
-                0x0022b0d8                funcion_800A939C
-                0x0022b140                funcion_800A940C
-                0x0022b1c8                funcion_800A94C8
-                0x0022b250                funcion_800A954C
-                0x0022b388                funcion_800A9710
-                0x0022b438                funcion_800A97BC
-                0x0022b568                actualizar_item_menu_ok
-                0x0022b6e0                funcion_800A9D5C
-                0x0022b948                funcion_800A9E58
-                0x0022bdc8                funcion_800AA280
-                0x0022bec8                funcion_800A9B9C
-                0x0022bfd8                funcion_800A9C40
-                0x0022c140                funcion_800AA2EC
-                0x0022c3d8                funcion_800AA5C8
-                0x0022c500                funcion_800AA69C
-                0x0022ca18                funcion_800AAA9C
-                0x0022cb78                funcion_800AAB90
-                0x0022cc48                funcion_800AAC18
-                0x0022cee0                actualizar_cursor
-                0x0022cf58                funcion_800AAE18
-                0x0022cfb0                obtener_menu_item_jugador_cantidad
-                0x0022cff8                obtener_personaje_item_menu
-                0x0022d038                buscar_duplicado_items_menu
-                0x0022d078                buscar_items_menu
-                0x0022d0b8                obtener_estado_menu_personaje
-                0x0022d0f8                flotar_cursor_sobre_retrato_personaje
-                0x0022d148                funcion_800AAFCC
-                0x0022d180                funcion_800AB020
-                0x0022d240                funcion_800AB098
-                0x0022d340                funcion_800AB164
-                0x0022d5a8                funcion_800AB260
-                0x0022d5c8                funcion_800AB290
-                0x0022d660                funcion_800AB314
-                0x0022daa0                funcion_800AB904
-                0x0022db78                funcion_800AB9B0
-                0x0022de80                funcion_800ABAE8
-                0x0022dee0                funcion_800ABB24
-                0x0022dfc0                funcion_800ABBCC
-                0x0022e038                funcion_800ABCF4
-                0x0022e328                funcion_800ABC38
-                0x0022e3d8                funcion_800ABF68
-                0x0022e6e0                funcion_800ABEAC
-                0x0022e790                funcion_800AC128
-                0x0022e9f8                funcion_800AC300
-                0x0022ea20                funcion_800AC324
-                0x0022ebb8                funcion_800AC458
-                0x0022f0d8                funcion_800AC978
-                0x0022f1b8                funcion_800ACA14
-                0x0022f478                funcion_800ACC50
-                0x0022f810                funcion_800ACF40
-                0x0022fbb8                funcion_800AD1A4
-                0x0022fd48                funcion_800AD2E8
-                0x00230938                funcion_800ADF48
-                0x00230ca0                funcion_800AE218
-                0x002316b0                funcion_800AEC54
-                0x00231908                funcion_800AEDBC
-                0x00231a20                funcion_800AEE90
-                0x00231a38                funcion_800AEEBC
-                0x00231a50                funcion_800AEEE8
-                0x00231a68                funcion_800AEF14
-                0x00231ae0                funcion_800AEF74
-                0x00231b58                funcion_800AF004
-                0x00231d68                funcion_800AF1AC
-                0x00231ec8                funcion_800AF270
-                0x002321d8                funcion_800AF4DC
-                0x00232588                funcion_800AF740
-                0x00232928                funcion_800AF480
-                0x00232960                manejar_menus_con_parametro_prio
-                0x00233568                manejar_predeterminado_menus
-                0x00233570                funcion_80093F10
-                0x00233740                funcion_800940EC
-                0x00233938                funcion_80093A5C
-                0x00233b48                funcion_80093B70
-                0x00233c58                funcion_80095574
-                0x00233ff8                manejar_especial_menus
-                0x00234000                funcion_80093C98
-                0x00234190                funcion_80093E20
-                0x00234198                funcion_80093E40
-                0x002341a0                funcion_80094A64
- .text          0x002343c0      0x210 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
-                0x002343c0                sceCdInit
- .text          0x002345d0      0x340 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
-                0x002345d0                sceCdSearchFile
- .text          0x00234910       0x90 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
-                0x00234910                _CdSemaInit
- .text          0x002349a0       0x88 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaExit.o)
-                0x002349a0                _CdSemaExit
- .text          0x00234a28      0x1f8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdRead.o)
-                0x00234a28                sceCdRead
- .text          0x00234c20       0xa8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdNCmdDiskReady.o)
-                0x00234c20                sceCdNCmdDiskReady
- .text          0x00234cc8       0xd0 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSync.o)
-                0x00234cc8                sceCdSync
- .text          0x00234d98      0x388 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdCheckNCmd.o)
-                0x00234d98                _CdCheckNCmd
- .text          0x00235120       0x90 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdGetError.o)
-                0x00235120                sceCdGetError
- .text          0x002351b0       0xb0 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdBreak.o)
-                0x002351b0                sceCdBreak
- .text          0x00235260      0x198 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdCheckSCmd.o)
-                0x00235260                _CdCheckSCmd
- .text          0x002353f8       0x70 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSyncS.o)
-                0x002353f8                _CdSyncS
- .text          0x00235468       0xd8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdAlignReadBuffer.o)
-                0x00235468                _CdAlignReadBuffer
- .text          0x00235540       0x78 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdGenericCallbackFunction.o)
-                0x00235540                _CdGenericCallbackFunction
- *fill*         0x002355b8       0x48 
+                0x001e8b78                osContInit
+                0x001e8c80                osContStartReadData
+                0x001e8cc0                osContGetReadData
+                0x001e8cf0                osContStartQuery
+                0x001e8d28                osContGetQuery
+                0x001e8d50                osContSetCh
+ .text          0x001e8d58      0x530 build/ps2_sin_trucos_diag/codigo/entrada/multitap.o
+                0x001e8d58                cargar_modulos_mando_ps2
+                0x001e8ec0                modulos_mando_x_ps2
+                0x001e8ed0                inicializar_multitap_ps2
+                0x001e9020                vigilar_multitap_ps2
+                0x001e9168                multitap_conectado_ps2
+                0x001e9180                conector_jugador_ps2
+                0x001e9210                multitap_estado_ps2
+ .text          0x001e9288      0x120 build/ps2_sin_trucos_diag/codigo/sistema/arranque_ps2.o
+                0x001e9288                cargar_modulo_iop
+                0x001e9310                ejecutar_modulo_iop
+ .text          0x001e93a8     0x1208 build/ps2_sin_trucos_diag/codigo/sistema/memory_card.o
+                0x001e96f8                cargar_partida
+                0x001ea308                cargando_memcard_ps2
+                0x001ea318                esperar_cargado_memcard_ps2
+                0x001ea428                pedir_guardado
+                0x001ea448                inicializar_memory_card
+ .text          0x001ea5b0      0x690 build/ps2_sin_trucos_diag/codigo/sistema/hardware.o
+                0x001ea5b0                tiempo_actual
+                0x001ea668                osGetTime
+                0x001ea728                osSetTime
+                0x001ea7f0                osGetCount
+                0x001ea8a8                osInvalDCache
+                0x001ea8b0                osInvalICache
+                0x001ea8b8                osWritebackDCache
+                0x001ea8c0                osWritebackDCacheAll
+                0x001ea8c8                osVirtualToPhysical
+                0x001ea8d8                osPhysicalToVirtual
+                0x001ea8e0                osInitialize
+                0x001ea8e8                inicializar_hardware_libultra
+                0x001ea9a8                osCreatePiManager
+                0x001ea9e0                osPiGetCmdQueue
+                0x001ea9f0                osPiStartDma
+                0x001eab60                osEPiStartDma
+                0x001eab80                osCartRomInit
+                0x001eab90                pantalla_en_negro
+                0x001eaba0                osCreateViManager
+                0x001eaba8                osViSetMode
+                0x001eabb0                osViSetSpecialFeatures
+                0x001eabb8                osViBlack
+                0x001eabc8                osViSetXScale
+                0x001eabd0                osViSetYScale
+                0x001eabd8                osViSwapBuffer
+                0x001eabf0                osViGetCurrentFramebuffer
+                0x001eac00                osViGetNextFramebuffer
+                0x001eac10                __osGetCurrFaultedThread
+                0x001eac18                osSyncPrintf
+ .text          0x001eac40      0xf50 build/ps2_sin_trucos_diag/codigo/sistema/hilos.o
+                0x001eb030                prioridad_ee
+                0x001eb080                hilo_actual
+                0x001eb0a0                inicializar_hilos
+                0x001eb0b8                id_hilo_ee_de
+                0x001eb118                osCreateThread
+                0x001eb310                osStartThread
+                0x001eb398                osStopThread
+                0x001eb448                osDestroyThread
+                0x001eb528                osSetThreadPri
+                0x001eb5f8                osGetThreadPri
+                0x001eb680                osGetThreadId
+                0x001eb708                osYieldThread
+                0x001eb778                osCreateMesgQueue
+                0x001eb798                osRecvMesg
+                0x001eb9a8                osSendMesg
+                0x001eb9b0                osJamMesg
+                0x001eb9b8                osSetEventMesg
+                0x001eb9f0                enviar_evento_sistema
+                0x001eba88                __osDisableInt
+                0x001ebb30                __osRestoreInt
+ .text          0x001ebb90      0x4f0 build/ps2_sin_trucos_diag/codigo/sistema/retrazo_vertical.o
+                0x001ebbd0                contador_vblank
+                0x001ebbe0                inicializar_retrazo
+                0x001ebca0                osViSetEvent
+                0x001ebcc0                fijar_evento_audio_vi_os_ps2
+                0x001ebcd8                osSetTimer
+                0x001ebdc0                osStopTimer
+                0x001ebe50                avanzar_temporizadores
+ .text          0x001ec080      0x240 build/ps2_sin_trucos_diag/codigo/sistema/ritmo_fisica.o
+                0x001ec080                ps2_ritmo_pasos
+                0x001ec0d0                ps2_ritmo_imagen
+ .text          0x001ec2c0      0xcb0 build/ps2_sin_trucos_diag/codigo/sistema/carga_rom.o
+                0x001ec6c0                inicializar_rom_ps2
+                0x001ec930                esperar_rom_ps2
+                0x001ecb60                progreso_rom_ps2
+                0x001ecb80                leer_archivo_disco_ps2
+                0x001ecf48                rom_ps2_cargada
+ .text          0x001ecf70      0x110 build/ps2_sin_trucos_diag/codigo/sistema/tareas_rsp.o
+                0x001ecf70                osSpTaskLoad
+                0x001ecf80                osSpTaskStartGo
+                0x001ed028                ejecutar_tarea_audio_rsp_ps2
+                0x001ed070                osSpTaskYield
+                0x001ed078                osSpTaskYielded
+ .text          0x001ed080      0x1c8 build/ps2_sin_trucos_diag/codigo/depuracion/muestreo_cpu.o
+                0x001ed138                registrar_bucle_inactivo
+                0x001ed1d0                cantidades_muestreador_ps2
+                0x001ed1f0                leer_muestras_cpu
+ .text          0x001ed248      0xb78 build/ps2_sin_trucos_diag/codigo/sistema/guardado_ps2.o
+                0x001ed248                marcar_partida_modificada
+                0x001ed270                marcar_partida_modificada_sin_aviso
+                0x001ed280                tomar_partida_modificada
+                0x001ed290                osEepromProbe
+                0x001ed2b0                osEepromRead
+                0x001ed310                osEepromWrite
+                0x001ed388                osEepromLongRead
+                0x001ed408                osEepromLongWrite
+                0x001ed4a8                osPfsIsPlug
+                0x001ed4d8                osPfsInit
+                0x001ed560                osPfsInitPak
+                0x001ed5e8                osPfsChecker
+                0x001ed618                osPfsRepairId
+                0x001ed648                osPfsFindFile
+                0x001ed7c0                osPfsAllocateFile
+                0x001eda20                osPfsDeleteFile
+                0x001edab8                osPfsReadWriteFile
+                0x001edbd0                osPfsFileState
+                0x001edce0                osPfsFreeBlocks
+                0x001edd58                osPfsNumFiles
+ .text          0x001eddc0      0x1d0 build/ps2_sin_trucos_diag/codigo/sistema/segmentos.o
+                0x001eddc0                guardar_segmentos_iniciales
+                0x001edec8                reiniciar_segmento_carreras
+                0x001edf18                reiniciar_segmento_final
+                0x001edf68                rmon_printf
+ .text          0x001edf90     0x1008 build/ps2_sin_trucos_diag/codigo/sistema/doble_precision.o
+                0x001edf90                __wrap___adddf3
+                0x001ee278                __wrap___subdf3
+                0x001ee568                __wrap___muldf3
+                0x001ee750                __wrap___extendsfdf2
+                0x001ee7c0                __wrap___truncdfsf2
+                0x001ee8c0                __wrap___floatsidf
+                0x001ee928                __wrap___fixdfsi
+                0x001ee998                __wrap___ltdf2
+                0x001eea98                __wrap___gtdf2
+                0x001eeb98                __wrap___ledf2
+                0x001eec98                __wrap___gedf2
+                0x001eed98                __wrap___eqdf2
+                0x001eee98                __wrap___nedf2
+ .text          0x001eef98      0x880 build/ps2_sin_trucos_diag/codigo/sistema/cronometro_fases.o
+                0x001eef98                empezar_tiempos_ps2
+                0x001ef0d8                marcar_tiempos_ps2
+                0x001ef180                fin_tiempos_ps2
+                0x001ef1f8                ps2_tiempos_esperado_frame
+                0x001ef260                ps2_tiempos_frame_shown
+                0x001ef320                ps2_tiempos_activo_grupo
+                0x001ef330                ps2_tiempos_ultimo_paso
+                0x001ef340                informe_tiempos_ps2
+                0x001ef620                summary_tiempos_ps2
+ .text          0x001ef818     0x6328 build/ps2_sin_trucos_diag/codigo/graficos/memoria_texturas.o
+                0x001f1fd8                tmem_fijar_imagen
+                0x001f1ff8                tmem_timg
+                0x001f2028                tmem_fijar_tile
+                0x001f20d8                tmem_fijar_tamanio_tile
+                0x001f2120                ps2_tmem_estatico_rango
+                0x001f21a8                ps2_tmem_estatico_bloque
+                0x001f22d0                estatico_origen_tmem
+                0x001f2398                escribir_ram_tmem_ps2
+                0x001f24d8                tmem_cargar_bloque
+                0x001f2ab0                tmem_cargar_tile
+                0x001f3290                tmem_cargar_tlut
+                0x001f3770                tmem_inicializar
+                0x001f39b0                tmem_empezar_frame
+                0x001f3ac8                pasada_empezar_tmem
+                0x001f3b38                cargar_serie_tmem
+                0x001f3b58                tmem_pasada_fallido
+                0x001f3ba0                preparar_textura
+ .text          0x001f5b40      0x330 build/ps2_sin_trucos_diag/codigo/graficos/pantallas_gigantes.o
+                0x001f5b40                reiniciar_pantallas_gigantes
+                0x001f5b58                copiar_pantalla_gigante
+                0x001f5c38                empezar_frame_pantallas_gigantes
+                0x001f5d30                buscar_pantalla_gigante
+ .text          0x001f5e70     0x23a8 build/ps2_sin_trucos_diag/codigo/graficos/texturas_hd.o
+                0x001f65f8                texturas_hd_entrar_menus
+                0x001f66e8                texturas_hd_preparar_carrera
+                0x001f6c90                texturas_hd_activas
+                0x001f6ca0                texturas_hd_generacion
+                0x001f6cb0                texturas_hd_hay_tamanio
+                0x001f6d38                texturas_hd_buscar
+                0x001f6ff8                texturas_hd_escala
+                0x001f7050                texturas_hd_descomprimir
+                0x001f80d0                texturas_hd_rice_crc
+ .text          0x001f8218      0x238 build/ps2_sin_trucos_diag/codigo/carrera/ia/caminos_vehiculos.o
+                0x001f82b8                busqueda_camino_vehiculo_ps2
+                0x001f8340                comprobar_camino_vehiculo_ps2
+ .text          0x001f8450      0xd40 build/ps2_sin_trucos_diag/codigo/sistema/descompresion_tkmk00.o
+                0x001f89a0                decodificar_tkmk00
+ .text          0x001f9190      0xf60 build/ps2_sin_trucos_diag/codigo/sistema/descompresion_mio0.o
+                0x001f9340                decodificar_cabecera_mio0
+                0x001f9418                codificar_cabecera_mio0
+                0x001f94b0                decodificar_mio0
+                0x001f9640                codificar_mio0
+                0x001f9d28                decodificar_archivo_mio0
+                0x001f9f20                codificar_archivo_mio0
+ .text          0x001fa0f0      0x3f8 build/ps2_sin_trucos_diag/codigo/depuracion/texto_pantalla.o
+                0x001fa0f0                texto_limpiar
+                0x001fa128                texto_escribir_linea
+                0x001fa278                texto_dibujar
+ .text          0x001fa4e8    0x164d0 build/ps2_sin_trucos_diag/jp/codigo/carrera/ia/ia_vehiculos_y_camara.o
+                0x001faed8                obtener_angulo_entre_camino
+                0x001faf10                chocar_con_vehiculo_es
+                0x001fbd28                ajustar_posicion_por_angulo
+                0x001fbde0                renderizar_banderas_distancia_vehiculo_conjunto
+                0x001fbfe8                detectar_sentido_jugador_incorrecto
+                0x001fc200                fijar_puestos
+                0x001fc620                actualizar_clasificacion_jugador
+                0x001fc800                fijar_circuito_fin_puestos_con_tiempo
+                0x001fca50                es_punto_camino_en_rango
+                0x001fcae8                funcion_80007D04
+                0x001fcd78                funcion_80007FA4
+                0x001fd0a8                funcion_800088D8
+                0x001fd578                regular_cpu_rapidez
+                0x001fd908                fijar_camino_actual
+                0x001fd9c0                actualizar_finalizacion_jugador
+                0x001fda78                yoshi_valley_camino_cpu
+                0x001fdba0                tiempo_cruzado_linea_meta
+                0x001fdbd0                reproducir_cpu_efecto_sonido
+                0x001fdcd0                actualizar_sonido_temporizador_jugador
+                0x001fdf38                funcion_8000B140
+                0x001fe3e8                son_en_curva
+                0x001fe408                es_lejos_desde_camino
+                0x001fe468                calcular_factor_posicion_pista
+                0x001fe530                actualizar_factor_posicion_jugador
+                0x001fe5d0                calcular_posicion_desplazamiento_pista
+                0x001fe6e0                fijar_posicion_desplazamiento_pista
+                0x001fe808                funcion_8000BD94
+                0x001fe908                buscar_mas_cercano_camino_punto_pista_seccion
+                0x001fec70                actualizar_seleccion_camino_jugador
+                0x001fed30                actualizar_indice_camino_con_pista
+                0x001fee40                actualizar_indice_camino
+                0x001fef70                ajustar_indice_camino_wario_stadium
+                0x001fefc8                empezar_linea_camino_ajustar_en
+                0x001ff050                actualizar_camino_indice_pista_seccion
+                0x001ff0f8                actualizar_camino_jugador
+                0x001ff668                actualizar_finalizacion_camino_cpu
+                0x001ff818                actualizar_finalizacion_camino_jugador
+                0x001ffd68                buscar_mas_cercano_vehiculos_camino_punto
+                0x001ffe50                funcion_8000D24C
+                0x001ffec8                funcion_8000D2B4
+                0x001fffe8                funcion_8000D33C
+                0x00200088                cpu_pista_posicion_factor
+                0x002000f0                determinar_ideal_cpu_posicion_desplazamiento
+                0x002003d0                funcion_8000D6D0
+                0x002005d8                funcion_8000D940
+                0x002007e0                actualizar_camino_siguiente_vehiculo
+                0x00200928                aparecer_posiciones_conjunto_kart_bomba
+                0x00200b88                actualizar_karts_bomba
+                0x00201828                agregar_actor_en_lista_actor_vigente
+                0x00201890                agregar_caparazon_rojo_en_lista_actor_vigente
+                0x00201928                agregar_caparazon_verde_en_lista_actor_vigente
+                0x002019c0                agregar_caparazon_azul_en_lista_actor_vigente
+                0x00201a58                eliminar_actor_en_lista_actor_vigente
+                0x00201a90                funcion_8000EEDC
+                0x00201ab8                generar_humo_jugador
+                0x00201c08                funcion_8000F0E0
+                0x00201c20                funcion_8000F124
+                0x00201d58                borrar_punto_camino
+                0x00201d68                inicializar_jugadores
+                0x00202740                calcular_limites_pista
+                0x002028f0                calcular_curvatura_pista
+                0x00202ec8                analizar_secciones_pista
+                0x00202f08                calcular_camino_angulo
+                0x00202ff0                analizar_angulo_camino
+                0x002030c0                analizar_camino_curvo
+                0x00203190                funcion_80010F40
+                0x002031f0                funcion_80010FA0
+                0x00203258                funcion_80011014
+                0x00203880                procesar_datos_camino
+                0x00203910                cargar_camino_pista
+                0x00203a38                generar_2d_camino
+                0x00203aa8                copiar_comportamiento_cpu_circuitos
+                0x00203b00                reiniciar_ninguno_comportamiento_cpu
+                0x00203b38                reiniciar_comportamiento_cpu
+                0x00203b78                fin_comportamiento_cpu
+                0x00203cb0                funcion_80011EC0
+                0x00203f18                empezar_comportamiento_cpu
+                0x00204190                comportamiento_cpu
+                0x002041e8                generar_camino_tren
+                0x002042e8                generar_camino_ferry
+                0x002043b8                aparecer_vehiculo_en_ruta
+                0x00204490                aparecer_vehiculos_circuito
+                0x002047f0                fijar_vehiculo_pos_camino_punto
+                0x00204848                inicializar_trenes_vehiculos
+                0x00204a68                sincronizar_componentes_tren
+                0x00204ac8                actualizar_trenes_vehiculo
+                0x00204e18                manejar_interacciones_trenes
+                0x00204e60                funcion_80013054
+                0x00205070                comprobar_distancia_cruce_ai
+                0x00205250                inicializar_ferry_vehiculos
+                0x002052d0                actualizar_barcos_paleta_vehiculo
+                0x00205708                manejar_interacciones_barcos_paleta
+                0x00205810                inicializar_toads_turnpike_vehiculo
+                0x00205ac0                funcion_80013C74
+                0x00205b48                actualizar_vehiculo_seguir_camino_punto
+                0x00205e28                actualizar_vehiculos
+                0x00205fc0                manejar_interacciones_vehiculo
+                0x00206028                jugador_pista_posicion_factor_vehiculo
+                0x002060f8                actualizar_jugador_pista_posicion_factor_desde_vehiculo
+                0x00206210                inicializar_camiones_caja_vehiculos
+                0x002062f8                actualizar_camiones_caja_vehiculo
+                0x00206340                manejar_interacciones_camiones_caja
+                0x002063c0                actualizar_jugador_pista_posicion_factor_desde_camiones_caja
+                0x002064b8                inicializar_omnibus_escuela_vehiculos
+                0x002065a0                actualizar_omnibus_escuela_vehiculo
+                0x002065e8                manejar_interacciones_omnibus_escuela
+                0x00206668                actualizar_jugador_pista_posicion_factor_desde_omnibus
+                0x00206760                inicializar_camiones_vehiculos
+                0x00206848                actualizar_camiones_cisterna_vehiculo
+                0x00206890                manejar_interacciones_camiones_cisterna
+                0x00206910                actualizar_jugador_pista_posicion_factor_desde_camion_cisterna
+                0x00206a08                inicializar_automoviles_vehiculos
+                0x00206af0                inicializar_punto_camino_circuito
+                0x00206ef0                actualizar_automoviles_vehiculo
+                0x00206f38                manejar_interacciones_automoviles
+                0x00206fb8                actualizar_jugador_pista_posicion_factor_desde_automoviles
+                0x002070b0                funcion_80014D30
+                0x00207138                funcion_80014DE4
+                0x00207360                funcion_80014EE4
+                0x00207650                calcular_vector_arriba_camara
+                0x002077a8                funcion_8001530C
+                0x002077b0                funcion_80015390
+                0x00207918                funcion_80015314
+                0x00207950                funcion_80015544
+                0x00207b38                funcion_80015A9C
+                0x00207c90                funcion_800162CC
+                0x00207dd8                funcion_80016C3C
+                0x00208138                funcion_80017054
+                0x00208688                funcion_80017720
+                0x002087f0                funcion_80017F10
+                0x00208960                funcion_80018718
+                0x00208ad0                funcion_80019118
+                0x00208ca8                funcion_8001968C
+                0x00208cb8                funcion_8001969C
+                0x00208db0                funcion_80019760
+                0x00208ee0                empezar_disparo_cinematica_camara
+                0x002091c0                funcion_80019B50
+                0x002092b8                funcion_80019C50
+                0x002093b0                funcion_80019D2C
+                0x00209478                funcion_80019DE4
+                0x00209488                funcion_80019DF4
+                0x002094c8                funcion_80019E58
+                0x00209558                funcion_80019ED0
+                0x00209650                funcion_80019FB4
+                0x002097a0                funcion_8001A0A4
+                0x002097c0                funcion_8001A0DC
+                0x002098b8                funcion_8001A124
+                0x002099b0                funcion_8001A220
+                0x00209ae0                funcion_8001A310
+                0x00209b18                funcion_8001A348
+                0x00209ba8                funcion_8001577C
+                0x00209fd0                funcion_80015C94
+                0x0020a698                funcion_80016494
+                0x0020af58                funcion_800178F4
+                0x0020b550                funcion_800180F0
+                0x0020bb50                funcion_800188F4
+                0x0020c340                funcion_8001933C
+                0x0020c7c8                funcion_8001A3D8
+                0x0020c828                funcion_8001A450
+                0x0020c920                funcion_8001A518
+                0x0020ca60                funcion_8001A588
+                0x0020d168                funcion_8001AAAC
+                0x0020d1a0                funcion_8001AB00
+                0x0020d1d8                cpu_decisiones_rama_item
+                0x0020d260                funcion_8001ABE0
+                0x0020d268                borrar_estrategias_vencido
+                0x0020d288                cpu_usar_item_estrategia
+                0x0020e648                actualizar_jugador
+                0x002101d8                funcion_8001BE78
+                0x002103c8                funcion_8001C05C
+                0x002104e8                funcion_8001C14C
+                0x002108e0                renderizar_karts_bomba_envoltura
+                0x00210938                funcion_8001C42C
+ .text          0x002109b8    0x23a28 build/ps2_sin_trucos_diag/jp/codigo/menus/elementos_menu.o
+                0x002112a0                exponente_por_elevar_cuadrado
+                0x002113b8                menu_ln
+                0x00211650                exponencial_menu
+                0x00211880                pot_menu
+                0x00211a60                pot2_menu
+                0x00211b28                normalizar_a_intervalo_unidad
+                0x00211be8                intercambiar_valores
+                0x00211c00                funcion_80091D74
+                0x00211d58                funcion_80091EE4
+                0x00211e20                funcion_80092148
+                0x00211e60                funcion_800921B4
+                0x00211e70                efecto_rainbow_texto
+                0x00211f18                fijar_rainbow_color_texto_si_seleccionado
+                0x00211f30                funcion_80092258
+                0x00211f50                funcion_80092290
+                0x00211f70                funcion_800925CC
+                0x00211fd0                funcion_80092C80
+                0x00211fe0                funcion_80092DF8
+                0x00212078                funcion_80092E1C
+                0x00212110                funcion_80092EE4
+                0x00212270                car_a_indice_glifo
+                0x00212410                obtener_ancho_cadena
+                0x00212430                fijar_color_texto
+                0x00212440                funcion_80093C88
+                0x00212448                funcion_80093C90
+                0x00212450                funcion_80093E60
+                0x00212548                funcion_800942D0
+                0x00212870                funcion_80094660
+                0x00212998                renderizar_bandera_a_cuadros
+                0x00212c28                seleccionar_case_destello_dibujo
+                0x00212d78                seleccionar_lento_case_destello_dibujo
+                0x00212ed8                seleccionar_rapido_case_destello_dibujo
+                0x00213070                funcion_800959F8
+                0x00213110                funcion_80095AE0
+                0x00213168                funcion_80095BD0
+                0x00213460                funcion_80095E10
+                0x00213910                funcion_800963F0
+                0x00213f90                funcion_80097274
+                0x002145d0                funcion_80097A14
+                0x00214670                funcion_80097AE4
+                0x00214690                funcion_80097E58
+                0x002146c8                funcion_80098558
+                0x00214918                funcion_800987D0
+                0x00214dc8                dibujar_relleno_caja
+                0x00214ed0                dibujar_caja
+                0x00214fc8                funcion_80096CD8
+                0x00215500                funcion_80098FC8
+                0x002155d8                copiar_segmento_mio0_dma
+                0x00215650                texturas_tkmk00_dma
+                0x002156c8                borrar_texturas_menu
+                0x002156e0                segmentado_a_duplicado_virtual
+                0x00215718                segmentado_a_duplicado_virtual_2
+                0x00215750                cargar_img_menu
+                0x00215a38                funcion_80099394
+                0x00215d68                funcion_8009952C
+                0x00215f80                cargar_menu_img_comp_tipo
+                0x002162f0                cargar_menu_img_mio0_forzado
+                0x002162f8                funcion_80099958
+                0x00216490                funcion_80099A70
+                0x002164a0                funcion_80099A94
+                0x00216500                funcion_80099AEC
+                0x00216810                funcion_80099E54
+                0x00216820                funcion_80099E60
+                0x00216890                funcion_80099EC4
+                0x00216c58                funcion_8009A238
+                0x00216d58                funcion_8009A2F0
+                0x00216dd0                funcion_8009A344
+                0x00216df8                seleccionar_menu_personaje_animar
+                0x00216f40                funcion_8009A478
+                0x00217090                funcion_8009A594
+                0x00217200                funcion_8009A640
+                0x002172f8                funcion_8009A878
+                0x002174a0                funcion_8009A944
+                0x002175c0                funcion_8009A9FC
+                0x002176e0                funcion_8009AB7C
+                0x002177a0                funcion_8009AD78
+                0x00217880                convertir_img_a_escala_grises
+                0x00217bf0                ajustar_color_img
+                0x00217cc8                funcion_8009B8C4
+                0x00217d30                funcion_8009B938
+                0x00217d50                funcion_8009B954
+                0x00217dc0                funcion_8009B998
+                0x00217df0                funcion_8009B9D0
+                0x00217e80                renderizar_texturas_menu
+                0x00218170                funcion_8009BC9C
+                0x00218478                imprimir_letra
+                0x00218780                imprimir_texto0
+                0x00218980                imprimir_modo_texto_1
+                0x00218988                funcion_800930E4
+                0x002189a8                imprimir_modo_texto_2
+                0x00218b38                imprimir_texto1
+                0x00218e98                imprimir_izquierda_texto1
+                0x00218ea0                imprimir_modo_centro_texto1_1
+                0x00218ea8                imprimir_derecha_texto1
+                0x00218eb0                imprimir_modo_centro_texto1_2
+                0x00218fc8                imprimir_texto2
+                0x00219200                funcion_800939C8
+                0x00219208                dibujar_texto
+                0x00219210                funcion_8009C204
+                0x00219428                funcion_8009C434
+                0x002196b0                funcion_8009A6D4
+                0x00219738                funcion_8009A76C
+                0x00219880                funcion_8009C708
+                0x00219ab0                funcion_8009A7EC
+                0x00219b38                funcion_8009C918
+                0x00219b98                dibujar_fundido_en
+                0x00219d30                dibujar_fundido_negro_en
+                0x00219d38                dibujar_fundido_blanco_en
+                0x00219d40                funcion_8009CE1C
+                0x00219d80                funcion_8009CE64
+                0x0021a7c8                funcion_8009D77C
+                0x0021a940                funcion_8009D958
+                0x0021a948                funcion_8009D978
+                0x0021a950                funcion_8009D998
+                0x0021aac0                funcion_8009DAA8
+                0x0021abb0                funcion_8009DB8C
+                0x0021aea0                funcion_8009CA6C
+                0x0021b090                funcion_80093C1C
+                0x0021b0f8                funcion_8009CA2C
+                0x0021b138                funcion_8009DEF8
+                0x0021b188                funcion_8009DF4C
+                0x0021b1e0                funcion_8009DF6C
+                0x0021b238                funcion_8009DF8C
+                0x0021b290                funcion_8009DFE0
+                0x0021b2e8                funcion_8009E000
+                0x0021b340                funcion_8009E020
+                0x0021b408                funcion_8009E088
+                0x0021b4d0                funcion_8009E0F0
+                0x0021b538                funcion_8009E17C
+                0x0021b578                funcion_8009E1C0
+                0x0021b5c0                funcion_8009E1E4
+                0x0021b610                funcion_8009E208
+                0x0021b660                funcion_8009E230
+                0x0021b6b0                funcion_8009E258
+                0x0021b700                funcion_8009E280
+                0x0021b750                funcion_8009E2F0
+                0x0021b978                funcion_8009E2A8
+                0x0021b9b0                funcion_80093A30
+                0x0021b9f8                funcion_8009E5BC
+                0x0021ba20                funcion_8009E5FC
+                0x0021ba50                borrar_menus
+                0x0021ba78                agregar_item_menu
+                0x0021cd08                funcion_80091FA4
+                0x0021cf10                funcion_80092500
+                0x0021cf68                funcion_80092564
+                0x0021cf98                funcion_800925A0
+                0x0021cfb0                funcion_80092604
+                0x0021cfc8                funcion_80092630
+                0x0021cfe0                funcion_8009265C
+                0x0021cff8                funcion_80092688
+                0x0021def8                preparar_menus
+                0x0021df18                funcion_80091B78
+                0x0021e110                funcion_800A08D8
+                0x0021e1c8                funcion_800A095C
+                0x0021e280                funcion_800A09E0
+                0x0021e368                funcion_800A0AD0
+                0x0021e450                funcion_800A0B80
+                0x0021e810                funcion_800A0DFC
+                0x0021e928                funcion_800A0EB8
+                0x0021ea20                funcion_800A0FA4
+                0x0021ec68                funcion_800A10CC
+                0x0021ed68                renderizar_jugador_cursor
+                0x0021ee70                funcion_800A12BC
+                0x0021ef18                funcion_800A1350
+                0x0021f010                funcion_800A143C
+                0x0021f158                funcion_800A1500
+                0x0021f2c0                funcion_800A15EC
+                0x0021f4c0                funcion_800A1780
+                0x0021f680                renderizar_menu_item_datos_circuito_imagen
+                0x0021f838                funcion_800A1F30
+                0x0021f8c0                funcion_800A2D1C
+                0x0021fa80                funcion_800A32B4
+                0x0021fe70                funcion_800A2EB8
+                0x00220318                funcion_800A3A10
+                0x002203c8                funcion_800A3ADC
+                0x002206b0                funcion_800A34A8
+                0x00220ca0                renderizar_tiempo_vuelta
+                0x002211c8                renderizar_veces_vuelta
+                0x002217e0                renderizar_menu_item_datos_circuito_info
+                0x002219f8                renderizar_contrarreloj_texto_meta
+                0x00221c00                renderizar_menu_item_anuncio_fantasma
+                0x00221d90                renderizar_menu_pausa_contrarreloj
+                0x00222648                renderizar_menu_pausa_versus
+                0x00222818                renderizar_pausa_gran_premio
+                0x00222b98                renderizar_batalla_pausa
+                0x00222d68                renderizar_menu_pausa
+                0x00222de8                funcion_800A6034
+                0x00222e10                funcion_800A66A8
+                0x002230b8                menu_item_datos_circuito_seleccionable
+                0x002232c0                funcion_800A1DE0
+                0x00223418                funcion_800A6154
+                0x00223758                funcion_800A1FB0
+                0x002249d8                renderizar_menu_item_fin_circuito_opcion
+                0x00225b10                funcion_800A3E60
+                0x002263c8                funcion_800A54EC
+                0x00226648                funcion_800A69C8
+                0x002268e0                funcion_800A6D94
+                0x00226a28                funcion_800A6E94
+                0x00226e18                funcion_800A6BEC
+                0x00226ee0                funcion_800A6CC0
+                0x00226fb0                funcion_800A638C
+                0x002273d8                funcion_800A70E8
+                0x002273f8                funcion_800A7258
+                0x00227460                funcion_800A72FC
+                0x002275f8                funcion_800A7448
+                0x00227798                funcion_800A75A0
+                0x002277e8                funcion_800A761C
+                0x00227a38                renderizar_creditos_item_menu
+                0x00227ac0                convertir_numero_a_ascii
+                0x00227b28                escribir_guiones
+                0x00227b40                obtener_minutos_registro_tiempo
+                0x00227c28                obtener_segundos_registro_tiempo
+                0x00227d48                obtener_centesimas_registro_tiempo
+                0x00227e30                funcion_800A79F4
+                0x00227ea0                funcion_800A8270
+                0x00228268                funcion_800A8564
+                0x002283d0                funcion_800A86E8
+                0x002284b8                funcion_800A874C
+                0x00228958                funcion_800A890C
+                0x00228a78                funcion_800A8A98
+                0x00228cc8                funcion_800A8CA4
+                0x00228e88                renderizar_introduccion_batalla
+                0x00228f28                funcion_800A8EC0
+                0x00228f48                funcion_800A8F48
+                0x00229128                funcion_800A90D4
+                0x00229290                renderizar_menus
+                0x0022aec0                funcion_800A91D8
+                0x0022af88                funcion_800A9208
+                0x0022aff0                funcion_800A9278
+                0x0022b058                funcion_800A92E8
+                0x0022b0f8                funcion_800A939C
+                0x0022b160                funcion_800A940C
+                0x0022b1e8                funcion_800A94C8
+                0x0022b270                funcion_800A954C
+                0x0022b3a8                funcion_800A9710
+                0x0022b458                funcion_800A97BC
+                0x0022b588                actualizar_item_menu_ok
+                0x0022b700                funcion_800A9D5C
+                0x0022b968                funcion_800A9E58
+                0x0022bde8                funcion_800AA280
+                0x0022bee8                funcion_800A9B9C
+                0x0022bff8                funcion_800A9C40
+                0x0022c160                funcion_800AA2EC
+                0x0022c3f8                funcion_800AA5C8
+                0x0022c520                funcion_800AA69C
+                0x0022ca38                funcion_800AAA9C
+                0x0022cb98                funcion_800AAB90
+                0x0022cc68                funcion_800AAC18
+                0x0022cf00                actualizar_cursor
+                0x0022cf78                funcion_800AAE18
+                0x0022cfd0                obtener_menu_item_jugador_cantidad
+                0x0022d018                obtener_personaje_item_menu
+                0x0022d058                buscar_duplicado_items_menu
+                0x0022d098                buscar_items_menu
+                0x0022d0d8                obtener_estado_menu_personaje
+                0x0022d118                flotar_cursor_sobre_retrato_personaje
+                0x0022d168                funcion_800AAFCC
+                0x0022d1a0                funcion_800AB020
+                0x0022d260                funcion_800AB098
+                0x0022d360                funcion_800AB164
+                0x0022d5c8                funcion_800AB260
+                0x0022d5e8                funcion_800AB290
+                0x0022d680                funcion_800AB314
+                0x0022dac0                funcion_800AB904
+                0x0022db98                funcion_800AB9B0
+                0x0022dea0                funcion_800ABAE8
+                0x0022df00                funcion_800ABB24
+                0x0022dfe0                funcion_800ABBCC
+                0x0022e058                funcion_800ABCF4
+                0x0022e348                funcion_800ABC38
+                0x0022e3f8                funcion_800ABF68
+                0x0022e700                funcion_800ABEAC
+                0x0022e7b0                funcion_800AC128
+                0x0022ea18                funcion_800AC300
+                0x0022ea40                funcion_800AC324
+                0x0022ebd8                funcion_800AC458
+                0x0022f0f8                funcion_800AC978
+                0x0022f1d8                funcion_800ACA14
+                0x0022f498                funcion_800ACC50
+                0x0022f830                funcion_800ACF40
+                0x0022fbd8                funcion_800AD1A4
+                0x0022fd68                funcion_800AD2E8
+                0x00230958                funcion_800ADF48
+                0x00230cc0                funcion_800AE218
+                0x002316d0                funcion_800AEC54
+                0x00231928                funcion_800AEDBC
+                0x00231a40                funcion_800AEE90
+                0x00231a58                funcion_800AEEBC
+                0x00231a70                funcion_800AEEE8
+                0x00231a88                funcion_800AEF14
+                0x00231b00                funcion_800AEF74
+                0x00231b78                funcion_800AF004
+                0x00231d88                funcion_800AF1AC
+                0x00231ee8                funcion_800AF270
+                0x002321f8                funcion_800AF4DC
+                0x002325a8                funcion_800AF740
+                0x00232948                funcion_800AF480
+                0x00232980                manejar_menus_con_parametro_prio
+                0x00233588                manejar_predeterminado_menus
+                0x00233590                funcion_80093F10
+                0x00233760                funcion_800940EC
+                0x00233958                funcion_80093A5C
+                0x00233b68                funcion_80093B70
+                0x00233c78                funcion_80095574
+                0x00234018                manejar_especial_menus
+                0x00234020                funcion_80093C98
+                0x002341b0                funcion_80093E20
+                0x002341b8                funcion_80093E40
+                0x002341c0                funcion_80094A64
+ .text          0x002343e0      0x210 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
+                0x002343e0                sceCdInit
+ .text          0x002345f0      0x340 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
+                0x002345f0                sceCdSearchFile
+ .text          0x00234930       0x90 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
+                0x00234930                _CdSemaInit
+ .text          0x002349c0       0x88 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaExit.o)
+                0x002349c0                _CdSemaExit
+ .text          0x00234a48      0x1f8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdRead.o)
+                0x00234a48                sceCdRead
+ .text          0x00234c40       0xa8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdNCmdDiskReady.o)
+                0x00234c40                sceCdNCmdDiskReady
+ .text          0x00234ce8       0xd0 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSync.o)
+                0x00234ce8                sceCdSync
+ .text          0x00234db8      0x388 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdCheckNCmd.o)
+                0x00234db8                _CdCheckNCmd
+ .text          0x00235140       0x90 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdGetError.o)
+                0x00235140                sceCdGetError
+ .text          0x002351d0       0xb0 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdBreak.o)
+                0x002351d0                sceCdBreak
+ .text          0x00235280      0x198 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdCheckSCmd.o)
+                0x00235280                _CdCheckSCmd
+ .text          0x00235418       0x70 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSyncS.o)
+                0x00235418                _CdSyncS
+ .text          0x00235488       0xd8 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdAlignReadBuffer.o)
+                0x00235488                _CdAlignReadBuffer
+ .text          0x00235560       0x78 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdGenericCallbackFunction.o)
+                0x00235560                _CdGenericCallbackFunction
+ *fill*         0x002355d8       0x28 
  .text          0x00235600      0x300 /usr/local/ps2dev/ps2sdk/ee/lib/libeedebug.a(ee_exceptions.o)
                 0x0023570c                _ee_load_frame
                 0x00235818                __ee_level2_ex_vector
@@ -9082,7 +9082,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 .data           0x00265b00    0x10c04
                 0x00265b00                        _fdata = .
  *(.data)
- .data          0x00265b00      0xa14 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .data          0x00265b00      0xa14 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .data          0x00266514       0x60 build/ps2_sin_trucos_diag/codigo/sistema/bucle_principal.o
                 0x00266514                seleccion_cantidad_jugador_1
                 0x00266518                dato_800DC528
@@ -9977,7 +9977,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 
 .rodata         0x00276780    0x2d1b4
  *(.rodata)
- .rodata        0x00276780      0x448 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .rodata        0x00276780      0x448 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .rodata        0x00276bc8       0x28 build/ps2_sin_trucos_diag/codigo/sistema/bucle_principal.o
  .rodata        0x00276bf0       0x98 build/ps2_sin_trucos_diag/codigo/carrera/preparacion_carrera.o
  .rodata        0x00276c88       0x18 build/ps2_sin_trucos_diag/codigo/carrera/camara.o
@@ -10111,9 +10111,9 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
  .rodata        0x0029cd00      0x2b2 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/../../../../mips64r5900el-ps2-elf/lib/libc.a(libc_a-svfiscanf.o)
  *(.rodata.*)
  .rodata.str1.8
-                0x0029cfb2        0x0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x0029cfb2        0x0 /tmp/ccDv8T7K.ltrans0.ltrans.o
                                 0x191 (size before relaxing)
- .rodata.cst4   0x0029cfb2        0x0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .rodata.cst4   0x0029cfb2        0x0 /tmp/ccDv8T7K.ltrans0.ltrans.o
                                   0x4 (size before relaxing)
  *fill*         0x0029cfb2        0x6 
  .rodata.str1.8
@@ -10638,7 +10638,7 @@ LOAD /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/c
 
 .bss            0x00412f00   0x82b600
  *(.bss)
- .bss           0x00412f00     0xd758 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .bss           0x00412f00     0xd758 /tmp/ccDv8T7K.ltrans0.ltrans.o
                 0x00412f00                __ee_ex_l1_stack
                 0x00414f00                __ee_ex_l2_stack
                 0x00418f00                __ee_ex_l1_frame
@@ -12327,7 +12327,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 
 .mdebug.abiN32  0x00000000        0x0
  .mdebug.abiN32
-                0x00000000        0x0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x00000000        0x0 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .mdebug.abiN32
                 0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
  .mdebug.abiN32
@@ -13294,7 +13294,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
                 0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtend.o
 
 .comment        0x00000000       0x12
- .comment       0x00000000        0x0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .comment       0x00000000        0x0 /tmp/ccDv8T7K.ltrans0.ltrans.o
                                  0x13 (size before relaxing)
  .comment       0x00000000       0x12 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtbegin.o
                                  0x13 (size before relaxing)
@@ -14264,7 +14264,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 .gnu.attributes
                 0x00000000       0x10
  .gnu.attributes
-                0x00000000       0x10 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x00000000       0x10 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .gnu.attributes
                 0x00000010       0x10 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crti.o
  .gnu.attributes
@@ -15434,130 +15434,130 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
  .pdr           0x00000000        0x0 /usr/local/ps2dev-x/ps2dev/ee/bin/../lib/gcc/mips64r5900el-ps2-elf/15.2.0/crtn.o
 
 .debug_info     0x00000000    0x9393c
- .debug_info    0x00000000     0x527d /tmp/ccEFLfHE.ltrans0.ltrans.o
- .debug_info    0x0000527d      0x2a6 /tmp/cchMF3Um.debug.temp.o
+ .debug_info    0x00000000     0x527d /tmp/ccDv8T7K.ltrans0.ltrans.o
+ .debug_info    0x0000527d      0x2a6 /tmp/ccHQAMeC.debug.temp.o
                 0x0000527d                crt0.c.d89847c3
- .debug_info    0x00005523      0x593 /tmp/cc4m1kAb.debug.temp.o
+ .debug_info    0x00005523      0x593 /tmp/ccD3M9Fx.debug.temp.o
                 0x00005523                gsCore.c.a6f327a8
- .debug_info    0x00005ab6      0x58e /tmp/ccpklUmT.debug.temp.o
+ .debug_info    0x00005ab6      0x58e /tmp/ccNmVM7S.debug.temp.o
                 0x00005ab6                gsCore.c.07242eaf
- .debug_info    0x00006044      0x71c /tmp/ccD1JKHq.debug.temp.o
+ .debug_info    0x00006044      0x71c /tmp/ccvJOYmQ.debug.temp.o
                 0x00006044                gsInit.c.360503d8
- .debug_info    0x00006760      0x71e /tmp/ccCKjZfL.debug.temp.o
+ .debug_info    0x00006760      0x71e /tmp/cchO4QKj.debug.temp.o
                 0x00006760                gsInit.c.c437d0ea
- .debug_info    0x00006e7e      0x114 /tmp/ccYDANMd.debug.temp.o
+ .debug_info    0x00006e7e      0x114 /tmp/cchOLIVz.debug.temp.o
                 0x00006e7e                gsTexture.c.32d75f60
- .debug_info    0x00006f92      0x5a1 /tmp/ccOwYBnn.debug.temp.o
+ .debug_info    0x00006f92      0x5a1 /tmp/cciJOrF0.debug.temp.o
                 0x00006f92                gsCore.c.1a549e5c
- .debug_info    0x00007533      0x587 /tmp/ccasfemU.debug.temp.o
+ .debug_info    0x00007533      0x587 /tmp/cc60ds5q.debug.temp.o
                 0x00007533                gsCore.c.9dcb02f1
- .debug_info    0x00007aba      0x5b9 /tmp/ccsfi33I.debug.temp.o
+ .debug_info    0x00007aba      0x5b9 /tmp/ccXCmvlx.debug.temp.o
                 0x00007aba                gsCore.c.44c00033
- .debug_info    0x00008073       0xa1 /tmp/ccmgiG8D.debug.temp.o
+ .debug_info    0x00008073       0xa1 /tmp/ccRBN6fU.debug.temp.o
                 0x00008073                gsCore.c.ee6477ed
- .debug_info    0x00008114      0x8d0 /tmp/cc9INBhA.debug.temp.o
+ .debug_info    0x00008114      0x8d0 /tmp/cc4xa0Zr.debug.temp.o
                 0x00008114                gsCore.c.018d4d9c
- .debug_info    0x000089e4      0x616 /tmp/ccWIsfH5.debug.temp.o
+ .debug_info    0x000089e4      0x616 /tmp/ccqTn2Lq.debug.temp.o
                 0x000089e4                gsCore.c.e369db01
- .debug_info    0x00008ffa      0x5c9 /tmp/ccTLjZcS.debug.temp.o
+ .debug_info    0x00008ffa      0x5c9 /tmp/ccXeD6Sr.debug.temp.o
                 0x00008ffa                gsCore.c.e219253c
- .debug_info    0x000095c3      0x173 /tmp/ccN0UrDx.debug.temp.o
+ .debug_info    0x000095c3      0x173 /tmp/ccREy0af.debug.temp.o
                 0x000095c3                gsCore.c.749a5df7
- .debug_info    0x00009736      0x10f /tmp/ccM2rMFX.debug.temp.o
+ .debug_info    0x00009736      0x10f /tmp/ccvOY0uy.debug.temp.o
                 0x00009736                gsCore.c.cf1a7fc1
- .debug_info    0x00009845      0x5a4 /tmp/cc5JgdpS.debug.temp.o
+ .debug_info    0x00009845      0x5a4 /tmp/cc2upswV.debug.temp.o
                 0x00009845                gsCore.c.925628a3
- .debug_info    0x00009de9      0x57a /tmp/ccSkbnSx.debug.temp.o
+ .debug_info    0x00009de9      0x57a /tmp/ccGf7fig.debug.temp.o
                 0x00009de9                gsCore.c.4b49b75f
- .debug_info    0x0000a363       0xa4 /tmp/ccQ8Cgv3.debug.temp.o
+ .debug_info    0x0000a363       0xa4 /tmp/cc7O5hy8.debug.temp.o
                 0x0000a363                gsInit.c.d31d50fb
- .debug_info    0x0000a407      0x21b /tmp/ccurrmuT.debug.temp.o
+ .debug_info    0x0000a407      0x21b /tmp/ccKrSKM0.debug.temp.o
                 0x0000a407                gsInit.c.255bede9
- .debug_info    0x0000a622      0x676 /tmp/ccl4ZK51.debug.temp.o
+ .debug_info    0x0000a622      0x676 /tmp/cczsm65u.debug.temp.o
                 0x0000a622                gsPrimitive.c.bdc2abf6
- .debug_info    0x0000ac98      0x728 /tmp/ccvGG2Gu.debug.temp.o
+ .debug_info    0x0000ac98      0x728 /tmp/cc4Nea9G.debug.temp.o
                 0x0000ac98                gsTexManager.c.7016004d
- .debug_info    0x0000b3c0       0xa1 /tmp/cccQVoKf.debug.temp.o
+ .debug_info    0x0000b3c0       0xa1 /tmp/ccfMKuQ2.debug.temp.o
                 0x0000b3c0                gsCore.c.23d7090b
- .debug_info    0x0000b461      0x621 /tmp/ccSh49NG.debug.temp.o
+ .debug_info    0x0000b461      0x621 /tmp/ccgG7f4Q.debug.temp.o
                 0x0000b461                gsCore.c.aac51f57
- .debug_info    0x0000ba82      0x201 /tmp/ccRPk1qw.debug.temp.o
+ .debug_info    0x0000ba82      0x201 /tmp/ccyJnck4.debug.temp.o
                 0x0000ba82                gsTexManager.c.6c61ed61
- .debug_info    0x0000bc83      0x2aa /tmp/ccTlyky7.debug.temp.o
+ .debug_info    0x0000bc83      0x2aa /tmp/ccz1BVjn.debug.temp.o
                 0x0000bc83                dmaCore.c.5d8a1caf
- .debug_info    0x0000bf2d      0x260 /tmp/cc7ZyuHy.debug.temp.o
+ .debug_info    0x0000bf2d      0x260 /tmp/cco1Abl1.debug.temp.o
                 0x0000bf2d                dmaCore.c.1e247ae5
- .debug_info    0x0000c18d      0x248 /tmp/ccTnOklE.debug.temp.o
+ .debug_info    0x0000c18d      0x248 /tmp/ccaZDpG8.debug.temp.o
                 0x0000c18d                dmaCore.c.50c8ee40
- .debug_info    0x0000c3d5      0x263 /tmp/cch4wgi0.debug.temp.o
+ .debug_info    0x0000c3d5      0x263 /tmp/ccVSJ9Kk.debug.temp.o
                 0x0000c3d5                dmaCore.c.3ab62469
- .debug_info    0x0000c638      0x2fc /tmp/cc7GbbU7.debug.temp.o
+ .debug_info    0x0000c638      0x2fc /tmp/ccmBC4le.debug.temp.o
                 0x0000c638                dmaInit.c.24cd8742
- .debug_info    0x0000c934      0x193 /tmp/ccJtRkTD.debug.temp.o
+ .debug_info    0x0000c934      0x193 /tmp/cc8pSXy5.debug.temp.o
                 0x0000c934                dmaInit.c.0593f9e5
- .debug_info    0x0000cac7      0xee3 /tmp/cclycJO6.debug.temp.o
+ .debug_info    0x0000cac7      0xee3 /tmp/ccjsAipl.debug.temp.o
                 0x0000cac7                audsrv_rpc.c.a26cf777
- .debug_info    0x0000d9aa     0x1584 /tmp/cca8yeZR.debug.temp.o
+ .debug_info    0x0000d9aa     0x1584 /tmp/ccL1fFFX.debug.temp.o
                 0x0000d9aa                libpad.c.d74e847c
- .debug_info    0x0000ef2e      0x465 /tmp/cczADYEp.debug.temp.o
+ .debug_info    0x0000ef2e      0x465 /tmp/ccC1L6yX.debug.temp.o
                 0x0000ef2e                libmtap.c.8d345a82
- .debug_info    0x0000f393     0x13aa /tmp/ccy4pkoB.debug.temp.o
+ .debug_info    0x0000f393     0x13aa /tmp/cc9JTMSZ.debug.temp.o
                 0x0000f393                libmc.c.f6545028
- .debug_info    0x0001073d      0x64c /tmp/ccKPMxuu.debug.temp.o
+ .debug_info    0x0001073d      0x64c /tmp/cc0gj66g.debug.temp.o
                 0x0001073d                scr_printf.c.4bb58b82
- .debug_info    0x00010d89       0x8d /tmp/ccan3NgF.debug.temp.o
+ .debug_info    0x00010d89       0x8d /tmp/ccurjvKz.debug.temp.o
                 0x00010d89                font.c.9d308fbc
- .debug_info    0x00010e16      0xace /tmp/ccffIxIL.debug.temp.o
+ .debug_info    0x00010e16      0xace /tmp/cckdP0Ng.debug.temp.o
                 0x00010e16                ee_debug.c.a04e3623
- .debug_info    0x000118e4      0x68b /tmp/ccSZTs24.debug.temp.o
+ .debug_info    0x000118e4      0x68b /tmp/ccRqD73d.debug.temp.o
                 0x000118e4                patch_enable_lmb.c.00355826
- .debug_info    0x00011f6f      0x342 /tmp/cc58LvJT.debug.temp.o
+ .debug_info    0x00011f6f      0x342 /tmp/cc5A7sZt.debug.temp.o
                 0x00011f6f                patch_disable_prefix_check.c.8846d73b
- .debug_info    0x000122b1      0x535 /tmp/cc1F7d2E.debug.temp.o
+ .debug_info    0x000122b1      0x535 /tmp/ccrSNzMI.debug.temp.o
                 0x000122b1                common.c.16b900e5
- .debug_info    0x000127e6      0x517 /tmp/cc1SX6Up.debug.temp.o
+ .debug_info    0x000127e6      0x517 /tmp/ccXVeSxq.debug.temp.o
                 0x000127e6                smod.c.f842ac4f
- .debug_info    0x00012cfd      0x5f8 /tmp/cc2j6L6H.debug.temp.o
+ .debug_info    0x00012cfd      0x5f8 /tmp/cc3NzW6a.debug.temp.o
                 0x00012cfd                slib.c.0e0e0822
- .debug_info    0x000132f5      0x1d4 /tmp/ccDqhXBd.debug.temp.o
+ .debug_info    0x000132f5      0x1d4 /tmp/ccnkc9ye.debug.temp.o
                 0x000132f5                alarm.c.822e9554
- .debug_info    0x000134c9      0x2d6 /tmp/ccJRXM85.debug.temp.o
+ .debug_info    0x000134c9      0x2d6 /tmp/ccehJLqe.debug.temp.o
                 0x000134c9                pthread_init.c.f999370c
- .debug_info    0x0001379f      0x47a /tmp/ccN0qePV.debug.temp.o
+ .debug_info    0x0001379f      0x47a /tmp/ccBYCdCP.debug.temp.o
                 0x0001379f                pthread_terminate.c.d08c373b
- .debug_info    0x00013c19      0x265 /tmp/ccR4Rr5X.debug.temp.o
+ .debug_info    0x00013c19      0x265 /tmp/cca54VHU.debug.temp.o
                 0x00013c19                pthread_key_create.c.c2126015
- .debug_info    0x00013e7e      0x4e6 /tmp/ccKfBnlJ.debug.temp.o
+ .debug_info    0x00013e7e      0x4e6 /tmp/cc51h7DT.debug.temp.o
                 0x00013e7e                pthread_key_delete.c.58be4b37
- .debug_info    0x00014364      0x24d /tmp/ccbGWUyy.debug.temp.o
+ .debug_info    0x00014364      0x24d /tmp/ccXapdad.debug.temp.o
                 0x00014364                pthread_mutex_unlock.c.b4d4daed
- .debug_info    0x000145b1      0x27a /tmp/cc3RgZYe.debug.temp.o
+ .debug_info    0x000145b1      0x27a /tmp/ccqXOP6y.debug.temp.o
                 0x000145b1                pthread_mutex_destroy.c.55b5f7a2
- .debug_info    0x0001482b      0x28d /tmp/cch67rEn.debug.temp.o
+ .debug_info    0x0001482b      0x28d /tmp/ccT7vEkv.debug.temp.o
                 0x0001482b                pthread_mutex_lock.c.09e060a5
- .debug_info    0x00014ab8      0x1f8 /tmp/ccXg3qPh.debug.temp.o
+ .debug_info    0x00014ab8      0x1f8 /tmp/ccezmjjg.debug.temp.o
                 0x00014ab8                pthread_mutex_trylock.c.64f4235a
- .debug_info    0x00014cb0      0x3c5 /tmp/ccZSbz8n.debug.temp.o
+ .debug_info    0x00014cb0      0x3c5 /tmp/ccjKdLz3.debug.temp.o
                 0x00014cb0                pthread_self.c.dac03bc1
- .debug_info    0x00015075      0x30c /tmp/cc1hAyoD.debug.temp.o
+ .debug_info    0x00015075      0x30c /tmp/ccZzP7e5.debug.temp.o
                 0x00015075                pthread_equal.c.b254fc9a
- .debug_info    0x00015381      0x3f8 /tmp/ccVGIZ3q.debug.temp.o
+ .debug_info    0x00015381      0x3f8 /tmp/ccVzm5Xs.debug.temp.o
                 0x00015381                pte_tkAssocDestroy.c.b30e4720
- .debug_info    0x00015779      0x2ae /tmp/ccJZxylK.debug.temp.o
+ .debug_info    0x00015779      0x2ae /tmp/ccAJvkSh.debug.temp.o
                 0x00015779                pte_mutex_check_need_init.c.0a5fbbda
- .debug_info    0x00015a27      0x35d /tmp/ccfbPcDk.debug.temp.o
+ .debug_info    0x00015a27      0x35d /tmp/ccS2yvK2.debug.temp.o
                 0x00015a27                pte_new.c.1f86a43a
- .debug_info    0x00015d84      0x5a3 /tmp/cc2XDhSX.debug.temp.o
+ .debug_info    0x00015d84      0x5a3 /tmp/ccIUjSRQ.debug.temp.o
                 0x00015d84                global.c.b8411245
- .debug_info    0x00016327      0x3ea /tmp/cc8NkNQc.debug.temp.o
+ .debug_info    0x00016327      0x3ea /tmp/cc4za0x0.debug.temp.o
                 0x00016327                pte_reuse.c.b28c945b
- .debug_info    0x00016711      0x1b9 /tmp/cc5zXyHB.debug.temp.o
+ .debug_info    0x00016711      0x1b9 /tmp/ccJ2GuJc.debug.temp.o
                 0x00016711                pthread_getspecific.c.676dc0a2
- .debug_info    0x000168ca      0x51c /tmp/ccriZzNC.debug.temp.o
+ .debug_info    0x000168ca      0x51c /tmp/cct7oJf3.debug.temp.o
                 0x000168ca                pthread_setspecific.c.67fab86f
- .debug_info    0x00016de6      0x402 /tmp/ccH071v6.debug.temp.o
+ .debug_info    0x00016de6      0x402 /tmp/ccx5DDOC.debug.temp.o
                 0x00016de6                pte_tkAssocCreate.c.4e513372
- .debug_info    0x000171e8      0x266 /tmp/ccAUqF8I.debug.temp.o
+ .debug_info    0x000171e8      0x266 /tmp/ccQmZK0x.debug.temp.o
                 0x000171e8                pthread_mutex_init.c.7d75458f
  .debug_info    0x0001744e      0x699 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_info    0x00017ae7      0x8fa /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
@@ -15993,69 +15993,69 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
  .debug_info    0x00093630      0x30c /usr/local/ps2dev/ps2sdk/ee/lib/libkernel.a(iFreeTimerCounter.o)
 
 .debug_abbrev   0x00000000    0x270dc
- .debug_abbrev  0x00000000      0x318 /tmp/ccEFLfHE.ltrans0.ltrans.o
- .debug_abbrev  0x00000318      0x1ac /tmp/cchMF3Um.debug.temp.o
- .debug_abbrev  0x000004c4      0x149 /tmp/cc4m1kAb.debug.temp.o
- .debug_abbrev  0x0000060d      0x13d /tmp/ccpklUmT.debug.temp.o
- .debug_abbrev  0x0000074a      0x1dd /tmp/ccD1JKHq.debug.temp.o
- .debug_abbrev  0x00000927      0x1d1 /tmp/ccCKjZfL.debug.temp.o
- .debug_abbrev  0x00000af8       0xb1 /tmp/ccYDANMd.debug.temp.o
- .debug_abbrev  0x00000ba9      0x14d /tmp/ccOwYBnn.debug.temp.o
- .debug_abbrev  0x00000cf6      0x14d /tmp/ccasfemU.debug.temp.o
- .debug_abbrev  0x00000e43      0x160 /tmp/ccsfi33I.debug.temp.o
- .debug_abbrev  0x00000fa3       0x4c /tmp/ccmgiG8D.debug.temp.o
- .debug_abbrev  0x00000fef      0x227 /tmp/cc9INBhA.debug.temp.o
- .debug_abbrev  0x00001216      0x186 /tmp/ccWIsfH5.debug.temp.o
- .debug_abbrev  0x0000139c      0x177 /tmp/ccTLjZcS.debug.temp.o
- .debug_abbrev  0x00001513       0xca /tmp/ccN0UrDx.debug.temp.o
- .debug_abbrev  0x000015dd       0xbf /tmp/ccM2rMFX.debug.temp.o
- .debug_abbrev  0x0000169c      0x141 /tmp/cc5JgdpS.debug.temp.o
- .debug_abbrev  0x000017dd      0x123 /tmp/ccSkbnSx.debug.temp.o
- .debug_abbrev  0x00001900       0x4c /tmp/ccQ8Cgv3.debug.temp.o
- .debug_abbrev  0x0000194c       0xfe /tmp/ccurrmuT.debug.temp.o
- .debug_abbrev  0x00001a4a      0x1be /tmp/ccl4ZK51.debug.temp.o
- .debug_abbrev  0x00001c08      0x1d0 /tmp/ccvGG2Gu.debug.temp.o
- .debug_abbrev  0x00001dd8       0x4c /tmp/cccQVoKf.debug.temp.o
- .debug_abbrev  0x00001e24      0x184 /tmp/ccSh49NG.debug.temp.o
- .debug_abbrev  0x00001fa8       0xee /tmp/ccRPk1qw.debug.temp.o
- .debug_abbrev  0x00002096       0xa2 /tmp/ccTlyky7.debug.temp.o
- .debug_abbrev  0x00002138       0xd1 /tmp/cc7ZyuHy.debug.temp.o
- .debug_abbrev  0x00002209       0xb6 /tmp/ccTnOklE.debug.temp.o
- .debug_abbrev  0x000022bf       0xc7 /tmp/cch4wgi0.debug.temp.o
- .debug_abbrev  0x00002386       0xc4 /tmp/cc7GbbU7.debug.temp.o
- .debug_abbrev  0x0000244a       0xde /tmp/ccJtRkTD.debug.temp.o
- .debug_abbrev  0x00002528      0x291 /tmp/cclycJO6.debug.temp.o
- .debug_abbrev  0x000027b9      0x257 /tmp/cca8yeZR.debug.temp.o
- .debug_abbrev  0x00002a10      0x141 /tmp/cczADYEp.debug.temp.o
- .debug_abbrev  0x00002b51      0x2e4 /tmp/ccy4pkoB.debug.temp.o
- .debug_abbrev  0x00002e35      0x202 /tmp/ccKPMxuu.debug.temp.o
- .debug_abbrev  0x00003037       0x58 /tmp/ccan3NgF.debug.temp.o
- .debug_abbrev  0x0000308f      0x245 /tmp/ccffIxIL.debug.temp.o
- .debug_abbrev  0x000032d4      0x1a7 /tmp/ccSZTs24.debug.temp.o
- .debug_abbrev  0x0000347b      0x168 /tmp/cc58LvJT.debug.temp.o
- .debug_abbrev  0x000035e3      0x19f /tmp/cc1F7d2E.debug.temp.o
- .debug_abbrev  0x00003782      0x18b /tmp/cc1SX6Up.debug.temp.o
- .debug_abbrev  0x0000390d      0x18e /tmp/cc2j6L6H.debug.temp.o
- .debug_abbrev  0x00003a9b      0x104 /tmp/ccDqhXBd.debug.temp.o
- .debug_abbrev  0x00003b9f      0x13e /tmp/ccJRXM85.debug.temp.o
- .debug_abbrev  0x00003cdd      0x1e0 /tmp/ccN0qePV.debug.temp.o
- .debug_abbrev  0x00003ebd      0x139 /tmp/ccR4Rr5X.debug.temp.o
- .debug_abbrev  0x00003ff6      0x1eb /tmp/ccKfBnlJ.debug.temp.o
- .debug_abbrev  0x000041e1      0x114 /tmp/ccbGWUyy.debug.temp.o
- .debug_abbrev  0x000042f5      0x13e /tmp/cc3RgZYe.debug.temp.o
- .debug_abbrev  0x00004433      0x112 /tmp/cch67rEn.debug.temp.o
- .debug_abbrev  0x00004545       0xf8 /tmp/ccXg3qPh.debug.temp.o
- .debug_abbrev  0x0000463d      0x1b6 /tmp/ccZSbz8n.debug.temp.o
- .debug_abbrev  0x000047f3      0x14b /tmp/cc1hAyoD.debug.temp.o
- .debug_abbrev  0x0000493e      0x1a8 /tmp/ccVGIZ3q.debug.temp.o
- .debug_abbrev  0x00004ae6      0x129 /tmp/ccJZxylK.debug.temp.o
- .debug_abbrev  0x00004c0f      0x17e /tmp/ccfbPcDk.debug.temp.o
- .debug_abbrev  0x00004d8d      0x15d /tmp/cc2XDhSX.debug.temp.o
- .debug_abbrev  0x00004eea      0x19a /tmp/cc8NkNQc.debug.temp.o
- .debug_abbrev  0x00005084       0xd9 /tmp/cc5zXyHB.debug.temp.o
- .debug_abbrev  0x0000515d      0x215 /tmp/ccriZzNC.debug.temp.o
- .debug_abbrev  0x00005372      0x1a7 /tmp/ccH071v6.debug.temp.o
- .debug_abbrev  0x00005519      0x11f /tmp/ccAUqF8I.debug.temp.o
+ .debug_abbrev  0x00000000      0x318 /tmp/ccDv8T7K.ltrans0.ltrans.o
+ .debug_abbrev  0x00000318      0x1ac /tmp/ccHQAMeC.debug.temp.o
+ .debug_abbrev  0x000004c4      0x149 /tmp/ccD3M9Fx.debug.temp.o
+ .debug_abbrev  0x0000060d      0x13d /tmp/ccNmVM7S.debug.temp.o
+ .debug_abbrev  0x0000074a      0x1dd /tmp/ccvJOYmQ.debug.temp.o
+ .debug_abbrev  0x00000927      0x1d1 /tmp/cchO4QKj.debug.temp.o
+ .debug_abbrev  0x00000af8       0xb1 /tmp/cchOLIVz.debug.temp.o
+ .debug_abbrev  0x00000ba9      0x14d /tmp/cciJOrF0.debug.temp.o
+ .debug_abbrev  0x00000cf6      0x14d /tmp/cc60ds5q.debug.temp.o
+ .debug_abbrev  0x00000e43      0x160 /tmp/ccXCmvlx.debug.temp.o
+ .debug_abbrev  0x00000fa3       0x4c /tmp/ccRBN6fU.debug.temp.o
+ .debug_abbrev  0x00000fef      0x227 /tmp/cc4xa0Zr.debug.temp.o
+ .debug_abbrev  0x00001216      0x186 /tmp/ccqTn2Lq.debug.temp.o
+ .debug_abbrev  0x0000139c      0x177 /tmp/ccXeD6Sr.debug.temp.o
+ .debug_abbrev  0x00001513       0xca /tmp/ccREy0af.debug.temp.o
+ .debug_abbrev  0x000015dd       0xbf /tmp/ccvOY0uy.debug.temp.o
+ .debug_abbrev  0x0000169c      0x141 /tmp/cc2upswV.debug.temp.o
+ .debug_abbrev  0x000017dd      0x123 /tmp/ccGf7fig.debug.temp.o
+ .debug_abbrev  0x00001900       0x4c /tmp/cc7O5hy8.debug.temp.o
+ .debug_abbrev  0x0000194c       0xfe /tmp/ccKrSKM0.debug.temp.o
+ .debug_abbrev  0x00001a4a      0x1be /tmp/cczsm65u.debug.temp.o
+ .debug_abbrev  0x00001c08      0x1d0 /tmp/cc4Nea9G.debug.temp.o
+ .debug_abbrev  0x00001dd8       0x4c /tmp/ccfMKuQ2.debug.temp.o
+ .debug_abbrev  0x00001e24      0x184 /tmp/ccgG7f4Q.debug.temp.o
+ .debug_abbrev  0x00001fa8       0xee /tmp/ccyJnck4.debug.temp.o
+ .debug_abbrev  0x00002096       0xa2 /tmp/ccz1BVjn.debug.temp.o
+ .debug_abbrev  0x00002138       0xd1 /tmp/cco1Abl1.debug.temp.o
+ .debug_abbrev  0x00002209       0xb6 /tmp/ccaZDpG8.debug.temp.o
+ .debug_abbrev  0x000022bf       0xc7 /tmp/ccVSJ9Kk.debug.temp.o
+ .debug_abbrev  0x00002386       0xc4 /tmp/ccmBC4le.debug.temp.o
+ .debug_abbrev  0x0000244a       0xde /tmp/cc8pSXy5.debug.temp.o
+ .debug_abbrev  0x00002528      0x291 /tmp/ccjsAipl.debug.temp.o
+ .debug_abbrev  0x000027b9      0x257 /tmp/ccL1fFFX.debug.temp.o
+ .debug_abbrev  0x00002a10      0x141 /tmp/ccC1L6yX.debug.temp.o
+ .debug_abbrev  0x00002b51      0x2e4 /tmp/cc9JTMSZ.debug.temp.o
+ .debug_abbrev  0x00002e35      0x202 /tmp/cc0gj66g.debug.temp.o
+ .debug_abbrev  0x00003037       0x58 /tmp/ccurjvKz.debug.temp.o
+ .debug_abbrev  0x0000308f      0x245 /tmp/cckdP0Ng.debug.temp.o
+ .debug_abbrev  0x000032d4      0x1a7 /tmp/ccRqD73d.debug.temp.o
+ .debug_abbrev  0x0000347b      0x168 /tmp/cc5A7sZt.debug.temp.o
+ .debug_abbrev  0x000035e3      0x19f /tmp/ccrSNzMI.debug.temp.o
+ .debug_abbrev  0x00003782      0x18b /tmp/ccXVeSxq.debug.temp.o
+ .debug_abbrev  0x0000390d      0x18e /tmp/cc3NzW6a.debug.temp.o
+ .debug_abbrev  0x00003a9b      0x104 /tmp/ccnkc9ye.debug.temp.o
+ .debug_abbrev  0x00003b9f      0x13e /tmp/ccehJLqe.debug.temp.o
+ .debug_abbrev  0x00003cdd      0x1e0 /tmp/ccBYCdCP.debug.temp.o
+ .debug_abbrev  0x00003ebd      0x139 /tmp/cca54VHU.debug.temp.o
+ .debug_abbrev  0x00003ff6      0x1eb /tmp/cc51h7DT.debug.temp.o
+ .debug_abbrev  0x000041e1      0x114 /tmp/ccXapdad.debug.temp.o
+ .debug_abbrev  0x000042f5      0x13e /tmp/ccqXOP6y.debug.temp.o
+ .debug_abbrev  0x00004433      0x112 /tmp/ccT7vEkv.debug.temp.o
+ .debug_abbrev  0x00004545       0xf8 /tmp/ccezmjjg.debug.temp.o
+ .debug_abbrev  0x0000463d      0x1b6 /tmp/ccjKdLz3.debug.temp.o
+ .debug_abbrev  0x000047f3      0x14b /tmp/ccZzP7e5.debug.temp.o
+ .debug_abbrev  0x0000493e      0x1a8 /tmp/ccVzm5Xs.debug.temp.o
+ .debug_abbrev  0x00004ae6      0x129 /tmp/ccAJvkSh.debug.temp.o
+ .debug_abbrev  0x00004c0f      0x17e /tmp/ccS2yvK2.debug.temp.o
+ .debug_abbrev  0x00004d8d      0x15d /tmp/ccIUjSRQ.debug.temp.o
+ .debug_abbrev  0x00004eea      0x19a /tmp/cc4za0x0.debug.temp.o
+ .debug_abbrev  0x00005084       0xd9 /tmp/ccJ2GuJc.debug.temp.o
+ .debug_abbrev  0x0000515d      0x215 /tmp/cct7oJf3.debug.temp.o
+ .debug_abbrev  0x00005372      0x1a7 /tmp/ccx5DDOC.debug.temp.o
+ .debug_abbrev  0x00005519      0x11f /tmp/ccQmZK0x.debug.temp.o
  .debug_abbrev  0x00005638      0x1de /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_abbrev  0x00005816      0x1f9 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_abbrev  0x00005a0f       0xfa /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -16492,7 +16492,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 .debug_loclists
                 0x00000000     0x854a
  .debug_loclists
-                0x00000000     0x4420 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x00000000     0x4420 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .debug_loclists
                 0x00004420     0x26d0 /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(inflate.c.o)
  .debug_loclists
@@ -16508,7 +16508,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 
 .debug_aranges  0x00000000     0x34d8
  .debug_aranges
-                0x00000000       0x20 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x00000000       0x20 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .debug_aranges
                 0x00000020       0x20 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_aranges
@@ -17377,7 +17377,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 .debug_rnglists
                 0x00000000      0xd1f
  .debug_rnglists
-                0x00000000      0xbe0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+                0x00000000      0xbe0 /tmp/ccDv8T7K.ltrans0.ltrans.o
  .debug_rnglists
                 0x00000be0       0x8b /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(inflate.c.o)
  .debug_rnglists
@@ -17386,69 +17386,69 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
                 0x00000c96       0x89 /usr/local/ps2dev/ps2sdk/ports/lib/libz.a(crc32.c.o)
 
 .debug_line     0x00000000    0x48258
- .debug_line    0x00000000     0x56db /tmp/ccEFLfHE.ltrans0.ltrans.o
- .debug_line    0x000056db      0x15e /tmp/cchMF3Um.debug.temp.o
- .debug_line    0x00005839       0x51 /tmp/cc4m1kAb.debug.temp.o
- .debug_line    0x0000588a       0x51 /tmp/ccpklUmT.debug.temp.o
- .debug_line    0x000058db       0x68 /tmp/ccD1JKHq.debug.temp.o
- .debug_line    0x00005943       0x7f /tmp/ccCKjZfL.debug.temp.o
- .debug_line    0x000059c2       0x4c /tmp/ccYDANMd.debug.temp.o
- .debug_line    0x00005a0e       0x51 /tmp/ccOwYBnn.debug.temp.o
- .debug_line    0x00005a5f       0x51 /tmp/ccasfemU.debug.temp.o
- .debug_line    0x00005ab0       0x55 /tmp/ccsfi33I.debug.temp.o
- .debug_line    0x00005b05       0x43 /tmp/ccmgiG8D.debug.temp.o
- .debug_line    0x00005b48       0x6d /tmp/cc9INBhA.debug.temp.o
- .debug_line    0x00005bb5       0x51 /tmp/ccWIsfH5.debug.temp.o
- .debug_line    0x00005c06       0x5a /tmp/ccTLjZcS.debug.temp.o
- .debug_line    0x00005c60       0x4c /tmp/ccN0UrDx.debug.temp.o
- .debug_line    0x00005cac       0x5e /tmp/ccM2rMFX.debug.temp.o
- .debug_line    0x00005d0a       0x51 /tmp/cc5JgdpS.debug.temp.o
- .debug_line    0x00005d5b       0x4c /tmp/ccSkbnSx.debug.temp.o
- .debug_line    0x00005da7       0x43 /tmp/ccQ8Cgv3.debug.temp.o
- .debug_line    0x00005dea       0x6c /tmp/ccurrmuT.debug.temp.o
- .debug_line    0x00005e56       0x5a /tmp/ccl4ZK51.debug.temp.o
- .debug_line    0x00005eb0       0x55 /tmp/ccvGG2Gu.debug.temp.o
- .debug_line    0x00005f05       0x43 /tmp/cccQVoKf.debug.temp.o
- .debug_line    0x00005f48       0x51 /tmp/ccSh49NG.debug.temp.o
- .debug_line    0x00005f99       0x51 /tmp/ccRPk1qw.debug.temp.o
- .debug_line    0x00005fea       0x4c /tmp/ccTlyky7.debug.temp.o
- .debug_line    0x00006036       0x55 /tmp/cc7ZyuHy.debug.temp.o
- .debug_line    0x0000608b       0x4c /tmp/ccTnOklE.debug.temp.o
- .debug_line    0x000060d7       0x4c /tmp/cch4wgi0.debug.temp.o
- .debug_line    0x00006123       0x4c /tmp/cc7GbbU7.debug.temp.o
- .debug_line    0x0000616f       0x55 /tmp/ccJtRkTD.debug.temp.o
- .debug_line    0x000061c4      0x133 /tmp/cclycJO6.debug.temp.o
- .debug_line    0x000062f7      0x116 /tmp/cca8yeZR.debug.temp.o
- .debug_line    0x0000640d       0xbc /tmp/cczADYEp.debug.temp.o
- .debug_line    0x000064c9      0x18f /tmp/ccy4pkoB.debug.temp.o
- .debug_line    0x00006658      0x157 /tmp/ccKPMxuu.debug.temp.o
- .debug_line    0x000067af       0x68 /tmp/ccan3NgF.debug.temp.o
- .debug_line    0x00006817      0x129 /tmp/ccffIxIL.debug.temp.o
- .debug_line    0x00006940      0x14d /tmp/ccSZTs24.debug.temp.o
- .debug_line    0x00006a8d      0x121 /tmp/cc58LvJT.debug.temp.o
- .debug_line    0x00006bae       0xef /tmp/cc1F7d2E.debug.temp.o
- .debug_line    0x00006c9d      0x17e /tmp/cc1SX6Up.debug.temp.o
- .debug_line    0x00006e1b      0x17e /tmp/cc2j6L6H.debug.temp.o
- .debug_line    0x00006f99       0x7d /tmp/ccDqhXBd.debug.temp.o
- .debug_line    0x00007016       0x99 /tmp/ccJRXM85.debug.temp.o
- .debug_line    0x000070af      0x134 /tmp/ccN0qePV.debug.temp.o
- .debug_line    0x000071e3       0xd2 /tmp/ccR4Rr5X.debug.temp.o
- .debug_line    0x000072b5      0x135 /tmp/ccKfBnlJ.debug.temp.o
- .debug_line    0x000073ea       0xa1 /tmp/ccbGWUyy.debug.temp.o
- .debug_line    0x0000748b       0xe9 /tmp/cc3RgZYe.debug.temp.o
- .debug_line    0x00007574       0x9f /tmp/cch67rEn.debug.temp.o
- .debug_line    0x00007613       0xa2 /tmp/ccXg3qPh.debug.temp.o
- .debug_line    0x000076b5       0xe8 /tmp/ccZSbz8n.debug.temp.o
- .debug_line    0x0000779d       0xbf /tmp/cc1hAyoD.debug.temp.o
- .debug_line    0x0000785c      0x10b /tmp/ccVGIZ3q.debug.temp.o
- .debug_line    0x00007967       0xa6 /tmp/ccJZxylK.debug.temp.o
- .debug_line    0x00007a0d      0x12a /tmp/ccfbPcDk.debug.temp.o
- .debug_line    0x00007b37       0xdb /tmp/cc2XDhSX.debug.temp.o
- .debug_line    0x00007c12      0x118 /tmp/cc8NkNQc.debug.temp.o
- .debug_line    0x00007d2a       0x8c /tmp/cc5zXyHB.debug.temp.o
- .debug_line    0x00007db6       0xef /tmp/ccriZzNC.debug.temp.o
- .debug_line    0x00007ea5      0x10a /tmp/ccH071v6.debug.temp.o
- .debug_line    0x00007faf       0xd2 /tmp/ccAUqF8I.debug.temp.o
+ .debug_line    0x00000000     0x56db /tmp/ccDv8T7K.ltrans0.ltrans.o
+ .debug_line    0x000056db      0x15e /tmp/ccHQAMeC.debug.temp.o
+ .debug_line    0x00005839       0x51 /tmp/ccD3M9Fx.debug.temp.o
+ .debug_line    0x0000588a       0x51 /tmp/ccNmVM7S.debug.temp.o
+ .debug_line    0x000058db       0x68 /tmp/ccvJOYmQ.debug.temp.o
+ .debug_line    0x00005943       0x7f /tmp/cchO4QKj.debug.temp.o
+ .debug_line    0x000059c2       0x4c /tmp/cchOLIVz.debug.temp.o
+ .debug_line    0x00005a0e       0x51 /tmp/cciJOrF0.debug.temp.o
+ .debug_line    0x00005a5f       0x51 /tmp/cc60ds5q.debug.temp.o
+ .debug_line    0x00005ab0       0x55 /tmp/ccXCmvlx.debug.temp.o
+ .debug_line    0x00005b05       0x43 /tmp/ccRBN6fU.debug.temp.o
+ .debug_line    0x00005b48       0x6d /tmp/cc4xa0Zr.debug.temp.o
+ .debug_line    0x00005bb5       0x51 /tmp/ccqTn2Lq.debug.temp.o
+ .debug_line    0x00005c06       0x5a /tmp/ccXeD6Sr.debug.temp.o
+ .debug_line    0x00005c60       0x4c /tmp/ccREy0af.debug.temp.o
+ .debug_line    0x00005cac       0x5e /tmp/ccvOY0uy.debug.temp.o
+ .debug_line    0x00005d0a       0x51 /tmp/cc2upswV.debug.temp.o
+ .debug_line    0x00005d5b       0x4c /tmp/ccGf7fig.debug.temp.o
+ .debug_line    0x00005da7       0x43 /tmp/cc7O5hy8.debug.temp.o
+ .debug_line    0x00005dea       0x6c /tmp/ccKrSKM0.debug.temp.o
+ .debug_line    0x00005e56       0x5a /tmp/cczsm65u.debug.temp.o
+ .debug_line    0x00005eb0       0x55 /tmp/cc4Nea9G.debug.temp.o
+ .debug_line    0x00005f05       0x43 /tmp/ccfMKuQ2.debug.temp.o
+ .debug_line    0x00005f48       0x51 /tmp/ccgG7f4Q.debug.temp.o
+ .debug_line    0x00005f99       0x51 /tmp/ccyJnck4.debug.temp.o
+ .debug_line    0x00005fea       0x4c /tmp/ccz1BVjn.debug.temp.o
+ .debug_line    0x00006036       0x55 /tmp/cco1Abl1.debug.temp.o
+ .debug_line    0x0000608b       0x4c /tmp/ccaZDpG8.debug.temp.o
+ .debug_line    0x000060d7       0x4c /tmp/ccVSJ9Kk.debug.temp.o
+ .debug_line    0x00006123       0x4c /tmp/ccmBC4le.debug.temp.o
+ .debug_line    0x0000616f       0x55 /tmp/cc8pSXy5.debug.temp.o
+ .debug_line    0x000061c4      0x133 /tmp/ccjsAipl.debug.temp.o
+ .debug_line    0x000062f7      0x116 /tmp/ccL1fFFX.debug.temp.o
+ .debug_line    0x0000640d       0xbc /tmp/ccC1L6yX.debug.temp.o
+ .debug_line    0x000064c9      0x18f /tmp/cc9JTMSZ.debug.temp.o
+ .debug_line    0x00006658      0x157 /tmp/cc0gj66g.debug.temp.o
+ .debug_line    0x000067af       0x68 /tmp/ccurjvKz.debug.temp.o
+ .debug_line    0x00006817      0x129 /tmp/cckdP0Ng.debug.temp.o
+ .debug_line    0x00006940      0x14d /tmp/ccRqD73d.debug.temp.o
+ .debug_line    0x00006a8d      0x121 /tmp/cc5A7sZt.debug.temp.o
+ .debug_line    0x00006bae       0xef /tmp/ccrSNzMI.debug.temp.o
+ .debug_line    0x00006c9d      0x17e /tmp/ccXVeSxq.debug.temp.o
+ .debug_line    0x00006e1b      0x17e /tmp/cc3NzW6a.debug.temp.o
+ .debug_line    0x00006f99       0x7d /tmp/ccnkc9ye.debug.temp.o
+ .debug_line    0x00007016       0x99 /tmp/ccehJLqe.debug.temp.o
+ .debug_line    0x000070af      0x134 /tmp/ccBYCdCP.debug.temp.o
+ .debug_line    0x000071e3       0xd2 /tmp/cca54VHU.debug.temp.o
+ .debug_line    0x000072b5      0x135 /tmp/cc51h7DT.debug.temp.o
+ .debug_line    0x000073ea       0xa1 /tmp/ccXapdad.debug.temp.o
+ .debug_line    0x0000748b       0xe9 /tmp/ccqXOP6y.debug.temp.o
+ .debug_line    0x00007574       0x9f /tmp/ccT7vEkv.debug.temp.o
+ .debug_line    0x00007613       0xa2 /tmp/ccezmjjg.debug.temp.o
+ .debug_line    0x000076b5       0xe8 /tmp/ccjKdLz3.debug.temp.o
+ .debug_line    0x0000779d       0xbf /tmp/ccZzP7e5.debug.temp.o
+ .debug_line    0x0000785c      0x10b /tmp/ccVzm5Xs.debug.temp.o
+ .debug_line    0x00007967       0xa6 /tmp/ccAJvkSh.debug.temp.o
+ .debug_line    0x00007a0d      0x12a /tmp/ccS2yvK2.debug.temp.o
+ .debug_line    0x00007b37       0xdb /tmp/ccIUjSRQ.debug.temp.o
+ .debug_line    0x00007c12      0x118 /tmp/cc4za0x0.debug.temp.o
+ .debug_line    0x00007d2a       0x8c /tmp/ccJ2GuJc.debug.temp.o
+ .debug_line    0x00007db6       0xef /tmp/cct7oJf3.debug.temp.o
+ .debug_line    0x00007ea5      0x10a /tmp/ccx5DDOC.debug.temp.o
+ .debug_line    0x00007faf       0xd2 /tmp/ccQmZK0x.debug.temp.o
  .debug_line    0x00008081      0x246 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_line    0x000082c7      0x2c9 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_line    0x00008590      0x15a /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -17883,131 +17883,131 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
  .debug_line    0x000480f8      0x160 /usr/local/ps2dev/ps2sdk/ee/lib/libkernel.a(iFreeTimerCounter.o)
 
 .debug_str      0x00000000     0xa4bc
- .debug_str     0x00000000        0x0 /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .debug_str     0x00000000        0x0 /tmp/ccDv8T7K.ltrans0.ltrans.o
                                 0x174 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cchMF3Um.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccHQAMeC.debug.temp.o
                                 0x26a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc4m1kAb.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccD3M9Fx.debug.temp.o
                                 0x46b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccpklUmT.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccNmVM7S.debug.temp.o
                                 0x466 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccD1JKHq.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccvJOYmQ.debug.temp.o
                                 0x581 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccCKjZfL.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cchO4QKj.debug.temp.o
                                 0x4f9 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccYDANMd.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cchOLIVz.debug.temp.o
                                 0x20f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccOwYBnn.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cciJOrF0.debug.temp.o
                                 0x475 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccasfemU.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc60ds5q.debug.temp.o
                                 0x475 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccsfi33I.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccXCmvlx.debug.temp.o
                                 0x485 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccmgiG8D.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccRBN6fU.debug.temp.o
                                 0x1c6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc9INBhA.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc4xa0Zr.debug.temp.o
                                 0x584 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccWIsfH5.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccqTn2Lq.debug.temp.o
                                 0x4a4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccTLjZcS.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccXeD6Sr.debug.temp.o
                                 0x4af (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccN0UrDx.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccREy0af.debug.temp.o
                                 0x22b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccM2rMFX.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccvOY0uy.debug.temp.o
                                 0x1e6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc5JgdpS.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc2upswV.debug.temp.o
                                 0x471 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSkbnSx.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccGf7fig.debug.temp.o
                                 0x45a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccQ8Cgv3.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc7O5hy8.debug.temp.o
                                 0x1d4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccurrmuT.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccKrSKM0.debug.temp.o
                                 0x24a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccl4ZK51.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cczsm65u.debug.temp.o
                                 0x4d3 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccvGG2Gu.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc4Nea9G.debug.temp.o
                                 0x52d (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cccQVoKf.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccfMKuQ2.debug.temp.o
                                 0x1c2 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSh49NG.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccgG7f4Q.debug.temp.o
                                 0x4a8 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccRPk1qw.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccyJnck4.debug.temp.o
                                 0x286 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccTlyky7.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccz1BVjn.debug.temp.o
                                 0x229 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc7ZyuHy.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cco1Abl1.debug.temp.o
                                 0x241 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccTnOklE.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccaZDpG8.debug.temp.o
                                 0x23b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cch4wgi0.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccVSJ9Kk.debug.temp.o
                                 0x252 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc7GbbU7.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccmBC4le.debug.temp.o
                                 0x23f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccJtRkTD.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc8pSXy5.debug.temp.o
                                 0x238 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cclycJO6.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccjsAipl.debug.temp.o
                                 0x8dd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cca8yeZR.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccL1fFFX.debug.temp.o
                                 0x86f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cczADYEp.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccC1L6yX.debug.temp.o
                                 0x33e (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccy4pkoB.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc9JTMSZ.debug.temp.o
                                 0xa03 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccKPMxuu.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc0gj66g.debug.temp.o
                                 0x362 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccan3NgF.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccurjvKz.debug.temp.o
                                 0x13b (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccffIxIL.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cckdP0Ng.debug.temp.o
                                 0x70f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccSZTs24.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccRqD73d.debug.temp.o
                                 0x48d (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc58LvJT.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc5A7sZt.debug.temp.o
                                 0x2bd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc1F7d2E.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccrSNzMI.debug.temp.o
                                 0x342 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc1SX6Up.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccXVeSxq.debug.temp.o
                                 0x340 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc2j6L6H.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc3NzW6a.debug.temp.o
                                 0x3d6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccDqhXBd.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccnkc9ye.debug.temp.o
                                 0x1ed (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccJRXM85.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccehJLqe.debug.temp.o
                                 0x409 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccN0qePV.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccBYCdCP.debug.temp.o
                                 0x54f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccR4Rr5X.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cca54VHU.debug.temp.o
                                 0x318 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccKfBnlJ.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc51h7DT.debug.temp.o
                                 0x539 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccbGWUyy.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccXapdad.debug.temp.o
                                 0x3dd (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc3RgZYe.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccqXOP6y.debug.temp.o
                                 0x42e (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cch67rEn.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccT7vEkv.debug.temp.o
                                 0x414 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccXg3qPh.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccezmjjg.debug.temp.o
                                 0x373 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccZSbz8n.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccjKdLz3.debug.temp.o
                                 0x452 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc1hAyoD.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccZzP7e5.debug.temp.o
                                 0x3c6 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccVGIZ3q.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccVzm5Xs.debug.temp.o
                                 0x452 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccJZxylK.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccAJvkSh.debug.temp.o
                                 0x49a (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccfbPcDk.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccS2yvK2.debug.temp.o
                                 0x467 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc2XDhSX.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccIUjSRQ.debug.temp.o
                                 0x5e4 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc8NkNQc.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cc4za0x0.debug.temp.o
                                 0x4ce (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/cc5zXyHB.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccJ2GuJc.debug.temp.o
                                 0x281 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccriZzNC.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/cct7oJf3.debug.temp.o
                                 0x54f (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccH071v6.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccx5DDOC.debug.temp.o
                                 0x448 (size before relaxing)
- .debug_str     0x00000000        0x0 /tmp/ccAUqF8I.debug.temp.o
+ .debug_str     0x00000000        0x0 /tmp/ccQmZK0x.debug.temp.o
                                 0x3e8 (size before relaxing)
  .debug_str     0x00000000     0xa4bc /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
                                 0x42b (size before relaxing)
@@ -18875,7 +18875,7 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
                                 0x336 (size before relaxing)
 
 .debug_frame    0x00000000     0x5e00
- .debug_frame   0x00000000      0xcac /tmp/ccEFLfHE.ltrans0.ltrans.o
+ .debug_frame   0x00000000      0xcac /tmp/ccDv8T7K.ltrans0.ltrans.o
  .debug_frame   0x00000cac       0x50 /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdInit.o)
  .debug_frame   0x00000cfc       0x5c /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(sceCdSearchFile.o)
  .debug_frame   0x00000d58       0x2c /usr/local/ps2dev/ps2sdk/ee/lib/libcdvd.a(_CdSemaInit.o)
@@ -19207,91 +19207,91 @@ OUTPUT(build/ps2_sin_trucos_diag/smk64.elf elf32-nlittlemips)
 .debug_line_str
                 0x00000000      0x577
  .debug_line_str
-                0x00000000      0x577 /tmp/cc4m1kAb.debug.temp.o
+                0x00000000      0x577 /tmp/ccD3M9Fx.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccpklUmT.debug.temp.o
+                0x00000577        0x0 /tmp/ccNmVM7S.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccD1JKHq.debug.temp.o
+                0x00000577        0x0 /tmp/ccvJOYmQ.debug.temp.o
                                 0x1de (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccCKjZfL.debug.temp.o
+                0x00000577        0x0 /tmp/cchO4QKj.debug.temp.o
                                 0x287 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccYDANMd.debug.temp.o
+                0x00000577        0x0 /tmp/cchOLIVz.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccOwYBnn.debug.temp.o
+                0x00000577        0x0 /tmp/cciJOrF0.debug.temp.o
                                 0x158 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccasfemU.debug.temp.o
+                0x00000577        0x0 /tmp/cc60ds5q.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccsfi33I.debug.temp.o
+                0x00000577        0x0 /tmp/ccXCmvlx.debug.temp.o
                                 0x194 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccmgiG8D.debug.temp.o
+                0x00000577        0x0 /tmp/ccRBN6fU.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc9INBhA.debug.temp.o
+                0x00000577        0x0 /tmp/cc4xa0Zr.debug.temp.o
                                 0x208 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccWIsfH5.debug.temp.o
+                0x00000577        0x0 /tmp/ccqTn2Lq.debug.temp.o
                                 0x154 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccTLjZcS.debug.temp.o
+                0x00000577        0x0 /tmp/ccXeD6Sr.debug.temp.o
                                 0x19d (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccN0UrDx.debug.temp.o
+                0x00000577        0x0 /tmp/ccREy0af.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccM2rMFX.debug.temp.o
+                0x00000577        0x0 /tmp/ccvOY0uy.debug.temp.o
                                 0x1cc (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc5JgdpS.debug.temp.o
+                0x00000577        0x0 /tmp/cc2upswV.debug.temp.o
                                 0x152 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccSkbnSx.debug.temp.o
+                0x00000577        0x0 /tmp/ccGf7fig.debug.temp.o
                                 0x149 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccQ8Cgv3.debug.temp.o
+                0x00000577        0x0 /tmp/cc7O5hy8.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccurrmuT.debug.temp.o
+                0x00000577        0x0 /tmp/ccKrSKM0.debug.temp.o
                                 0x228 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccl4ZK51.debug.temp.o
+                0x00000577        0x0 /tmp/cczsm65u.debug.temp.o
                                 0x1a2 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccvGG2Gu.debug.temp.o
+                0x00000577        0x0 /tmp/cc4Nea9G.debug.temp.o
                                 0x199 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cccQVoKf.debug.temp.o
+                0x00000577        0x0 /tmp/ccfMKuQ2.debug.temp.o
                                 0x100 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccSh49NG.debug.temp.o
+                0x00000577        0x0 /tmp/ccgG7f4Q.debug.temp.o
                                 0x154 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccRPk1qw.debug.temp.o
+                0x00000577        0x0 /tmp/ccyJnck4.debug.temp.o
                                 0x164 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccTlyky7.debug.temp.o
+                0x00000577        0x0 /tmp/ccz1BVjn.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc7ZyuHy.debug.temp.o
+                0x00000577        0x0 /tmp/cco1Abl1.debug.temp.o
                                 0x186 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccTnOklE.debug.temp.o
+                0x00000577        0x0 /tmp/ccaZDpG8.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cch4wgi0.debug.temp.o
+                0x00000577        0x0 /tmp/ccVSJ9Kk.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/cc7GbbU7.debug.temp.o
+                0x00000577        0x0 /tmp/ccmBC4le.debug.temp.o
                                 0x151 (size before relaxing)
  .debug_line_str
-                0x00000577        0x0 /tmp/ccJtRkTD.debug.temp.o
+                0x00000577        0x0 /tmp/cc8pSXy5.debug.temp.o
                                 0x194 (size before relaxing)
 
 .debug_loc      0x00000000    0x3d556

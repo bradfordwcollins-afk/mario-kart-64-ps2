@@ -351,15 +351,17 @@ void diag_mandos_dibujar(void)
             }
         }
         {
-            char *q = linea;
-
+            linea[0] = '\0';
             for (j = 0; j < MAXCONTROLLERS; j++) {
                 int pp, rr;
+                size_t usado = strlen(linea);
+                char *q = linea + usado;
+                size_t queda = sizeof(linea) - usado;
 
                 if (padman_ok && resolver_conector(j, &pp, &rr)) {
-                    q += sprintf(q, "J%d=%d%c%s ", j + 1, pp + 1, 'A' + rr, s_rellenos[j].button ? "*" : "");
+                    snprintf(q, queda, "J%d=%d%c%s ", j + 1, pp + 1, 'A' + rr, s_rellenos[j].button ? "*" : "");
                 } else {
-                    q += sprintf(q, "J%d=-- ", j + 1);
+                    snprintf(q, queda, "J%d=-- ", j + 1);
                 }
             }
             texto_escribir_linea(&diag_texto, n++, linea, TEXTO_AMARILLO);
