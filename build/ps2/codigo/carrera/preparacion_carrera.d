@@ -73,7 +73,8 @@ build/ps2/codigo/carrera/preparacion_carrera.o: \
  recursos/pistas/royal_raceway/listas_dibujo.inc.h \
  recursos/pistas/sherbet_land/listas_dibujo.inc.h \
  recursos/pistas/wario_stadium/listas_dibujo.inc.h incluir/menus/menus.h \
- incluir/datos/otras_texturas.h
+ incluir/datos/otras_texturas.h incluir/graficos/texturas_hd.h \
+ /usr/local/ps2dev/ps2sdk/common/include/tamtypes.h
 incluir/libultra/ultra64.h:
 incluir/libultra/PR/ultratypes.h:
 incluir/libultra/PR/os_exception.h:
@@ -179,3 +180,5 @@ recursos/pistas/sherbet_land/listas_dibujo.inc.h:
 recursos/pistas/wario_stadium/listas_dibujo.inc.h:
 incluir/menus/menus.h:
 incluir/datos/otras_texturas.h:
+incluir/graficos/texturas_hd.h:
+/usr/local/ps2dev/ps2sdk/common/include/tamtypes.h:

@@ -68,8 +68,8 @@ void funcion_802B3B44(struct ActorCaparazon* caparazon) {
             temporal_f14_2 += temporal_f22;
             temporal_f16_2 += temporal_f24;
             temporal_f0 = sqrtf((temporal_f12_3 * temporal_f12_3) + (temporal_f14_2 * temporal_f14_2) + (temporal_f16_2 * temporal_f16_2));
-            if (temporal_f0 > 6.0f) {
-                temporal_f0 /= 6.0f;
+            if (temporal_f0 > 6.0f * factor_caparazones()) {
+                temporal_f0 /= 6.0f * factor_caparazones();
                 temporal_f12_3 /= temporal_f0;
                 temporal_f14_2 /= temporal_f0;
                 temporal_f16_2 /= temporal_f0;
@@ -121,7 +121,7 @@ void funcion_802B3E7C(struct ActorCaparazon* caparazon, Jugador* jugador) {
     velocidad_x -= caparazon->pos[0];
     velocidad_z = jugador->pos[2];
     velocidad_z -= caparazon->pos[2];
-    xz_dist = sqrtf((velocidad_x * velocidad_x) + (velocidad_z * velocidad_z)) / 8;
+    xz_dist = sqrtf((velocidad_x * velocidad_x) + (velocidad_z * velocidad_z)) / (8 * factor_caparazones());
     if (xz_dist == 0.0f) {
         velocidad_x = 0.0f;
         velocidad_z = 0.0f;
@@ -309,6 +309,7 @@ void actualizar_actor_rojo_caparazon_azul(struct ActorCaparazon* caparazon) {
                 if (jugador->speed > 8.0f) {
                     altura = jugador->speed * 1.2f;
                 }
+                altura *= factor_caparazones();
                 algun_vel_pos[0] = 0.0f;
                 algun_vel_pos[1] = 0.0f;
                 algun_vel_pos[2] = altura;

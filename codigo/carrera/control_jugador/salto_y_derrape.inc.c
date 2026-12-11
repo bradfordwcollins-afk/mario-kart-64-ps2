@@ -315,10 +315,25 @@ void actualizar_contador_estado_derrape(Jugador* jugador, s8 indice_jugador) {
     }
 }
 
+/* Rapidez maxima del kart: un poco mas para los humanos con el truco FAST KARTS */
+f32 tope_rapidez_humano(Jugador* jugador) {
+    f32 tope = kart_arriba_rapidez_tabla[jugador->id_personaje];
+
+    if (truco_karts_rapidos && (jugador->type & HUMANO_JUGADOR)) {
+        tope *= TRUCO_FACTOR_KARTS;
+    }
+    return tope;
+}
+
 void salto_kart(Jugador* jugador) {
     jugador->tiron_salto_kart = kart_salto_tiron_tabla[jugador->id_personaje];
     jugador->aceleracion_salto_kart = 0.0f;
     jugador->velocidad_salto_kart = kart_salto_inicial_velocidad_tabla[jugador->id_personaje];
+    if (truco_salto_lunar) {
+        /* MOON JUMP: mas impulso y menos tiron hacia abajo: unas 15 veces mas alto */
+        jugador->velocidad_salto_kart *= 3.5f;
+        jugador->tiron_salto_kart *= 0.25f;
+    }
     jugador->efectos |= EFECTO_SALTO;
     jugador->desconocido_dac = 3.0f;
     jugador->gravedad_kart = 500.0f;
@@ -362,7 +377,8 @@ void funcion_8002AB70(Jugador* jugador) {
         if (jugador->colision.distancia_superficie[2] >= 50.0f) {
             jugador->desconocido_dac = 2.0f;
         }
-        mover_f32_hacia(&jugador->gravedad_kart, tabla_gravedad_kart[jugador->id_personaje], 0.02f);
+        mover_f32_hacia(&jugador->gravedad_kart, tabla_gravedad_kart[jugador->id_personaje],
+                        (truco_salto_lunar && (jugador->efectos & EFECTO_SALTO)) ? 0.005f : 0.02f); /* caida flotante */
         if ((jugador->efectos & EFECTO_SALTO) == EFECTO_SALTO) {
             mover_f32_hacia(&jugador->desconocido_dac, 1.0f, 0.07f);
         } else {

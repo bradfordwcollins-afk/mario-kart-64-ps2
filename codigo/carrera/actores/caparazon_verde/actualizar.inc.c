@@ -58,6 +58,7 @@ void actualizar_actor_caparazon_verde(struct ActorCaparazon* caparazon) {
                         if (jugador->speed > 8.0f) {
                             variable_f2 = jugador->speed * 1.2f;
                         }
+                        variable_f2 *= factor_caparazones();
                         algun_vel_pos[0] = 0.0f;
                         algun_vel_pos[1] = 0.0f;
                         algun_vel_pos[2] = -variable_f2;
@@ -110,6 +111,7 @@ void actualizar_actor_caparazon_verde(struct ActorCaparazon* caparazon) {
                 if (jugador->speed > 8.0f) {
                     variable_f2 = jugador->speed * 1.2f;
                 }
+                variable_f2 *= factor_caparazones();
                 algun_vel_pos[0] = 0.0f;
                 algun_vel_pos[1] = 0.0f;
                 algun_vel_pos[2] = variable_f2;

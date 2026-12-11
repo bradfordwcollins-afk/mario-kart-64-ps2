@@ -47,7 +47,7 @@ build/ps2/codigo/carrera/actores.o: codigo/carrera/actores.c \
  recursos/pistas/royal_raceway/datos_pista.h \
  recursos/pistas/sherbet_land/datos_pista.h \
  recursos/pistas/wario_stadium/datos_pista.h \
- incluir/datos/otras_texturas.h \
+ incluir/datos/otras_texturas.h incluir/juego/trucos.h \
  codigo/carrera/actores/actores_basicos.inc.c \
  codigo/carrera/actores/vaca/dibujar.inc.c \
  codigo/carrera/actores/huevo_yoshi/actualizar.inc.c \
@@ -163,6 +163,7 @@ recursos/pistas/royal_raceway/datos_pista.h:
 recursos/pistas/sherbet_land/datos_pista.h:
 recursos/pistas/wario_stadium/datos_pista.h:
 incluir/datos/otras_texturas.h:
+incluir/juego/trucos.h:
 codigo/carrera/actores/actores_basicos.inc.c:
 codigo/carrera/actores/vaca/dibujar.inc.c:
 codigo/carrera/actores/huevo_yoshi/actualizar.inc.c:

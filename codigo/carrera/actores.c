@@ -25,6 +25,7 @@
 #include "recursos/pistas/todos_datos_pistas.h"
 #include "sistema/bucle_principal.h"
 #include "datos/otras_texturas.h"
+#include "juego/trucos.h"
 #include "actores/actores_basicos.inc.c"
 #include "actores/aparicion_actores.inc.c"
 #include "actores/colision_actores.inc.c"

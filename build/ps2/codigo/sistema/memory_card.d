@@ -8,11 +8,11 @@ build/ps2/codigo/sistema/memory_card.o: codigo/sistema/memory_card.c \
  /usr/local/ps2dev/ps2sdk/ee/include/libmc.h \
  /usr/local/ps2dev/ps2sdk/common/include/libmc-common.h \
  /usr/local/ps2dev/ps2sdk/common/include/errno.h \
+ /usr/local/ps2dev/ps2sdk/ee/include/loadfile.h \
+ /usr/local/ps2dev/ps2sdk/common/include/loadfile-common.h \
  /usr/local/ps2dev/ps2sdk/ee/include/sifrpc.h \
  /usr/local/ps2dev/ps2sdk/common/include/sifrpc-common.h \
  /usr/local/ps2dev/ps2sdk/common/include/sifcmd-common.h \
- /usr/local/ps2dev/ps2sdk/ee/include/loadfile.h \
- /usr/local/ps2dev/ps2sdk/common/include/loadfile-common.h \
  incluir/libultra/ultra64.h incluir/libultra/PR/ultratypes.h \
  incluir/libultra/PR/os_exception.h incluir/libultra/PR/os_misc.h \
  incluir/libultra/PR/os_rdp.h incluir/libultra/PR/os_thread.h \
@@ -39,11 +39,11 @@ build/ps2/codigo/sistema/memory_card.o: codigo/sistema/memory_card.c \
 /usr/local/ps2dev/ps2sdk/ee/include/libmc.h:
 /usr/local/ps2dev/ps2sdk/common/include/libmc-common.h:
 /usr/local/ps2dev/ps2sdk/common/include/errno.h:
+/usr/local/ps2dev/ps2sdk/ee/include/loadfile.h:
+/usr/local/ps2dev/ps2sdk/common/include/loadfile-common.h:
 /usr/local/ps2dev/ps2sdk/ee/include/sifrpc.h:
 /usr/local/ps2dev/ps2sdk/common/include/sifrpc-common.h:
 /usr/local/ps2dev/ps2sdk/common/include/sifcmd-common.h:
-/usr/local/ps2dev/ps2sdk/ee/include/loadfile.h:
-/usr/local/ps2dev/ps2sdk/common/include/loadfile-common.h:
 incluir/libultra/ultra64.h:
 incluir/libultra/PR/ultratypes.h:
 incluir/libultra/PR/os_exception.h:

@@ -80,6 +80,9 @@ void aparecer_jugador(Jugador* jugador, s8 indice_jugador, f32 renglon_inicial, 
             jugador->arriba_rapidez = tabla_rapidez_arriba[BATALLA_CC][jugador->id_personaje];
             break;
     }
+    if (truco_karts_rapidos && (tipo_jugador & HUMANO_JUGADOR)) {
+        jugador->arriba_rapidez *= TRUCO_FACTOR_KARTS; /* FAST KARTS */
+    }
 
     jugador->pos[0] = renglon_inicial;
     devuelto = obtener_altura_superficie(renglon_inicial, parametro4 + 50.0f, columna_inicial) + jugador->tamanio_caja_envolvente;

@@ -1,3 +1,10 @@
+#include "juego/trucos.h"
+#ifdef SMK64_SIN_TRUCOS
+#define ESPACIO_OPCIONES 0x23
+#else
+#define ESPACIO_OPCIONES 0x1C /* 5 filas en vez de 4 */
+#endif
+
 // Info pistas y tiempos
 
 void renderizar_menu_item_datos_circuito_info(MenuItem* parametro0) {
@@ -141,16 +148,43 @@ void funcion_800A1FB0(MenuItem* parametro0) {
         case SUB_MENU_OPCION_SONIDO_MODO:
         case SUB_MENU_OPCION_COPIA_CONTROLLER_PAK:
         case SUB_MENU_OPCION_BORRAR_TODOS_DATOS:
+        case SUB_MENU_OPCION_TRUCO_ITEMS:
             for (i = 0; i < CANTIDAD_ARREGLO(menu_opcion_texto); i++) {
                 fijar_rainbow_color_texto_si_seleccionado(seleccion_menu_sub - SUB_MENU_OPCION_MIN, i, 3);
-                imprimir_modo_texto_1(0x00000032, 0x55 + (0x23 * i), menu_opcion_texto[i], 0, 0.9f, 1.0f);
+                imprimir_modo_texto_1(0x00000032, 0x55 + (ESPACIO_OPCIONES * i), menu_opcion_texto[i], 0, 0.9f, 1.0f);
                 if (i == (seleccion_menu_sub - SUB_MENU_OPCION_MIN)) {
                     sp_e0.column = 0x0032;
-                    sp_e0.row = 0x55 + (0x23 * i);
+                    sp_e0.row = 0x55 + (ESPACIO_OPCIONES * i);
                 }
             }
             fijar_color_texto(VERDE_TEXTO);
-            imprimir_modo_centro_texto1_1(0x000000E6, 0x55 + 0x23, sonido_nombres_modo[sonido_modo], 0, 1.0f, 1.0f);
+            imprimir_modo_centro_texto1_1(0x000000E6, 0x55 + ESPACIO_OPCIONES, sonido_nombres_modo[sonido_modo], 0, 1.0f, 1.0f);
+#ifndef SMK64_SIN_TRUCOS
+            fijar_color_texto(trucos_activos() ? VERDE_TEXTO : TEXTO_ROJO);
+            imprimir_modo_centro_texto1_1(0x000000E6, 0x55 + ESPACIO_OPCIONES * 4, trucos_activos() ? "ON" : "OFF", 0, 1.0f, 1.0f);
+#endif
+            break;
+        case SUB_MENU_TRUCOS:
+            /* Dos columnas de FILAS_TRUCOS filas: nombre y ON/OFF (verde/rojo) */
+            for (i = 0; i < CANTIDAD_TRUCOS; i++) {
+                s32 columna = (i < FILAS_TRUCOS) ? 0x10 : 0xA2;
+                s32 fila = 0x4C + 0x10 * (i % FILAS_TRUCOS);
+                s32 codigo = trucos_item[i];
+                s32 encendido;
+
+                fijar_rainbow_color_texto_si_seleccionado(cursor_trucos, i, AMARILLO_TEXTO);
+                imprimir_modo_texto_1(columna, fila, (char*) trucos_nombres[i], 0, 0.6f, 0.8f);
+                if (i == cursor_trucos) {
+                    sp_e0.column = columna;
+                    sp_e0.row = fila;
+                }
+                if (codigo == TRUCO_ITEMS_TODOS || codigo == TRUCO_RESET_TODO) {
+                    continue; /* acciones, sin valor */
+                }
+                encendido = (codigo > 0) ? item_permitido(codigo) : *puntero_truco(codigo);
+                fijar_color_texto(encendido ? VERDE_TEXTO : TEXTO_ROJO);
+                imprimir_modo_texto_1(columna + 0x6A, fila, encendido ? "ON" : "OFF", 0, 0.6f, 0.8f);
+            }
             break;
         case SUB_MENU_BORRAR_ABANDONAR:
         case SUB_MENU_BORRAR_BORRAR:

@@ -56,6 +56,7 @@ build/ps2/jp/codigo/menus/elementos_menu.o: \
  build/ps2/jp/codigo/menus/elementos_menu/agregar_items_menu.inc.c \
  build/ps2/jp/codigo/menus/elementos_menu/dibujar_menus.inc.c \
  build/ps2/jp/codigo/menus/elementos_menu/info_pistas_y_tiempos.inc.c \
+ incluir/juego/trucos.h \
  build/ps2/jp/codigo/menus/elementos_menu/menus_pausa.inc.c \
  build/ps2/jp/codigo/menus/elementos_menu/manejar_menus.inc.c \
  build/ps2/jp/codigo/menus/elementos_menu/cursor_y_personajes.inc.c \
@@ -154,6 +155,7 @@ build/ps2/jp/codigo/menus/elementos_menu/letras_y_fundidos.inc.c:
 build/ps2/jp/codigo/menus/elementos_menu/agregar_items_menu.inc.c:
 build/ps2/jp/codigo/menus/elementos_menu/dibujar_menus.inc.c:
 build/ps2/jp/codigo/menus/elementos_menu/info_pistas_y_tiempos.inc.c:
+incluir/juego/trucos.h:
 build/ps2/jp/codigo/menus/elementos_menu/menus_pausa.inc.c:
 build/ps2/jp/codigo/menus/elementos_menu/manejar_menus.inc.c:
 build/ps2/jp/codigo/menus/elementos_menu/cursor_y_personajes.inc.c:

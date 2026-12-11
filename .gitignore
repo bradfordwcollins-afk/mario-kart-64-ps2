@@ -4,3 +4,4 @@ __pycache__/
 # Paquetes HD generados con make texturas_hd (desde el pack de GLideN64)
 recursos/texturas_hd/
 compilaciones/disco/contenido/HD*.BIN
+build/ps2_sin_trucos/

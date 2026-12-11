@@ -21,6 +21,7 @@
 #include "carrera/objetos_y_efectos.h"
 #include "carrera/ia_vehiculos_y_camara.h"
 #include "juego/sonidos.h"
+#include "juego/trucos.h"
 #include "control_jugador/tablas_cpu.inc.c"
 #include "control_jugador/salto_y_derrape.inc.c"
 #include "control_jugador/efectos_jugador.inc.c"

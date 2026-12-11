@@ -60,6 +60,7 @@ build/ps2/codigo/carrera/actualizar_objetos.o: \
  incluir/ceremonia/ceremonia_y_creditos.h incluir/menus/menus.h \
  incluir/libultra/PR/os.h incluir/datos/otras_texturas.h \
  incluir/datos/vertices_jugadores_y_listas.h incluir/juego/curvas.h \
+ incluir/juego/trucos.h \
  codigo/carrera/actualizar_objetos/ventana_item_y_objetos.inc.c \
  codigo/carrera/actualizar_objetos/humo_tren_y_barco.inc.c \
  codigo/carrera/actualizar_objetos/llamas_humo_y_hojas.inc.c \
@@ -167,6 +168,7 @@ incluir/libultra/PR/os.h:
 incluir/datos/otras_texturas.h:
 incluir/datos/vertices_jugadores_y_listas.h:
 incluir/juego/curvas.h:
+incluir/juego/trucos.h:
 codigo/carrera/actualizar_objetos/ventana_item_y_objetos.inc.c:
 codigo/carrera/actualizar_objetos/humo_tren_y_barco.inc.c:
 codigo/carrera/actualizar_objetos/llamas_humo_y_hojas.inc.c:

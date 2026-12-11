@@ -222,8 +222,23 @@ void reproducir_sonido_en_colision_actor_destructible(struct Actor* parametro0, 
     funcion_800C98B8(parametro0->pos, parametro0->velocidad, SONIDO_CARGA_PARAMETRO(0x19, 0x01, 0x80, 0x10));
 }
 
+/* Truco NO BREAK GREEN: un caparazon verde lanzado no se rompe con otros items (si con cualquier kart) */
+static s32 caparazon_verde_irrompible(struct Actor* actor) {
+    return truco_caparazon_verde_irrompible && actor->type == ACTOR_CAPARAZON_VERDE && actor->state == CAPARAZON_MOVIENDO;
+}
+
 void evaluar_colision_actor_entre_dos_actores_destructible(struct Actor* actor1, struct Actor* actor2) {
     if (consultar_actor_colision_vs_actor(actor1, actor2) == COLISION) {
+        if (caparazon_verde_irrompible(actor1) || caparazon_verde_irrompible(actor2)) {
+            if (!caparazon_verde_irrompible(actor1)) {
+                destruir_actor_destructible(actor1);
+            }
+            if (!caparazon_verde_irrompible(actor2)) {
+                destruir_actor_destructible(actor2);
+            }
+            reproducir_sonido_en_colision_actor_destructible(actor1, actor2);
+            return;
+        }
         if ((actor1->type == AZUL_ACTOR_CAPARAZON_ESPINOSO) && (actor2->type == AZUL_ACTOR_CAPARAZON_ESPINOSO)) {
             destruir_actor_destructible(actor1);
             destruir_actor_destructible(actor2);

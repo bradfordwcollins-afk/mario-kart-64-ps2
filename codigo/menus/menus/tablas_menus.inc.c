@@ -1,3 +1,4 @@
+#include "juego/trucos.h"
 // Tablas menus
 
 #if MODO_DEPURACION_ACTIVACION
@@ -196,10 +197,71 @@ void act_menu_opciones(struct Mando* mando, u16 idx_mando) {
         sp38 = buscar_duplicado_items_menu(0xF0);
         sp30 = (struct_8018EE10_entrada*) algun_buffer_dl;
         switch (seleccion_menu_sub) {
+            case SUB_MENU_TRUCOS: {
+                /* Pantalla de trucos: arriba/abajo cambian de fila, izquierda/derecha de columna,
+                   A enciende o apaga, B vuelve a Opciones */
+                s32 codigo = trucos_item[cursor_trucos];
+
+                if (boton_y_palanca & B_BUTTON) {
+                    seleccion_menu_sub = SUB_MENU_OPCION_TRUCO_ITEMS;
+                    reproducir_sonido2(SONIDO_ATRAS_IR_MENU);
+                    return;
+                }
+                if ((boton_y_palanca & D_JPAD) && (cursor_trucos % FILAS_TRUCOS) < FILAS_TRUCOS - 1 &&
+                    cursor_trucos + 1 < CANTIDAD_TRUCOS) {
+                    cursor_trucos++;
+                    reproducir_sonido2(SONIDO_MOVIMIENTO_CURSOR_MENU);
+                }
+                if ((boton_y_palanca & U_JPAD) && (cursor_trucos % FILAS_TRUCOS) > 0) {
+                    cursor_trucos--;
+                    reproducir_sonido2(SONIDO_MOVIMIENTO_CURSOR_MENU);
+                }
+                if ((boton_y_palanca & R_JPAD) && cursor_trucos + FILAS_TRUCOS < CANTIDAD_TRUCOS) {
+                    cursor_trucos += FILAS_TRUCOS;
+                    reproducir_sonido2(SONIDO_MOVIMIENTO_CURSOR_MENU);
+                }
+                if ((boton_y_palanca & L_JPAD) && cursor_trucos >= FILAS_TRUCOS) {
+                    cursor_trucos -= FILAS_TRUCOS;
+                    reproducir_sonido2(SONIDO_MOVIMIENTO_CURSOR_MENU);
+                }
+                if (boton_y_palanca & A_BUTTON) {
+                    if (codigo > 0) {
+                        u16 nuevo = trucos_items ^ (u16) (1u << codigo);
+                        s32 quedan = 0, i;
+
+                        for (i = 0; i < CANTIDAD_TRUCOS; i++) {
+                            if (trucos_item[i] > 0 && (nuevo & (1u << trucos_item[i]))) {
+                                quedan++;
+                            }
+                        }
+                        if (quedan > 0) { /* el ultimo item permitido no se apaga */
+                            trucos_items = nuevo;
+                            reproducir_sonido2(SONIDO_SELECCION_MENU);
+                        }
+                    } else if (codigo == TRUCO_ITEMS_TODOS) {
+                        trucos_items = TRUCOS_ITEMS_TODOS;
+                        reproducir_sonido2(SONIDO_SELECCION_MENU);
+                    } else if (codigo == TRUCO_RESET_TODO) {
+                        trucos_items = TRUCOS_ITEMS_TODOS;
+                        truco_caparazon_verde_irrompible = 0;
+                        truco_salto_lunar = 0;
+                        truco_karts_rapidos = 0;
+                        truco_caparazones_rapidos = 0;
+                        reproducir_sonido2(SONIDO_SELECCION_MENU);
+                    } else {
+                        s32* truco = puntero_truco(codigo);
+
+                        *truco = !*truco;
+                        reproducir_sonido2(SONIDO_SELECCION_MENU);
+                    }
+                }
+                break;
+            }
             case SUB_MENU_OPCION_RETORNO_JUEGO_SELECCION:
             case SUB_MENU_OPCION_SONIDO_MODO:
             case SUB_MENU_OPCION_COPIA_CONTROLLER_PAK:
-            case SUB_MENU_OPCION_BORRAR_TODOS_DATOS: {
+            case SUB_MENU_OPCION_BORRAR_TODOS_DATOS:
+            case SUB_MENU_OPCION_TRUCO_ITEMS: {
                 variable_temporal = false;
                 if ((boton_y_palanca & D_JPAD) && (seleccion_menu_sub < SUB_MENU_OPCION_MAX)) {
                     seleccion_menu_sub += 1;
@@ -238,6 +300,10 @@ void act_menu_opciones(struct Mando* mando, u16 idx_mando) {
                 }
                 if (boton_y_palanca & A_BUTTON) {
                     switch (seleccion_menu_sub) {
+                        case SUB_MENU_OPCION_TRUCO_ITEMS:
+                            seleccion_menu_sub = SUB_MENU_TRUCOS;
+                            reproducir_sonido2(SONIDO_SELECCION_MENU);
+                            return;
                         case SUB_MENU_OPCION_SONIDO_MODO:
                             if (sonido_modo < 3) {
                                 sonido_modo += 1;

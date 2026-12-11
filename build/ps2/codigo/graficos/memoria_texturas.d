@@ -35,7 +35,8 @@ build/ps2/codigo/graficos/memoria_texturas.o: \
  incluir/graficos/sintetizador_gs.h incluir/sistema/sistema_ps2.h \
  incluir/graficos/memoria_texturas.h \
  incluir/graficos/pantallas_gigantes.h \
- incluir/graficos/memoria_texturas.h incluir/sistema/perfilado.h \
+ incluir/graficos/memoria_texturas.h incluir/graficos/texturas_hd.h \
+ incluir/sistema/perfilado.h \
  codigo/graficos/memoria_texturas/cargas_tmem.inc.c \
  codigo/graficos/memoria_texturas/decodificar_y_cache.inc.c \
  codigo/graficos/memoria_texturas/preparar_textura.inc.c
@@ -91,6 +92,7 @@ incluir/sistema/sistema_ps2.h:
 incluir/graficos/memoria_texturas.h:
 incluir/graficos/pantallas_gigantes.h:
 incluir/graficos/memoria_texturas.h:
+incluir/graficos/texturas_hd.h:
 incluir/sistema/perfilado.h:
 codigo/graficos/memoria_texturas/cargas_tmem.inc.c:
 codigo/graficos/memoria_texturas/decodificar_y_cache.inc.c:

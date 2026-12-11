@@ -29,16 +29,16 @@ build/ps2/codigo/carrera/aparicion_jugadores.o: \
  incluir/graficos/texturas_kart/bowser.h \
  incluir/graficos/texturas_kart/wario.h \
  incluir/graficos/texturas_kart/dk.h incluir/carrera/camara.h \
- incluir/sistema/matematicas.h incluir/carrera/control_jugador.h \
- incluir/carrera/objetos_y_efectos.h incluir/juego/objetos.h \
- incluir/juego/curvas.h incluir/carrera/colision.h \
- incluir/graficos/dibujar_pistas.h incluir/carrera/repeticiones.h \
- incluir/libultra/PR/os.h incluir/carrera/ia_vehiculos_y_camara.h \
- incluir/juego/vehiculos.h incluir/recursos/datos_comunes.h \
- incluir/graficos/dibujar_jugador.h incluir/ceremonia/actores_podio.h \
- incluir/sistema/bucle_principal.h incluir/menus/menus.h \
- incluir/menus/elementos_menu.h incluir/datos/texturas.h \
- incluir/datos/texturas/segmento_2.h \
+ incluir/juego/trucos.h incluir/sistema/matematicas.h \
+ incluir/carrera/control_jugador.h incluir/carrera/objetos_y_efectos.h \
+ incluir/juego/objetos.h incluir/juego/curvas.h \
+ incluir/carrera/colision.h incluir/graficos/dibujar_pistas.h \
+ incluir/carrera/repeticiones.h incluir/libultra/PR/os.h \
+ incluir/carrera/ia_vehiculos_y_camara.h incluir/juego/vehiculos.h \
+ incluir/recursos/datos_comunes.h incluir/graficos/dibujar_jugador.h \
+ incluir/ceremonia/actores_podio.h incluir/sistema/bucle_principal.h \
+ incluir/menus/menus.h incluir/menus/elementos_menu.h \
+ incluir/datos/texturas.h incluir/datos/texturas/segmento_2.h \
  incluir/datos/texturas/menus_y_personajes.h incluir/carrera/efectos.h \
  incluir/juego/decodificacion.h \
  codigo/carrera/aparicion_jugadores/aparecer_jugadores.inc.c \
@@ -96,6 +96,7 @@ incluir/graficos/texturas_kart/bowser.h:
 incluir/graficos/texturas_kart/wario.h:
 incluir/graficos/texturas_kart/dk.h:
 incluir/carrera/camara.h:
+incluir/juego/trucos.h:
 incluir/sistema/matematicas.h:
 incluir/carrera/control_jugador.h:
 incluir/carrera/objetos_y_efectos.h:

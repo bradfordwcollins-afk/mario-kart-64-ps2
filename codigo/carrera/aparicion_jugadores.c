@@ -10,6 +10,7 @@
 #include "memoria/buffers.h"
 #include "graficos/texturas_kart.h"
 #include "carrera/camara.h"
+#include "juego/trucos.h"
 #include "sistema/matematicas.h"
 #include "carrera/control_jugador.h"
 #include "carrera/objetos_y_efectos.h"

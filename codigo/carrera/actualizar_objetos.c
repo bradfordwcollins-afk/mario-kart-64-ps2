@@ -35,6 +35,7 @@
 #include "datos/otras_texturas.h"
 #include "datos/vertices_jugadores_y_listas.h"
 #include "memoria/memoria_carrera.h"
+#include "juego/trucos.h"
 #include "actualizar_objetos/ventana_item_y_objetos.inc.c"
 #include "actualizar_objetos/humo_tren_y_barco.inc.c"
 #include "actualizar_objetos/llamas_humo_y_hojas.inc.c"

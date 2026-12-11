@@ -118,6 +118,25 @@ u8 generar_item_aleatorio(s16 puesto, s16 es_cpu) {
         item_aleatorio = *((puesto * 100) + curva + indice_item_aleatorio);
     }
 
+    /* Truco: solo los items permitidos. Si sale otro, uno de los permitidos al azar */
+    if (trucos_items != TRUCOS_ITEMS_TODOS && !item_permitido(item_aleatorio)) {
+        s32 permitidos = 0, i, n;
+
+        for (i = 0; i < CANTIDAD_TRUCOS; i++) {
+            if (trucos_item[i] > 0 && item_permitido(trucos_item[i])) {
+                permitidos++;
+            }
+        }
+        if (permitidos > 0) {
+            n = ((u32) rand + contador_frame_carrera) % permitidos;
+            for (i = 0; i < CANTIDAD_TRUCOS; i++) {
+                if (trucos_item[i] > 0 && item_permitido(trucos_item[i]) && n-- == 0) {
+                    item_aleatorio = (u8) trucos_item[i];
+                    break;
+                }
+            }
+        }
+    }
     return item_aleatorio;
 }
 

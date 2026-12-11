@@ -427,6 +427,9 @@ char* menu_opcion_texto[] = {
     "SOUND MODE",
     "COPY N64 CONTROLLER PAK",
     "ERASE ALL DATA",
+#ifndef SMK64_SIN_TRUCOS
+    "CHEATS",
+#endif
 };
 
 char* dato_800E7878[] = {

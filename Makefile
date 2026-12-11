@@ -13,7 +13,9 @@ ifeq ($(PS2SDK),)
 endif
 PS2DEV ?= /usr/local/ps2dev
 
-BUILD   := build/ps2
+# make TRUCOS=0: sin la fila CHEATS de Opciones (se compila aparte)
+TRUCOS ?= 1
+BUILD   := build/ps2$(if $(filter 0,$(TRUCOS)),_sin_trucos)
 PREFIX  := mips64r5900el-ps2-elf-
 CC      := $(PREFIX)gcc
 AS      := $(PREFIX)as
@@ -93,6 +95,9 @@ WARNINGS := -Wall -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-
             -Wno-address-of-packed-member -Wno-format -Wno-parentheses
 
 OPT      ?= -O2
+ifeq ($(TRUCOS),0)
+  DEFINES += -DSMK64_SIN_TRUCOS=1
+endif
 CFLAGS   := $(OPT) -G0 -fno-strict-aliasing -fno-common -fwrapv -ffast-math -fno-reciprocal-math $(WARNINGS) $(DEFINES) $(INCLUDES)
 DATAFLAGS := -O1 -G0 -fno-toplevel-reorder -fno-common -fno-zero-initialized-in-bss -w $(DEFINES) $(INCLUDES)
 ASFLAGS  := -G0 -msingle-float -march=r5900 -I incluir/juego -I . -I $(BUILD) --defsym VERSION_US=1
@@ -130,7 +135,7 @@ JUEGO_SRC := \
   codigo/carrera/logica_carrera.c codigo/graficos/dibujar_pistas.c codigo/carrera/actores.c \
   codigo/graficos/cielo_y_pantalla_dividida.c codigo/memoria/memoria_carrera.c codigo/carrera/colision.c \
   codigo/carrera/actores_extendidos.c codigo/sistema/matematicas.c \
-  codigo/datos/tabla_pistas.c \
+  codigo/datos/tabla_pistas.c codigo/juego/trucos.c \
   codigo/ceremonia/bucle_creditos.c codigo/ceremonia/actores_podio.c codigo/ceremonia/camara_ceremonia.c \
   codigo/ceremonia/carga_ceremonia.c codigo/ceremonia/dibujar_podio.c codigo/ceremonia/ceremonia_y_creditos.c \
   codigo/ceremonia/inicio_rdp_ceremonia.c

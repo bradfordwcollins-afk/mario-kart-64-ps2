@@ -28,7 +28,8 @@ build/ps2/codigo/carrera/control_jugador.o: \
  incluir/carrera/objetos_y_efectos.h incluir/juego/objetos.h \
  incluir/juego/curvas.h incluir/carrera/ia_vehiculos_y_camara.h \
  incluir/juego/vehiculos.h incluir/recursos/datos_comunes.h \
- incluir/juego/sonidos.h codigo/carrera/control_jugador/tablas_cpu.inc.c \
+ incluir/juego/sonidos.h incluir/juego/trucos.h \
+ codigo/carrera/control_jugador/tablas_cpu.inc.c \
  codigo/carrera/control_jugador/salto_y_derrape.inc.c \
  codigo/carrera/control_jugador/efectos_jugador.inc.c \
  codigo/carrera/control_jugador/movimiento_cpu.inc.c \
@@ -94,6 +95,7 @@ incluir/carrera/ia_vehiculos_y_camara.h:
 incluir/juego/vehiculos.h:
 incluir/recursos/datos_comunes.h:
 incluir/juego/sonidos.h:
+incluir/juego/trucos.h:
 codigo/carrera/control_jugador/tablas_cpu.inc.c:
 codigo/carrera/control_jugador/salto_y_derrape.inc.c:
 codigo/carrera/control_jugador/efectos_jugador.inc.c:

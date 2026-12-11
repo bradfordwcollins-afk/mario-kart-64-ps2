@@ -312,12 +312,12 @@ void funcion_80038C6C(Jugador* jugador, SIN_USO Camara* camara, s8 id_pantalla, 
     velocidad_ultimo_jugador[id_jugador][2] = velocidad_nuevo[2];
 
     if ((jugador->type & HUMANO_JUGADOR) == HUMANO_JUGADOR) {
-        if (kart_arriba_rapidez_tabla[jugador->id_personaje] < jugador->speed) {
-            dividir_optimizar = kart_arriba_rapidez_tabla[jugador->id_personaje] / jugador->speed;
+        if (tope_rapidez_humano(jugador) < jugador->speed) {
+            dividir_optimizar = tope_rapidez_humano(jugador) / jugador->speed;
             jugador->velocidad[0] *= dividir_optimizar;
             jugador->velocidad[1] *= dividir_optimizar;
             jugador->velocidad[2] *= dividir_optimizar;
-            jugador->speed = kart_arriba_rapidez_tabla[jugador->id_personaje];
+            jugador->speed = tope_rapidez_humano(jugador);
         }
     }
     if ((jugador->kart_props & ARRIBA_ATRAS) == ARRIBA_ATRAS) {
