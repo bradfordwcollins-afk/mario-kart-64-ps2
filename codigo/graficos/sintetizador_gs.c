@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include <dmaKit.h>
 #include <gsKit.h>
 #include <kernel.h>
@@ -383,9 +384,21 @@ int buffer_mostrado_gs(void)
 }
 
 /* No cabe mas en el paquete */
+static u32 llenos_paquete; /* para el informe de cuelgue */
+
+/* Una linea con el estado del GS para la pantalla de cuelgue */
+void gs_informe_cuelgue(char *buf, int n)
+{
+    snprintf(buf, n, "GS CSR %X GIF %X D2 %X pend %d q %d ocup %X llenos %u", (unsigned) (u32) *CSR,
+             (unsigned) *(volatile u32 *) 0x10003020, (unsigned) *D2_CHCR, pendiente_volteo, cantidad_q,
+             (unsigned) ocupado_ranura, (unsigned) llenos_paquete);
+}
+
 static void lleno_paquete(void)
 {
     InfoPaquete *pi = &info_paquete[indice_paquete];
+
+    llenos_paquete++;
 
     vaciar_prims();
     if (pi->flags & GS_PAQUETE_SIN_ENVIO) {

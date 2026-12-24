@@ -474,6 +474,13 @@ static void hilo_perro(void *parametro)
         } else if (++trabado >= limite && !en_panico_ps2) {
             char titulo[48];
 
+            {
+                void gs_informe_cuelgue(char *buf, int n);
+                char gs[ANCHO_REGISTRO];
+
+                gs_informe_cuelgue(gs, sizeof(gs)); /* antes de la pantalla: asi sale en ella */
+                registrar("%s", gs);
+            }
             en_panico_ps2 = 1;
             snprintf(titulo, sizeof(titulo), "CUELGUE (sin frames en %d s)", limite);
             mostrar_pantalla(titulo);

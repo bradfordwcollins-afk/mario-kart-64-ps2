@@ -126,6 +126,9 @@ static int intentar_hd(const TileRdp *tile, int tlut_modo, int banderas, u32 k0,
         if (!e->hd_pendiente || es_rect || sin_presupuesto_hd()) {
             goto encontrado;
         }
+        if (e->pasada_usado == serie_pasada) {
+            desalojado_en_pasada = 1; /* el frame intermedio ya no puede repetir este */
+        }
         e->valido = 0;
         e = NULL;
     }
