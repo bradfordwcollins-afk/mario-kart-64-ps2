@@ -305,16 +305,46 @@ static void mostrar_inicio(Qword *empezar, u32 qwc, int buffer, int ranura)
     ranura_gs = ranura;
 }
 
+static u32 rescates_finish; /* volteos sin FINISH (para el informe de cuelgue) */
+
+/* El frame pendiente ya salio entero: DMA del GIF parado, GIF sin ruta activa ni datos en su cola y
+   la FIFO del GS vacia. */
+static int gs_ocioso(void)
+{
+    u32 gif = *(volatile u32 *) 0x10003020;
+
+    return !(*D2_CHCR & 0x100) && (gif & 0x00000C00u) == 0 && (gif & 0x1F000000u) == 0 && ((u32) *CSR & 0xC000u) == 0x4000u;
+}
+
 /* Se llama desde la interrupcion de VBLANK (retrazo_vertical.c). */
 void gs_en_vblank(void)
 {
     static u32 desde_volteo;
+    static u32 ocioso_sin_finish;
+    int terminado;
 
     if (en_panico_ps2) {
         return; /* la pantalla de fallo es la que se ve: no cambiar DISPFB */
     }
     desde_volteo++;
-    if (pendiente_volteo >= 0 && (*CSR & 2)) {
+    terminado = 0;
+    if (pendiente_volteo >= 0) {
+        if (*CSR & 2) {
+            terminado = 1;
+        } else if (gs_ocioso()) {
+            /* En el emulador de PS2 de PS4 a veces no llega el FINISH de un frame que se envio
+               entero (visto tras desbordes del paquete): el juego esperaba ese volteo para siempre.
+               Con todo enviado y el GS ocioso 3 retrazos seguidos, el frame ya esta dibujado. */
+            if (++ocioso_sin_finish >= 3) {
+                terminado = 1;
+                rescates_finish++;
+            }
+        } else {
+            ocioso_sin_finish = 0;
+        }
+    }
+    if (terminado) {
+        ocioso_sin_finish = 0;
         *CSR = 2;
         estadisticas_gs.volteos++;
         /* Cuanto estuvo en pantalla la imagen que se reemplaza. */
@@ -389,9 +419,9 @@ static u32 llenos_paquete; /* para el informe de cuelgue */
 /* Una linea con el estado del GS para la pantalla de cuelgue */
 void gs_informe_cuelgue(char *buf, int n)
 {
-    snprintf(buf, n, "GS CSR %X GIF %X D2 %X pend %d q %d ocup %X llenos %u", (unsigned) (u32) *CSR,
+    snprintf(buf, n, "GS CSR %X GIF %X D2 %X pend %d q %d ocup %X llenos %u rescates %u", (unsigned) (u32) *CSR,
              (unsigned) *(volatile u32 *) 0x10003020, (unsigned) *D2_CHCR, pendiente_volteo, cantidad_q,
-             (unsigned) ocupado_ranura, (unsigned) llenos_paquete);
+             (unsigned) ocupado_ranura, (unsigned) llenos_paquete, (unsigned) rescates_finish);
 }
 
 static void lleno_paquete(void)
